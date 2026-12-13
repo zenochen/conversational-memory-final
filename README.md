@@ -28,8 +28,9 @@ The LoCoMo results, ablations, and costs are in [`docs/RESULTS.md`](docs/RESULTS
 | Part | By | Code | Details |
 |---|---|---|---|
 | Streaming cache, chat backend, UI adapter, profiling | Zeno Chen | `streaming_backend/`: `cache.py`, `attention.py`, `backend.py`, `chat_format.py`, `records.py`, `adapter.py` | [`docs/STREAMING_BACKEND.md`](docs/STREAMING_BACKEND.md) |
-| Message archive, BM25 + embedding search, rank fusion | Heyi Li | `streaming_backend/`: `archive.py`, `embeddings.py`, `bm25.py`, `fusion.py`, `retrieval.py` | [`docs/HEYI_RETRIEVAL_HANDOFF.md`](docs/HEYI_RETRIEVAL_HANDOFF.md) |
-| Evidence selection and gate, datasets, benchmark | Caleb Song | `streaming_backend/`: `selection.py`, `selection_pipeline.py`; `evaluation/`, `configs/` | [`docs/CALEB_HANDOFF.md`](docs/CALEB_HANDOFF.md) |
+| Message archive, BM25 + embedding search, rank fusion | Heyi Li | `streaming_backend/`: `archive.py`, `embeddings.py`, `bm25.py`, `fusion.py`, `retrieval.py` | [`docs/RETRIEVAL.md`](docs/RETRIEVAL.md) |
+| Evidence selection and gate, datasets, benchmark | Caleb Song | `streaming_backend/`: `selection.py`, `selection_pipeline.py`; `evaluation/`, `configs/` | [`docs/EVALUATION.md`](docs/EVALUATION.md) |
+| Browser demo: streamed answers, evidence inspection, side-by-side replay | Felix Zhan | `local_demo.py`, `demo/` | [`RUN_DEMO.md`](RUN_DEMO.md) |
 
 ## Setup
 
@@ -45,6 +46,17 @@ python scripts/smoke_test.py     # end to end on the real model: a fact is evict
 python scripts/chat_demo.py --capacity 512    # chat in the terminal and watch messages get evicted
 ```
 
+To run the browser demo (Python 3.11 or 3.12, NVIDIA GPU by default; add `--device mps` on a Mac):
+
+```bash
+pip install -e ".[demo]"         # adds Gradio
+python local_demo.py --prepare    # once, while online: download the pinned model and encoder
+python local_demo.py              # then open http://127.0.0.1:7860
+```
+
+[`RUN_DEMO.md`](RUN_DEMO.md) covers GPU memory, running on a remote GPU through SSH port forwarding,
+and a walkthrough of the storage-unit example.
+
 ## Where the report's numbers come from
 
 | Numbers | Files | Made by |
@@ -56,3 +68,5 @@ python scripts/chat_demo.py --capacity 512    # chat in the terminal and watch m
 | 22.87 vs 13.49 tokens/s with grouped attention | `results/profile/grouped_attention/` | `scripts/profile_memory.py --configs ...` |
 
 The exact commands are in each part's doc above.
+
+Who wrote what, and the methods, models and data the project builds on: [`ATTRIBUTION.md`](ATTRIBUTION.md).
