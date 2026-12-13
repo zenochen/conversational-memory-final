@@ -65,7 +65,7 @@ def split_message(
     """Split only msg.text; keep its parent ID, role, timestamp and raw text.
 
     max_tokens limits windows in the original encoding. A raw slice may have
-    a different token count when encoded alone; Caleb's packer must measure
+    a different token count when encoded alone; the evidence selector must measure
     the final formatted evidence. Empty/token-free text produces no chunks.
     """
     _validate_chunk_sizes(max_tokens, overlap_tokens)

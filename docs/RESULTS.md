@@ -1,8 +1,8 @@
 # Results: budgeted evidence selection for a streaming-cache chat model
 
-Caleb, 2026-11-30. Every number here comes from saved rows. Paths are relative to `$RCM_RESULTS_DIR/supercloud/`
-(Caleb's copy: `/Volumes/BackupDrive/reliable-conversational-memory/results/supercloud/`). Setup, gates and
-reproduction commands are in [CALEB_HANDOFF.md](CALEB_HANDOFF.md).
+Every number here comes from saved benchmark rows (MIT SuperCloud, 2026-11-30). File paths are relative to
+`results/supercloud/`. Setup and reproduction commands are in [EVALUATION.md](EVALUATION.md). The raw rows
+(`merged_rows.jsonl`) are not in the repository.
 
 ## Summary
 
@@ -20,7 +20,7 @@ reproduction commands are in [CALEB_HANDOFF.md](CALEB_HANDOFF.md).
 | Cache | StreamingLLM, capacity C = 2,048 tokens: 4 sink tokens plus an 86-token pinned system prompt |
 | Retrieval | archive of evicted chunks; BM25, MiniLM embeddings, or hybrid (RRF); top-20 candidates packed into evidence budget E ∈ {128, 256, 512} |
 | Selector ("production") | hybrid retrieval, then a query-level cosine gate (insert nothing unless some candidate's cosine > tau = 0.5), then exact/semantic (0.92)/containment dedup, then time order |
-| Tuning | tau and the semantic threshold chosen on LoCoMo dev only (Gate D); frozen in `configs/benchmark_frozen.yaml` (config hash `fcee79a1eb8ff4df`) before any test run |
+| Tuning | tau and the semantic threshold chosen on LoCoMo dev only; frozen in `configs/benchmark_frozen.yaml` (config hash `fcee79a1eb8ff4df`) before any test run |
 | Hardware | MIT SuperCloud, 1× V100 32 GB per shard |
 | Statistics | paired bootstrap, 2,000 replicates, resampling conversations (primary); question-level resampling as a sensitivity check |
 
@@ -50,7 +50,7 @@ reproduction commands are in [CALEB_HANDOFF.md](CALEB_HANDOFF.md).
 | Strata | old 1,060, recent 91, unanswerable 358 (adversarial) | old 120 (24 each of old, paraphrase, distractor, repeated, correction), recent 40, unanswerable 40 |
 | Metric | token F1; abstention rate for unanswerable | answer contained in the reply (token-boundary match); abstention rate |
 
-The controlled set was built because no other one existed. It plants facts at exact token positions:
+The controlled set plants facts at exact token positions:
 - **Old facts** are at least 3,000 tokens from the end, so they have been evicted.
 - **Recent facts** are within the last 1,500 tokens, so they are still in the cache.
 - **Uniqueness:** each answer string appears only in its gold messages.
@@ -157,7 +157,7 @@ Medians over all questions (`fig4_latency_*.csv`, `fig2_tradeoff_*.csv`):
 Produced by `scripts/sensitivity.py`; output in `sensitivity.json`.
 
 - **Question-level vs conversation-level resampling.** LoCoMo test has only 8 conversations, so clustered CIs could be optimistic. Question-level CIs come out about the same width, sometimes wider; for example production − baseline on unanswerable is [0.011, 0.056] vs [0.016, 0.053]. Every sign and every exclusion of zero stated above survives.
-- **Controlled scoring audit (PRD section 6).** Contains-answer gives credit to replies that hedge. For example, "I don't see any information about the plane you're taking… [mentions UA 883]" counts as correct, and so does "you said apartment 147, but later 150". As a sensitivity check only, a strict score refuses credit when the reply also abstains or also states the superseded or relative's value. That rejected 271 of 2,685 credited answers across all conditions: 187 hedged abstentions and 84 that also gave the wrong value.
+- **Controlled scoring audit.** Contains-answer gives credit to replies that hedge. For example, "I don't see any information about the plane you're taking… [mentions UA 883]" counts as correct, and so does "you said apartment 147, but later 150". As a sensitivity check only, a strict score refuses credit when the reply also abstains or also states the superseded or relative's value. That rejected 271 of 2,685 credited answers across all conditions: 187 hedged abstentions and 84 that also gave the wrong value.
 
   | Strict score, E=256 | old (5 types) | recent | unanswerable |
   |---|---|---|---|
@@ -175,7 +175,7 @@ Produced by `scripts/sensitivity.py`; output in `sensitivity.json`.
 4. **One generator.** All results are for a single 3B model. Its low oracle F1 on LoCoMo (0.24) caps the absolute numbers, and the effects may differ for larger models.
 5. **The two primary metrics differ** (F1 vs contains-answer). The datasets are reported separately and should not be compared directly.
 6. **Failure attribution is source-level.** "Generation failure" means the gold *message* was in the evidence, not that the exact fact span was.
-7. **The memory comparison is within one device and method only.** Zeno's conversation-length memory profile (`results/profile/`, Apple M4) is a separate, attributed result and was not reproduced on the V100.
+7. **The memory comparison is within one device and method only.** The conversation-length memory profile (`results/profile/`, Apple M4 Pro) is a separate measurement and was not reproduced on the V100.
 
 ## What this means for the system
 
@@ -186,7 +186,7 @@ Produced by `scripts/sensitivity.py`; output in `sensitivity.json`.
 
 ## Figures and tables
 
-| PRD item | LoCoMo | Controlled |
+| Figure or table | LoCoMo | Controlled |
 |---|---|---|
 | 1. Performance vs budget | `analysis/fig1_perf_vs_budget_locomo.{png,csv}` | `analysis_controlled/fig1_perf_vs_budget_controlled.{png,csv}` |
 | 2. Old-fact recovery vs displacement | `analysis/fig2_tradeoff_locomo.{png,csv}` | `analysis_controlled/fig2_tradeoff_controlled.{png,csv}` |
@@ -197,9 +197,9 @@ Produced by `scripts/sensitivity.py`; output in `sensitivity.json`.
 | 7. References | `analysis/table7_references_locomo.csv` | `analysis_controlled/table7_references_controlled.csv` |
 | Sensitivity | `sensitivity.json` | (same file) |
 
-To regenerate everything from rows, without inference:
+To regenerate everything from the raw rows, without inference (`R=$RCM_RESULTS_DIR/supercloud`):
 
-```
+```bash
 python scripts/analyze_results.py --input-dir $R/test --output-dir $R/analysis
 python scripts/analyze_results.py --input-dir $R/controlled_test --output-dir $R/analysis_controlled
 python scripts/sensitivity.py --results $R --controlled-data $RCM_DATA_DIR/controlled/controlled_v1.json --output $R/sensitivity.json

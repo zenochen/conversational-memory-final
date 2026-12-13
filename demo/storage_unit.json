@@ -1,0 +1,3487 @@
+{
+  "conversation_id": "ctl-013",
+  "question_id": "ctl-013-q0",
+  "question": "What is my storage unit number?",
+  "gold_source_ids": [
+    "ctl-013-m0306"
+  ],
+  "gold_answers": [
+    "334"
+  ],
+  "messages": [
+    {
+      "external_id": "ctl-013-m0000",
+      "role": "user",
+      "text": "Have you got any thoughts on a trivia night?",
+      "timestamp": "2026-01-01 09:01"
+    },
+    {
+      "external_id": "ctl-013-m0001",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Teaching the rules with a practice round keeps everyone engaged. Let me know how it goes next time.",
+      "timestamp": "2026-01-01 09:02"
+    },
+    {
+      "external_id": "ctl-013-m0002",
+      "role": "user",
+      "text": "I've been thinking about a word game quite a bit lately.",
+      "timestamp": "2026-01-01 09:03"
+    },
+    {
+      "external_id": "ctl-013-m0003",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Cooperative games are great for mixed experience levels. Let me know how it goes next time.",
+      "timestamp": "2026-01-01 09:04"
+    },
+    {
+      "external_id": "ctl-013-m0004",
+      "role": "user",
+      "text": "Do people usually enjoy a trivia night, or is it just me?",
+      "timestamp": "2026-01-01 09:05"
+    },
+    {
+      "external_id": "ctl-013-m0005",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Shorter games work well when people are tired. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-01 09:06"
+    },
+    {
+      "external_id": "ctl-013-m0006",
+      "role": "user",
+      "text": "I want to get better at a puzzle box this season.",
+      "timestamp": "2026-01-01 09:07"
+    },
+    {
+      "external_id": "ctl-013-m0007",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Shorter games work well when people are tired. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-01 09:08"
+    },
+    {
+      "external_id": "ctl-013-m0008",
+      "role": "user",
+      "text": "I spent the evening on a long strategy game, which felt really satisfying.",
+      "timestamp": "2026-01-01 09:09"
+    },
+    {
+      "external_id": "ctl-013-m0009",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Shorter games work well when people are tired.",
+      "timestamp": "2026-01-01 09:10"
+    },
+    {
+      "external_id": "ctl-013-m0010",
+      "role": "user",
+      "text": "I tried a word game recently and it turned out a bit disappointing.",
+      "timestamp": "2026-01-01 09:11"
+    },
+    {
+      "external_id": "ctl-013-m0011",
+      "role": "assistant",
+      "text": "That sounds wonderful. Teaching the rules with a practice round keeps everyone engaged. Small steps tend to add up over time.",
+      "timestamp": "2026-01-01 09:12"
+    },
+    {
+      "external_id": "ctl-013-m0012",
+      "role": "user",
+      "text": "I want to get better at a long walk this season.",
+      "timestamp": "2026-01-02 14:01"
+    },
+    {
+      "external_id": "ctl-013-m0013",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Warming up properly lowers the risk of small injuries. Let me know how it goes next time.",
+      "timestamp": "2026-01-02 14:02"
+    },
+    {
+      "external_id": "ctl-013-m0014",
+      "role": "user",
+      "text": "Something about swimming laps always makes me relax.",
+      "timestamp": "2026-01-02 14:03"
+    },
+    {
+      "external_id": "ctl-013-m0015",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Warming up properly lowers the risk of small injuries. Small steps tend to add up over time.",
+      "timestamp": "2026-01-02 14:04"
+    },
+    {
+      "external_id": "ctl-013-m0016",
+      "role": "user",
+      "text": "I tried rowing on the machine recently and it turned out surprisingly fun.",
+      "timestamp": "2026-01-02 14:05"
+    },
+    {
+      "external_id": "ctl-013-m0017",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Rest days are part of training, not a break from it.",
+      "timestamp": "2026-01-02 14:06"
+    },
+    {
+      "external_id": "ctl-013-m0018",
+      "role": "user",
+      "text": "Have you got any thoughts on a stretching routine? I want to get better at a beginner yoga video this season.",
+      "timestamp": "2026-01-02 14:07"
+    },
+    {
+      "external_id": "ctl-013-m0019",
+      "role": "assistant",
+      "text": "That sounds wonderful. Tracking how you feel can be more useful than tracking numbers. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-02 14:08"
+    },
+    {
+      "external_id": "ctl-013-m0020",
+      "role": "user",
+      "text": "I'm not sure whether rowing on the machine is worth the effort.",
+      "timestamp": "2026-01-02 14:09"
+    },
+    {
+      "external_id": "ctl-013-m0021",
+      "role": "user",
+      "text": "Our home alarm code is 8515.",
+      "timestamp": "2026-01-02 14:10"
+    },
+    {
+      "external_id": "ctl-013-m0022",
+      "role": "assistant",
+      "text": "Noted, thanks for telling me.",
+      "timestamp": "2026-01-02 14:11"
+    },
+    {
+      "external_id": "ctl-013-m0023",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Consistency matters more than intensity when building a habit. Small steps tend to add up over time.",
+      "timestamp": "2026-01-02 14:12"
+    },
+    {
+      "external_id": "ctl-013-m0024",
+      "role": "user",
+      "text": "I've been thinking about a long walk quite a bit lately. Honestly, rowing on the machine was the highlight of my week.",
+      "timestamp": "2026-01-02 14:13"
+    },
+    {
+      "external_id": "ctl-013-m0025",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Tracking how you feel can be more useful than tracking numbers. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-02 14:14"
+    },
+    {
+      "external_id": "ctl-013-m0026",
+      "role": "user",
+      "text": "Honestly, a jazz record was the highlight of my week. I want to get better at a folk playlist this season.",
+      "timestamp": "2026-01-03 19:01"
+    },
+    {
+      "external_id": "ctl-013-m0027",
+      "role": "assistant",
+      "text": "That sounds worth continuing. Listening on decent headphones can change how a record feels. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-03 19:02"
+    },
+    {
+      "external_id": "ctl-013-m0028",
+      "role": "user",
+      "text": "I spent the evening on a folk playlist, which felt really satisfying.",
+      "timestamp": "2026-01-03 19:03"
+    },
+    {
+      "external_id": "ctl-013-m0029",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Going back to an artist's early work often explains their later style. Small steps tend to add up over time.",
+      "timestamp": "2026-01-03 19:04"
+    },
+    {
+      "external_id": "ctl-013-m0030",
+      "role": "user",
+      "text": "Honestly, a live concert recording was the highlight of my week.",
+      "timestamp": "2026-01-03 19:05"
+    },
+    {
+      "external_id": "ctl-013-m0031",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. A playlist for a specific mood can be surprisingly useful. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-03 19:06"
+    },
+    {
+      "external_id": "ctl-013-m0032",
+      "role": "user",
+      "text": "I've been thinking about a choir piece quite a bit lately.",
+      "timestamp": "2026-01-03 19:07"
+    },
+    {
+      "external_id": "ctl-013-m0033",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Live versions sometimes have energy the studio takes lack. Let me know how it goes next time.",
+      "timestamp": "2026-01-03 19:08"
+    },
+    {
+      "external_id": "ctl-013-m0034",
+      "role": "user",
+      "text": "I'm not sure whether some film scores is worth the effort. I want to get better at a choir piece this season.",
+      "timestamp": "2026-01-03 19:09"
+    },
+    {
+      "external_id": "ctl-013-m0035",
+      "role": "user",
+      "text": "I want to get better at swimming laps this season.",
+      "timestamp": "2026-01-04 13:01"
+    },
+    {
+      "external_id": "ctl-013-m0036",
+      "role": "assistant",
+      "text": "That sounds wonderful. Rest days are part of training, not a break from it. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-04 13:02"
+    },
+    {
+      "external_id": "ctl-013-m0037",
+      "role": "user",
+      "text": "A friend keeps recommending a stretching routine to me. I spent the evening on swimming laps, which felt pretty relaxing.",
+      "timestamp": "2026-01-04 13:03"
+    },
+    {
+      "external_id": "ctl-013-m0038",
+      "role": "assistant",
+      "text": "That sounds fun. Tracking how you feel can be more useful than tracking numbers. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-04 13:04"
+    },
+    {
+      "external_id": "ctl-013-m0039",
+      "role": "user",
+      "text": "I spent the evening on a stretching routine, which felt harder than I thought.",
+      "timestamp": "2026-01-04 13:05"
+    },
+    {
+      "external_id": "ctl-013-m0040",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Warming up properly lowers the risk of small injuries. Small steps tend to add up over time.",
+      "timestamp": "2026-01-04 13:06"
+    },
+    {
+      "external_id": "ctl-013-m0041",
+      "role": "user",
+      "text": "Something about a beginner yoga video always makes me relax.",
+      "timestamp": "2026-01-04 13:07"
+    },
+    {
+      "external_id": "ctl-013-m0042",
+      "role": "user",
+      "text": "A friend keeps recommending a foggy morning to me.",
+      "timestamp": "2026-01-05 18:01"
+    },
+    {
+      "external_id": "ctl-013-m0043",
+      "role": "assistant",
+      "text": "That sounds fun. A warm drink and a blanket make grey days much nicer. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-05 18:02"
+    },
+    {
+      "external_id": "ctl-013-m0044",
+      "role": "user",
+      "text": "A friend keeps recommending the cold wind to me.",
+      "timestamp": "2026-01-05 18:03"
+    },
+    {
+      "external_id": "ctl-013-m0045",
+      "role": "assistant",
+      "text": "That sounds wonderful. A small umbrella in your bag is rarely a bad idea. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-05 18:04"
+    },
+    {
+      "external_id": "ctl-013-m0046",
+      "role": "user",
+      "text": "A friend keeps recommending a foggy morning to me.",
+      "timestamp": "2026-01-05 18:05"
+    },
+    {
+      "external_id": "ctl-013-m0047",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. A warm drink and a blanket make grey days much nicer. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-05 18:06"
+    },
+    {
+      "external_id": "ctl-013-m0048",
+      "role": "user",
+      "text": "I spent the evening on the heat this afternoon, which felt surprisingly fun. Honestly, the heat this afternoon was the highlight of my week.",
+      "timestamp": "2026-01-05 18:07"
+    },
+    {
+      "external_id": "ctl-013-m0049",
+      "role": "user",
+      "text": "I want to get better at some film scores this season.",
+      "timestamp": "2026-01-06 12:01"
+    },
+    {
+      "external_id": "ctl-013-m0050",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. A playlist for a specific mood can be surprisingly useful.",
+      "timestamp": "2026-01-06 12:02"
+    },
+    {
+      "external_id": "ctl-013-m0051",
+      "role": "user",
+      "text": "I tried a folk playlist recently and it turned out just okay. Have you got any thoughts on a folk playlist?",
+      "timestamp": "2026-01-06 12:03"
+    },
+    {
+      "external_id": "ctl-013-m0052",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. A playlist for a specific mood can be surprisingly useful. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-06 12:04"
+    },
+    {
+      "external_id": "ctl-013-m0053",
+      "role": "user",
+      "text": "Do people usually enjoy a choir piece, or is it just me?",
+      "timestamp": "2026-01-06 12:05"
+    },
+    {
+      "external_id": "ctl-013-m0054",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Live versions sometimes have energy the studio takes lack. Small steps tend to add up over time.",
+      "timestamp": "2026-01-06 12:06"
+    },
+    {
+      "external_id": "ctl-013-m0055",
+      "role": "user",
+      "text": "A friend keeps recommending a live concert recording to me.",
+      "timestamp": "2026-01-06 12:07"
+    },
+    {
+      "external_id": "ctl-013-m0056",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Live versions sometimes have energy the studio takes lack. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-06 12:08"
+    },
+    {
+      "external_id": "ctl-013-m0057",
+      "role": "user",
+      "text": "Honestly, some film scores was the highlight of my week.",
+      "timestamp": "2026-01-06 12:09"
+    },
+    {
+      "external_id": "ctl-013-m0058",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Going back to an artist's early work often explains their later style. Let me know how it goes next time.",
+      "timestamp": "2026-01-06 12:10"
+    },
+    {
+      "external_id": "ctl-013-m0059",
+      "role": "user",
+      "text": "I'm not sure whether an indie album is worth the effort. I've been thinking about a live concert recording quite a bit lately.",
+      "timestamp": "2026-01-06 12:11"
+    },
+    {
+      "external_id": "ctl-013-m0060",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Going back to an artist's early work often explains their later style. Let me know how it goes next time.",
+      "timestamp": "2026-01-06 12:12"
+    },
+    {
+      "external_id": "ctl-013-m0061",
+      "role": "user",
+      "text": "I'm not sure whether a choir piece is worth the effort.",
+      "timestamp": "2026-01-06 12:13"
+    },
+    {
+      "external_id": "ctl-013-m0062",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Going back to an artist's early work often explains their later style. Let me know how it goes next time.",
+      "timestamp": "2026-01-06 12:14"
+    },
+    {
+      "external_id": "ctl-013-m0063",
+      "role": "user",
+      "text": "I tried street murals recently and it turned out better than expected.",
+      "timestamp": "2026-01-07 17:01"
+    },
+    {
+      "external_id": "ctl-013-m0064",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Small daily sketches build skill faster than rare long sessions. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-07 17:02"
+    },
+    {
+      "external_id": "ctl-013-m0065",
+      "role": "user",
+      "text": "I've been thinking about a museum exhibit quite a bit lately.",
+      "timestamp": "2026-01-07 17:03"
+    },
+    {
+      "external_id": "ctl-013-m0066",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Small daily sketches build skill faster than rare long sessions. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-07 17:04"
+    },
+    {
+      "external_id": "ctl-013-m0067",
+      "role": "user",
+      "text": "I want to get better at a pottery class this season.",
+      "timestamp": "2026-01-07 17:05"
+    },
+    {
+      "external_id": "ctl-013-m0068",
+      "role": "assistant",
+      "text": "That sounds worth continuing. Small daily sketches build skill faster than rare long sessions. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-07 17:06"
+    },
+    {
+      "external_id": "ctl-013-m0069",
+      "role": "user",
+      "text": "Have you got any thoughts on a watercolor sketch? I spent the evening on a museum exhibit, which felt surprisingly fun.",
+      "timestamp": "2026-01-07 17:07"
+    },
+    {
+      "external_id": "ctl-013-m0070",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Copying a master's work is a classic way to learn technique. Small steps tend to add up over time.",
+      "timestamp": "2026-01-07 17:08"
+    },
+    {
+      "external_id": "ctl-013-m0071",
+      "role": "user",
+      "text": "I'm not sure whether some charcoal drawings is worth the effort. I want to get better at a museum exhibit this season.",
+      "timestamp": "2026-01-07 17:09"
+    },
+    {
+      "external_id": "ctl-013-m0072",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Small daily sketches build skill faster than rare long sessions.",
+      "timestamp": "2026-01-07 17:10"
+    },
+    {
+      "external_id": "ctl-013-m0073",
+      "role": "user",
+      "text": "Honestly, some charcoal drawings was the highlight of my week. I tried a photography book recently and it turned out really satisfying.",
+      "timestamp": "2026-01-07 17:11"
+    },
+    {
+      "external_id": "ctl-013-m0074",
+      "role": "user",
+      "text": "My storage unit is number 474.",
+      "timestamp": "2026-01-08 11:01"
+    },
+    {
+      "external_id": "ctl-013-m0075",
+      "role": "assistant",
+      "text": "Thanks, I've got that.",
+      "timestamp": "2026-01-08 11:02"
+    },
+    {
+      "external_id": "ctl-013-m0076",
+      "role": "user",
+      "text": "A friend keeps recommending the cold wind to me.",
+      "timestamp": "2026-01-08 11:03"
+    },
+    {
+      "external_id": "ctl-013-m0077",
+      "role": "assistant",
+      "text": "That sounds like a good plan. Changing light through the seasons affects energy more than people expect. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-08 11:04"
+    },
+    {
+      "external_id": "ctl-013-m0078",
+      "role": "user",
+      "text": "I'm not sure whether a thunderstorm is worth the effort. I'm not sure whether a thunderstorm is worth the effort.",
+      "timestamp": "2026-01-08 11:05"
+    },
+    {
+      "external_id": "ctl-013-m0079",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Changing light through the seasons affects energy more than people expect. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-08 11:06"
+    },
+    {
+      "external_id": "ctl-013-m0080",
+      "role": "user",
+      "text": "Honestly, a foggy morning was the highlight of my week. A friend keeps recommending the first frost to me.",
+      "timestamp": "2026-01-08 11:07"
+    },
+    {
+      "external_id": "ctl-013-m0081",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Changing light through the seasons affects energy more than people expect. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-08 11:08"
+    },
+    {
+      "external_id": "ctl-013-m0082",
+      "role": "user",
+      "text": "I've been thinking about the first frost quite a bit lately. Do people usually enjoy a thunderstorm, or is it just me?",
+      "timestamp": "2026-01-08 11:09"
+    },
+    {
+      "external_id": "ctl-013-m0083",
+      "role": "assistant",
+      "text": "That sounds really pleasant. Checking the forecast the night before saves some surprises. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-08 11:10"
+    },
+    {
+      "external_id": "ctl-013-m0084",
+      "role": "user",
+      "text": "A friend keeps recommending a foggy morning to me.",
+      "timestamp": "2026-01-08 11:11"
+    },
+    {
+      "external_id": "ctl-013-m0085",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. A small umbrella in your bag is rarely a bad idea.",
+      "timestamp": "2026-01-08 11:12"
+    },
+    {
+      "external_id": "ctl-013-m0086",
+      "role": "user",
+      "text": "A friend keeps recommending a thunderstorm to me.",
+      "timestamp": "2026-01-08 11:13"
+    },
+    {
+      "external_id": "ctl-013-m0087",
+      "role": "assistant",
+      "text": "That sounds wonderful. A warm drink and a blanket make grey days much nicer.",
+      "timestamp": "2026-01-08 11:14"
+    },
+    {
+      "external_id": "ctl-013-m0088",
+      "role": "user",
+      "text": "I've been thinking about a foggy morning quite a bit lately. A friend keeps recommending a thunderstorm to me.",
+      "timestamp": "2026-01-08 11:15"
+    },
+    {
+      "external_id": "ctl-013-m0089",
+      "role": "user",
+      "text": "I want to get better at a live concert recording this season.",
+      "timestamp": "2026-01-09 16:01"
+    },
+    {
+      "external_id": "ctl-013-m0090",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Going back to an artist's early work often explains their later style. Let me know how it goes next time.",
+      "timestamp": "2026-01-09 16:02"
+    },
+    {
+      "external_id": "ctl-013-m0091",
+      "role": "user",
+      "text": "A friend keeps recommending some film scores to me.",
+      "timestamp": "2026-01-09 16:03"
+    },
+    {
+      "external_id": "ctl-013-m0092",
+      "role": "assistant",
+      "text": "That sounds like a good plan. A playlist for a specific mood can be surprisingly useful. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-09 16:04"
+    },
+    {
+      "external_id": "ctl-013-m0093",
+      "role": "user",
+      "text": "Do people usually enjoy a jazz record, or is it just me? I spent the evening on a jazz record, which felt pretty relaxing.",
+      "timestamp": "2026-01-09 16:05"
+    },
+    {
+      "external_id": "ctl-013-m0094",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Live versions sometimes have energy the studio takes lack. Let me know how it goes next time.",
+      "timestamp": "2026-01-09 16:06"
+    },
+    {
+      "external_id": "ctl-013-m0095",
+      "role": "user",
+      "text": "I'm not sure whether a choir piece is worth the effort.",
+      "timestamp": "2026-01-09 16:07"
+    },
+    {
+      "external_id": "ctl-013-m0096",
+      "role": "assistant",
+      "text": "That sounds like a good plan. Listening on decent headphones can change how a record feels. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-09 16:08"
+    },
+    {
+      "external_id": "ctl-013-m0097",
+      "role": "user",
+      "text": "Have you got any thoughts on some film scores? Something about a folk playlist always makes me relax.",
+      "timestamp": "2026-01-09 16:09"
+    },
+    {
+      "external_id": "ctl-013-m0098",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Live versions sometimes have energy the studio takes lack. Let me know how it goes next time.",
+      "timestamp": "2026-01-09 16:10"
+    },
+    {
+      "external_id": "ctl-013-m0099",
+      "role": "user",
+      "text": "I've been thinking about a foggy morning quite a bit lately.",
+      "timestamp": "2026-01-10 10:01"
+    },
+    {
+      "external_id": "ctl-013-m0100",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. A small umbrella in your bag is rarely a bad idea. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-10 10:02"
+    },
+    {
+      "external_id": "ctl-013-m0101",
+      "role": "user",
+      "text": "I want to get better at the heat this afternoon this season.",
+      "timestamp": "2026-01-10 10:03"
+    },
+    {
+      "external_id": "ctl-013-m0102",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. A warm drink and a blanket make grey days much nicer. Let me know how it goes next time.",
+      "timestamp": "2026-01-10 10:04"
+    },
+    {
+      "external_id": "ctl-013-m0103",
+      "role": "user",
+      "text": "Honestly, the cold wind was the highlight of my week.",
+      "timestamp": "2026-01-10 10:05"
+    },
+    {
+      "external_id": "ctl-013-m0104",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. A warm drink and a blanket make grey days much nicer.",
+      "timestamp": "2026-01-10 10:06"
+    },
+    {
+      "external_id": "ctl-013-m0105",
+      "role": "user",
+      "text": "I tried a watercolor sketch recently and it turned out surprisingly fun.",
+      "timestamp": "2026-01-11 15:01"
+    },
+    {
+      "external_id": "ctl-013-m0106",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Small daily sketches build skill faster than rare long sessions. Small steps tend to add up over time.",
+      "timestamp": "2026-01-11 15:02"
+    },
+    {
+      "external_id": "ctl-013-m0107",
+      "role": "user",
+      "text": "Something about a pottery class always makes me relax.",
+      "timestamp": "2026-01-11 15:03"
+    },
+    {
+      "external_id": "ctl-013-m0108",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Visiting a gallery slowly, room by room, makes it less tiring.",
+      "timestamp": "2026-01-11 15:04"
+    },
+    {
+      "external_id": "ctl-013-m0109",
+      "role": "user",
+      "text": "I'm not sure whether a museum exhibit is worth the effort.",
+      "timestamp": "2026-01-11 15:05"
+    },
+    {
+      "external_id": "ctl-013-m0110",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Small daily sketches build skill faster than rare long sessions. Let me know how it goes next time.",
+      "timestamp": "2026-01-11 15:06"
+    },
+    {
+      "external_id": "ctl-013-m0111",
+      "role": "user",
+      "text": "I want to get better at a museum exhibit this season.",
+      "timestamp": "2026-01-11 15:07"
+    },
+    {
+      "external_id": "ctl-013-m0112",
+      "role": "assistant",
+      "text": "That sounds really pleasant. Visiting a gallery slowly, room by room, makes it less tiring. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-11 15:08"
+    },
+    {
+      "external_id": "ctl-013-m0113",
+      "role": "user",
+      "text": "I spent the evening on a photography book, which felt lovely.",
+      "timestamp": "2026-01-11 15:09"
+    },
+    {
+      "external_id": "ctl-013-m0114",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Natural light is the kindest for judging colors. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-11 15:10"
+    },
+    {
+      "external_id": "ctl-013-m0115",
+      "role": "user",
+      "text": "I spent the evening on a watercolor sketch, which felt harder than I thought. Have you got any thoughts on a pottery class?",
+      "timestamp": "2026-01-11 15:11"
+    },
+    {
+      "external_id": "ctl-013-m0116",
+      "role": "user",
+      "text": "Do people usually enjoy a foggy morning, or is it just me?",
+      "timestamp": "2026-01-12 09:01"
+    },
+    {
+      "external_id": "ctl-013-m0117",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. A small umbrella in your bag is rarely a bad idea.",
+      "timestamp": "2026-01-12 09:02"
+    },
+    {
+      "external_id": "ctl-013-m0118",
+      "role": "user",
+      "text": "I spent the evening on the first frost, which felt surprisingly fun.",
+      "timestamp": "2026-01-12 09:03"
+    },
+    {
+      "external_id": "ctl-013-m0119",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Checking the forecast the night before saves some surprises. Small steps tend to add up over time.",
+      "timestamp": "2026-01-12 09:04"
+    },
+    {
+      "external_id": "ctl-013-m0120",
+      "role": "user",
+      "text": "Have you got any thoughts on the heat this afternoon? Something about the first frost always makes me relax.",
+      "timestamp": "2026-01-12 09:05"
+    },
+    {
+      "external_id": "ctl-013-m0121",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Changing light through the seasons affects energy more than people expect. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-12 09:06"
+    },
+    {
+      "external_id": "ctl-013-m0122",
+      "role": "user",
+      "text": "Have you got any thoughts on the heat this afternoon? Have you got any thoughts on a thunderstorm?",
+      "timestamp": "2026-01-12 09:07"
+    },
+    {
+      "external_id": "ctl-013-m0123",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. A warm drink and a blanket make grey days much nicer.",
+      "timestamp": "2026-01-12 09:08"
+    },
+    {
+      "external_id": "ctl-013-m0124",
+      "role": "user",
+      "text": "I want to get better at the first frost this season.",
+      "timestamp": "2026-01-12 09:09"
+    },
+    {
+      "external_id": "ctl-013-m0125",
+      "role": "assistant",
+      "text": "That sounds like a good plan. A small umbrella in your bag is rarely a bad idea. Let me know how it goes next time.",
+      "timestamp": "2026-01-12 09:10"
+    },
+    {
+      "external_id": "ctl-013-m0126",
+      "role": "user",
+      "text": "Honestly, a foggy morning was the highlight of my week. Have you got any thoughts on the cold wind?",
+      "timestamp": "2026-01-12 09:11"
+    },
+    {
+      "external_id": "ctl-013-m0127",
+      "role": "user",
+      "text": "Honestly, an indie album was the highlight of my week. Honestly, a live concert recording was the highlight of my week.",
+      "timestamp": "2026-01-13 14:01"
+    },
+    {
+      "external_id": "ctl-013-m0128",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Listening on decent headphones can change how a record feels. Small steps tend to add up over time.",
+      "timestamp": "2026-01-13 14:02"
+    },
+    {
+      "external_id": "ctl-013-m0129",
+      "role": "user",
+      "text": "Honestly, some film scores was the highlight of my week.",
+      "timestamp": "2026-01-13 14:03"
+    },
+    {
+      "external_id": "ctl-013-m0130",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. A playlist for a specific mood can be surprisingly useful. Small steps tend to add up over time.",
+      "timestamp": "2026-01-13 14:04"
+    },
+    {
+      "external_id": "ctl-013-m0131",
+      "role": "user",
+      "text": "Do people usually enjoy an indie album, or is it just me?",
+      "timestamp": "2026-01-13 14:05"
+    },
+    {
+      "external_id": "ctl-013-m0132",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Listening on decent headphones can change how a record feels. Small steps tend to add up over time.",
+      "timestamp": "2026-01-13 14:06"
+    },
+    {
+      "external_id": "ctl-013-m0133",
+      "role": "user",
+      "text": "I tried an indie album recently and it turned out pretty relaxing. A friend keeps recommending a folk playlist to me.",
+      "timestamp": "2026-01-13 14:07"
+    },
+    {
+      "external_id": "ctl-013-m0134",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Listening on decent headphones can change how a record feels.",
+      "timestamp": "2026-01-13 14:08"
+    },
+    {
+      "external_id": "ctl-013-m0135",
+      "role": "user",
+      "text": "Honestly, a jazz record was the highlight of my week. I'm not sure whether a folk playlist is worth the effort.",
+      "timestamp": "2026-01-13 14:09"
+    },
+    {
+      "external_id": "ctl-013-m0136",
+      "role": "assistant",
+      "text": "That sounds really pleasant. Live versions sometimes have energy the studio takes lack. Small steps tend to add up over time.",
+      "timestamp": "2026-01-13 14:10"
+    },
+    {
+      "external_id": "ctl-013-m0137",
+      "role": "user",
+      "text": "Honestly, a folk playlist was the highlight of my week.",
+      "timestamp": "2026-01-13 14:11"
+    },
+    {
+      "external_id": "ctl-013-m0138",
+      "role": "user",
+      "text": "Something about some stair climbing always makes me relax.",
+      "timestamp": "2026-01-14 19:01"
+    },
+    {
+      "external_id": "ctl-013-m0139",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Rest days are part of training, not a break from it.",
+      "timestamp": "2026-01-14 19:02"
+    },
+    {
+      "external_id": "ctl-013-m0140",
+      "role": "user",
+      "text": "I want to get better at a long walk this season. Something about swimming laps always makes me relax.",
+      "timestamp": "2026-01-14 19:03"
+    },
+    {
+      "external_id": "ctl-013-m0141",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Consistency matters more than intensity when building a habit. Small steps tend to add up over time.",
+      "timestamp": "2026-01-14 19:04"
+    },
+    {
+      "external_id": "ctl-013-m0142",
+      "role": "user",
+      "text": "Honestly, swimming laps was the highlight of my week.",
+      "timestamp": "2026-01-14 19:05"
+    },
+    {
+      "external_id": "ctl-013-m0143",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Consistency matters more than intensity when building a habit. Let me know how it goes next time.",
+      "timestamp": "2026-01-14 19:06"
+    },
+    {
+      "external_id": "ctl-013-m0144",
+      "role": "user",
+      "text": "I want to get better at an animated film this season.",
+      "timestamp": "2026-01-15 13:01"
+    },
+    {
+      "external_id": "ctl-013-m0145",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Reading about how it was made can add a lot afterwards. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-15 13:02"
+    },
+    {
+      "external_id": "ctl-013-m0146",
+      "role": "user",
+      "text": "I'm not sure whether a quiet drama is worth the effort.",
+      "timestamp": "2026-01-15 13:03"
+    },
+    {
+      "external_id": "ctl-013-m0147",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Reading about how it was made can add a lot afterwards. Let me know how it goes next time.",
+      "timestamp": "2026-01-15 13:04"
+    },
+    {
+      "external_id": "ctl-013-m0148",
+      "role": "user",
+      "text": "I spent the evening on an animated film, which felt harder than I thought. Have you got any thoughts on a heist comedy?",
+      "timestamp": "2026-01-15 13:05"
+    },
+    {
+      "external_id": "ctl-013-m0149",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Sometimes a second viewing reveals details you missed the first time. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-15 13:06"
+    },
+    {
+      "external_id": "ctl-013-m0150",
+      "role": "user",
+      "text": "I'm not sure whether an old western is worth the effort. Something about a quiet drama always makes me relax.",
+      "timestamp": "2026-01-15 13:07"
+    },
+    {
+      "external_id": "ctl-013-m0151",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Sometimes a second viewing reveals details you missed the first time. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-15 13:08"
+    },
+    {
+      "external_id": "ctl-013-m0152",
+      "role": "user",
+      "text": "Honestly, a slow documentary was the highlight of my week. I've been thinking about an animated film quite a bit lately.",
+      "timestamp": "2026-01-15 13:09"
+    },
+    {
+      "external_id": "ctl-013-m0153",
+      "role": "user",
+      "text": "Do people usually enjoy a lakeside loop, or is it just me?",
+      "timestamp": "2026-01-16 18:01"
+    },
+    {
+      "external_id": "ctl-013-m0154",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Starting early means quieter trails and cooler air.",
+      "timestamp": "2026-01-16 18:02"
+    },
+    {
+      "external_id": "ctl-013-m0155",
+      "role": "user",
+      "text": "Honestly, the coastal walk was the highlight of my week.",
+      "timestamp": "2026-01-16 18:03"
+    },
+    {
+      "external_id": "ctl-013-m0156",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Good socks matter almost as much as good boots. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-16 18:04"
+    },
+    {
+      "external_id": "ctl-013-m0157",
+      "role": "user",
+      "text": "Honestly, a muddy valley route was the highlight of my week. Have you got any thoughts on the coastal walk?",
+      "timestamp": "2026-01-16 18:05"
+    },
+    {
+      "external_id": "ctl-013-m0158",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Good socks matter almost as much as good boots. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-16 18:06"
+    },
+    {
+      "external_id": "ctl-013-m0159",
+      "role": "user",
+      "text": "A friend keeps recommending a history book to me.",
+      "timestamp": "2026-01-17 12:01"
+    },
+    {
+      "external_id": "ctl-013-m0160",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Keeping a small notebook for favorite lines can be rewarding. Let me know how it goes next time.",
+      "timestamp": "2026-01-17 12:02"
+    },
+    {
+      "external_id": "ctl-013-m0161",
+      "role": "user",
+      "text": "A friend keeps recommending a history book to me.",
+      "timestamp": "2026-01-17 12:03"
+    },
+    {
+      "external_id": "ctl-013-m0162",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Keeping a small notebook for favorite lines can be rewarding. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-17 12:04"
+    },
+    {
+      "external_id": "ctl-013-m0163",
+      "role": "user",
+      "text": "Something about a poetry collection always makes me relax. I've been thinking about a mystery novel quite a bit lately.",
+      "timestamp": "2026-01-17 12:05"
+    },
+    {
+      "external_id": "ctl-013-m0164",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Audiobooks can fill commutes and chores nicely. Small steps tend to add up over time.",
+      "timestamp": "2026-01-17 12:06"
+    },
+    {
+      "external_id": "ctl-013-m0165",
+      "role": "user",
+      "text": "Our wedding anniversary is on May 11.",
+      "timestamp": "2026-01-17 12:07"
+    },
+    {
+      "external_id": "ctl-013-m0166",
+      "role": "user",
+      "text": "I'm not sure whether some short stories is worth the effort.",
+      "timestamp": "2026-01-17 12:08"
+    },
+    {
+      "external_id": "ctl-013-m0167",
+      "role": "user",
+      "text": "I'm not sure whether a jazz record is worth the effort.",
+      "timestamp": "2026-01-18 17:01"
+    },
+    {
+      "external_id": "ctl-013-m0168",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. A playlist for a specific mood can be surprisingly useful. Let me know how it goes next time.",
+      "timestamp": "2026-01-18 17:02"
+    },
+    {
+      "external_id": "ctl-013-m0169",
+      "role": "user",
+      "text": "A friend keeps recommending some film scores to me. Do people usually enjoy a jazz record, or is it just me?",
+      "timestamp": "2026-01-18 17:03"
+    },
+    {
+      "external_id": "ctl-013-m0170",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Live versions sometimes have energy the studio takes lack.",
+      "timestamp": "2026-01-18 17:04"
+    },
+    {
+      "external_id": "ctl-013-m0171",
+      "role": "user",
+      "text": "A friend keeps recommending a choir piece to me.",
+      "timestamp": "2026-01-18 17:05"
+    },
+    {
+      "external_id": "ctl-013-m0172",
+      "role": "assistant",
+      "text": "That sounds really pleasant. Listening on decent headphones can change how a record feels.",
+      "timestamp": "2026-01-18 17:06"
+    },
+    {
+      "external_id": "ctl-013-m0173",
+      "role": "user",
+      "text": "Have you got any thoughts on a folk playlist?",
+      "timestamp": "2026-01-18 17:07"
+    },
+    {
+      "external_id": "ctl-013-m0174",
+      "role": "user",
+      "text": "Something about some stair climbing always makes me relax.",
+      "timestamp": "2026-01-19 11:01"
+    },
+    {
+      "external_id": "ctl-013-m0175",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Rest days are part of training, not a break from it. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-19 11:02"
+    },
+    {
+      "external_id": "ctl-013-m0176",
+      "role": "user",
+      "text": "I've been thinking about a stretching routine quite a bit lately.",
+      "timestamp": "2026-01-19 11:03"
+    },
+    {
+      "external_id": "ctl-013-m0177",
+      "role": "assistant",
+      "text": "That sounds fun. Rest days are part of training, not a break from it. Small steps tend to add up over time.",
+      "timestamp": "2026-01-19 11:04"
+    },
+    {
+      "external_id": "ctl-013-m0178",
+      "role": "user",
+      "text": "A friend keeps recommending a stretching routine to me. I've been thinking about rowing on the machine quite a bit lately.",
+      "timestamp": "2026-01-19 11:05"
+    },
+    {
+      "external_id": "ctl-013-m0179",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Warming up properly lowers the risk of small injuries. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-19 11:06"
+    },
+    {
+      "external_id": "ctl-013-m0180",
+      "role": "user",
+      "text": "Something about a beginner yoga video always makes me relax.",
+      "timestamp": "2026-01-19 11:07"
+    },
+    {
+      "external_id": "ctl-013-m0181",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Warming up properly lowers the risk of small injuries. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-19 11:08"
+    },
+    {
+      "external_id": "ctl-013-m0182",
+      "role": "user",
+      "text": "Honestly, a thunderstorm was the highlight of my week.",
+      "timestamp": "2026-01-20 16:01"
+    },
+    {
+      "external_id": "ctl-013-m0183",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Changing light through the seasons affects energy more than people expect. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-20 16:02"
+    },
+    {
+      "external_id": "ctl-013-m0184",
+      "role": "user",
+      "text": "Honestly, the cold wind was the highlight of my week.",
+      "timestamp": "2026-01-20 16:03"
+    },
+    {
+      "external_id": "ctl-013-m0185",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Changing light through the seasons affects energy more than people expect. Let me know how it goes next time.",
+      "timestamp": "2026-01-20 16:04"
+    },
+    {
+      "external_id": "ctl-013-m0186",
+      "role": "user",
+      "text": "Honestly, the drizzle was the highlight of my week.",
+      "timestamp": "2026-01-20 16:05"
+    },
+    {
+      "external_id": "ctl-013-m0187",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Changing light through the seasons affects energy more than people expect. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-20 16:06"
+    },
+    {
+      "external_id": "ctl-013-m0188",
+      "role": "user",
+      "text": "Do people usually enjoy the first frost, or is it just me? I spent the evening on the cold wind, which felt pretty relaxing.",
+      "timestamp": "2026-01-20 16:07"
+    },
+    {
+      "external_id": "ctl-013-m0189",
+      "role": "user",
+      "text": "My favorite color is navy blue.",
+      "timestamp": "2026-01-20 16:08"
+    },
+    {
+      "external_id": "ctl-013-m0190",
+      "role": "assistant",
+      "text": "Noted, thanks for telling me.",
+      "timestamp": "2026-01-20 16:09"
+    },
+    {
+      "external_id": "ctl-013-m0191",
+      "role": "user",
+      "text": "I just moved to the Larchmont neighborhood.",
+      "timestamp": "2026-01-20 16:10"
+    },
+    {
+      "external_id": "ctl-013-m0192",
+      "role": "assistant",
+      "text": "Okay, good to know!",
+      "timestamp": "2026-01-20 16:11"
+    },
+    {
+      "external_id": "ctl-013-m0193",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. A warm drink and a blanket make grey days much nicer.",
+      "timestamp": "2026-01-20 16:12"
+    },
+    {
+      "external_id": "ctl-013-m0194",
+      "role": "user",
+      "text": "I'm not sure whether the cold wind is worth the effort.",
+      "timestamp": "2026-01-20 16:13"
+    },
+    {
+      "external_id": "ctl-013-m0195",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. A warm drink and a blanket make grey days much nicer. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-20 16:14"
+    },
+    {
+      "external_id": "ctl-013-m0196",
+      "role": "user",
+      "text": "I want to get better at a puzzle box this season.",
+      "timestamp": "2026-01-21 10:01"
+    },
+    {
+      "external_id": "ctl-013-m0197",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Shorter games work well when people are tired. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-21 10:02"
+    },
+    {
+      "external_id": "ctl-013-m0198",
+      "role": "user",
+      "text": "I want to get better at a long strategy game this season.",
+      "timestamp": "2026-01-21 10:03"
+    },
+    {
+      "external_id": "ctl-013-m0199",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Shorter games work well when people are tired. Let me know how it goes next time.",
+      "timestamp": "2026-01-21 10:04"
+    },
+    {
+      "external_id": "ctl-013-m0200",
+      "role": "user",
+      "text": "I tried a puzzle box recently and it turned out really satisfying.",
+      "timestamp": "2026-01-21 10:05"
+    },
+    {
+      "external_id": "ctl-013-m0201",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Teaching the rules with a practice round keeps everyone engaged. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-21 10:06"
+    },
+    {
+      "external_id": "ctl-013-m0202",
+      "role": "user",
+      "text": "I've been thinking about a word game quite a bit lately.",
+      "timestamp": "2026-01-21 10:07"
+    },
+    {
+      "external_id": "ctl-013-m0203",
+      "role": "user",
+      "text": "I want to get better at dumplings this season.",
+      "timestamp": "2026-01-22 15:01"
+    },
+    {
+      "external_id": "ctl-013-m0204",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Tasting as you go is the easiest way to get the seasoning right. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-22 15:02"
+    },
+    {
+      "external_id": "ctl-013-m0205",
+      "role": "user",
+      "text": "I spent the evening on pancakes, which felt harder than I thought. Something about roasted vegetables always makes me relax.",
+      "timestamp": "2026-01-22 15:03"
+    },
+    {
+      "external_id": "ctl-013-m0206",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. A squeeze of lemon at the end can brighten almost anything. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-22 15:04"
+    },
+    {
+      "external_id": "ctl-013-m0207",
+      "role": "user",
+      "text": "Do people usually enjoy roasted vegetables, or is it just me? Do people usually enjoy a mild curry, or is it just me?",
+      "timestamp": "2026-01-22 15:05"
+    },
+    {
+      "external_id": "ctl-013-m0208",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Low heat and patience usually make the biggest difference.",
+      "timestamp": "2026-01-22 15:06"
+    },
+    {
+      "external_id": "ctl-013-m0209",
+      "role": "user",
+      "text": "Have you got any thoughts on a tomato sauce?",
+      "timestamp": "2026-01-22 15:07"
+    },
+    {
+      "external_id": "ctl-013-m0210",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. A squeeze of lemon at the end can brighten almost anything. Small steps tend to add up over time.",
+      "timestamp": "2026-01-22 15:08"
+    },
+    {
+      "external_id": "ctl-013-m0211",
+      "role": "user",
+      "text": "A friend keeps recommending a tomato sauce to me.",
+      "timestamp": "2026-01-22 15:09"
+    },
+    {
+      "external_id": "ctl-013-m0212",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Prepping everything before you start makes the cooking calmer. Let me know how it goes next time.",
+      "timestamp": "2026-01-22 15:10"
+    },
+    {
+      "external_id": "ctl-013-m0213",
+      "role": "user",
+      "text": "I want to get better at pancakes this season. Have you got any thoughts on roasted vegetables?",
+      "timestamp": "2026-01-22 15:11"
+    },
+    {
+      "external_id": "ctl-013-m0214",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. A squeeze of lemon at the end can brighten almost anything. Small steps tend to add up over time.",
+      "timestamp": "2026-01-22 15:12"
+    },
+    {
+      "external_id": "ctl-013-m0215",
+      "role": "user",
+      "text": "A friend keeps recommending a tomato sauce to me.",
+      "timestamp": "2026-01-22 15:13"
+    },
+    {
+      "external_id": "ctl-013-m0216",
+      "role": "user",
+      "text": "A friend keeps recommending a quiet drama to me.",
+      "timestamp": "2026-01-23 09:01"
+    },
+    {
+      "external_id": "ctl-013-m0217",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Reading about how it was made can add a lot afterwards. Let me know how it goes next time.",
+      "timestamp": "2026-01-23 09:02"
+    },
+    {
+      "external_id": "ctl-013-m0218",
+      "role": "user",
+      "text": "I tried a slow documentary recently and it turned out better than expected. Have you got any thoughts on a science fiction epic?",
+      "timestamp": "2026-01-23 09:03"
+    },
+    {
+      "external_id": "ctl-013-m0219",
+      "role": "assistant",
+      "text": "That sounds wonderful. Sometimes a second viewing reveals details you missed the first time. Let me know how it goes next time.",
+      "timestamp": "2026-01-23 09:04"
+    },
+    {
+      "external_id": "ctl-013-m0220",
+      "role": "user",
+      "text": "I'm not sure whether a slow documentary is worth the effort.",
+      "timestamp": "2026-01-23 09:05"
+    },
+    {
+      "external_id": "ctl-013-m0221",
+      "role": "assistant",
+      "text": "That sounds like a good plan. Reading about how it was made can add a lot afterwards. Let me know how it goes next time.",
+      "timestamp": "2026-01-23 09:06"
+    },
+    {
+      "external_id": "ctl-013-m0222",
+      "role": "user",
+      "text": "I'm not sure whether a science fiction epic is worth the effort.",
+      "timestamp": "2026-01-23 09:07"
+    },
+    {
+      "external_id": "ctl-013-m0223",
+      "role": "assistant",
+      "text": "That sounds really pleasant. Watching with subtitles can make the dialogue easier to follow. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-23 09:08"
+    },
+    {
+      "external_id": "ctl-013-m0224",
+      "role": "user",
+      "text": "Do people usually enjoy a history book, or is it just me? Do people usually enjoy a travel memoir, or is it just me?",
+      "timestamp": "2026-01-24 14:01"
+    },
+    {
+      "external_id": "ctl-013-m0225",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Reading a few pages before bed is an easy habit to keep.",
+      "timestamp": "2026-01-24 14:02"
+    },
+    {
+      "external_id": "ctl-013-m0226",
+      "role": "user",
+      "text": "I'm not sure whether a poetry collection is worth the effort.",
+      "timestamp": "2026-01-24 14:03"
+    },
+    {
+      "external_id": "ctl-013-m0227",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Keeping a small notebook for favorite lines can be rewarding. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-24 14:04"
+    },
+    {
+      "external_id": "ctl-013-m0228",
+      "role": "user",
+      "text": "I tried a mystery novel recently and it turned out really satisfying.",
+      "timestamp": "2026-01-24 14:05"
+    },
+    {
+      "external_id": "ctl-013-m0229",
+      "role": "assistant",
+      "text": "That sounds really pleasant. Keeping a small notebook for favorite lines can be rewarding.",
+      "timestamp": "2026-01-24 14:06"
+    },
+    {
+      "external_id": "ctl-013-m0230",
+      "role": "user",
+      "text": "A friend keeps recommending a mystery novel to me.",
+      "timestamp": "2026-01-24 14:07"
+    },
+    {
+      "external_id": "ctl-013-m0231",
+      "role": "user",
+      "text": "I've been thinking about a mystery novel quite a bit lately.",
+      "timestamp": "2026-01-25 19:01"
+    },
+    {
+      "external_id": "ctl-013-m0232",
+      "role": "assistant",
+      "text": "That sounds like a good plan. Audiobooks can fill commutes and chores nicely. Small steps tend to add up over time.",
+      "timestamp": "2026-01-25 19:02"
+    },
+    {
+      "external_id": "ctl-013-m0233",
+      "role": "user",
+      "text": "I want to get better at a history book this season. I spent the evening on a mystery novel, which felt pretty relaxing.",
+      "timestamp": "2026-01-25 19:03"
+    },
+    {
+      "external_id": "ctl-013-m0234",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Audiobooks can fill commutes and chores nicely. Small steps tend to add up over time.",
+      "timestamp": "2026-01-25 19:04"
+    },
+    {
+      "external_id": "ctl-013-m0235",
+      "role": "user",
+      "text": "A friend keeps recommending a travel memoir to me.",
+      "timestamp": "2026-01-25 19:05"
+    },
+    {
+      "external_id": "ctl-013-m0236",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Keeping a small notebook for favorite lines can be rewarding. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-25 19:06"
+    },
+    {
+      "external_id": "ctl-013-m0237",
+      "role": "user",
+      "text": "I want to get better at a mystery novel this season. I tried a poetry collection recently and it turned out pretty relaxing.",
+      "timestamp": "2026-01-25 19:07"
+    },
+    {
+      "external_id": "ctl-013-m0238",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Audiobooks can fill commutes and chores nicely.",
+      "timestamp": "2026-01-25 19:08"
+    },
+    {
+      "external_id": "ctl-013-m0239",
+      "role": "user",
+      "text": "Something about a mushroom risotto always makes me relax.",
+      "timestamp": "2026-01-26 13:01"
+    },
+    {
+      "external_id": "ctl-013-m0240",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Low heat and patience usually make the biggest difference. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-26 13:02"
+    },
+    {
+      "external_id": "ctl-013-m0241",
+      "role": "user",
+      "text": "I want to get better at roasted vegetables this season.",
+      "timestamp": "2026-01-26 13:03"
+    },
+    {
+      "external_id": "ctl-013-m0242",
+      "role": "assistant",
+      "text": "That sounds worth continuing. Prepping everything before you start makes the cooking calmer. Let me know how it goes next time.",
+      "timestamp": "2026-01-26 13:04"
+    },
+    {
+      "external_id": "ctl-013-m0243",
+      "role": "user",
+      "text": "I tried a tomato sauce recently and it turned out harder than I thought.",
+      "timestamp": "2026-01-26 13:05"
+    },
+    {
+      "external_id": "ctl-013-m0244",
+      "role": "assistant",
+      "text": "That sounds really pleasant. Low heat and patience usually make the biggest difference. Small steps tend to add up over time.",
+      "timestamp": "2026-01-26 13:06"
+    },
+    {
+      "external_id": "ctl-013-m0245",
+      "role": "user",
+      "text": "I spent the evening on sourdough bread, which felt surprisingly fun.",
+      "timestamp": "2026-01-26 13:07"
+    },
+    {
+      "external_id": "ctl-013-m0246",
+      "role": "assistant",
+      "text": "That sounds really pleasant. Tasting as you go is the easiest way to get the seasoning right. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-26 13:08"
+    },
+    {
+      "external_id": "ctl-013-m0247",
+      "role": "user",
+      "text": "A friend keeps recommending sourdough bread to me.",
+      "timestamp": "2026-01-26 13:09"
+    },
+    {
+      "external_id": "ctl-013-m0248",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Tasting as you go is the easiest way to get the seasoning right. Small steps tend to add up over time.",
+      "timestamp": "2026-01-26 13:10"
+    },
+    {
+      "external_id": "ctl-013-m0249",
+      "role": "user",
+      "text": "Something about roasted vegetables always makes me relax.",
+      "timestamp": "2026-01-26 13:11"
+    },
+    {
+      "external_id": "ctl-013-m0250",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Tasting as you go is the easiest way to get the seasoning right. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-26 13:12"
+    },
+    {
+      "external_id": "ctl-013-m0251",
+      "role": "user",
+      "text": "A friend keeps recommending a tomato sauce to me.",
+      "timestamp": "2026-01-26 13:13"
+    },
+    {
+      "external_id": "ctl-013-m0252",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Low heat and patience usually make the biggest difference. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-26 13:14"
+    },
+    {
+      "external_id": "ctl-013-m0253",
+      "role": "user",
+      "text": "I'm not sure whether a puzzle box is worth the effort.",
+      "timestamp": "2026-01-27 18:01"
+    },
+    {
+      "external_id": "ctl-013-m0254",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. A snack break halfway can save a long game night. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-27 18:02"
+    },
+    {
+      "external_id": "ctl-013-m0255",
+      "role": "user",
+      "text": "A friend keeps recommending a trivia night to me.",
+      "timestamp": "2026-01-27 18:03"
+    },
+    {
+      "external_id": "ctl-013-m0256",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Shorter games work well when people are tired. Small steps tend to add up over time.",
+      "timestamp": "2026-01-27 18:04"
+    },
+    {
+      "external_id": "ctl-013-m0257",
+      "role": "user",
+      "text": "Have you got any thoughts on a trivia night?",
+      "timestamp": "2026-01-27 18:05"
+    },
+    {
+      "external_id": "ctl-013-m0258",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Shorter games work well when people are tired. Let me know how it goes next time.",
+      "timestamp": "2026-01-27 18:06"
+    },
+    {
+      "external_id": "ctl-013-m0259",
+      "role": "user",
+      "text": "I'm not sure whether a trivia night is worth the effort. Do people usually enjoy a puzzle box, or is it just me?",
+      "timestamp": "2026-01-27 18:07"
+    },
+    {
+      "external_id": "ctl-013-m0260",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Cooperative games are great for mixed experience levels. Let me know how it goes next time.",
+      "timestamp": "2026-01-27 18:08"
+    },
+    {
+      "external_id": "ctl-013-m0261",
+      "role": "user",
+      "text": "Have you got any thoughts on a word game? Something about a word game always makes me relax.",
+      "timestamp": "2026-01-27 18:09"
+    },
+    {
+      "external_id": "ctl-013-m0262",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Cooperative games are great for mixed experience levels. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-27 18:10"
+    },
+    {
+      "external_id": "ctl-013-m0263",
+      "role": "user",
+      "text": "Have you got any thoughts on a cooperative card game?",
+      "timestamp": "2026-01-27 18:11"
+    },
+    {
+      "external_id": "ctl-013-m0264",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Teaching the rules with a practice round keeps everyone engaged. Do you want a few more ideas about it?",
+      "timestamp": "2026-01-27 18:12"
+    },
+    {
+      "external_id": "ctl-013-m0265",
+      "role": "user",
+      "text": "I want to get better at a cooperative card game this season.",
+      "timestamp": "2026-01-27 18:13"
+    },
+    {
+      "external_id": "ctl-013-m0266",
+      "role": "user",
+      "text": "I tried rowing on the machine recently and it turned out surprisingly fun. I'm not sure whether a beginner yoga video is worth the effort.",
+      "timestamp": "2026-01-28 12:01"
+    },
+    {
+      "external_id": "ctl-013-m0267",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Rest days are part of training, not a break from it.",
+      "timestamp": "2026-01-28 12:02"
+    },
+    {
+      "external_id": "ctl-013-m0268",
+      "role": "user",
+      "text": "I tried swimming laps recently and it turned out pretty relaxing.",
+      "timestamp": "2026-01-28 12:03"
+    },
+    {
+      "external_id": "ctl-013-m0269",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Consistency matters more than intensity when building a habit. Small steps tend to add up over time.",
+      "timestamp": "2026-01-28 12:04"
+    },
+    {
+      "external_id": "ctl-013-m0270",
+      "role": "user",
+      "text": "I want to get better at some stair climbing this season. I've been thinking about a long walk quite a bit lately.",
+      "timestamp": "2026-01-28 12:05"
+    },
+    {
+      "external_id": "ctl-013-m0271",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Rest days are part of training, not a break from it. Let me know how it goes next time.",
+      "timestamp": "2026-01-28 12:06"
+    },
+    {
+      "external_id": "ctl-013-m0272",
+      "role": "user",
+      "text": "I want to get better at a long walk this season. I spent the evening on some stair climbing, which felt harder than I thought.",
+      "timestamp": "2026-01-28 12:07"
+    },
+    {
+      "external_id": "ctl-013-m0273",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Rest days are part of training, not a break from it. Small steps tend to add up over time.",
+      "timestamp": "2026-01-28 12:08"
+    },
+    {
+      "external_id": "ctl-013-m0274",
+      "role": "user",
+      "text": "Do people usually enjoy a beginner yoga video, or is it just me? Honestly, a stretching routine was the highlight of my week.",
+      "timestamp": "2026-01-28 12:09"
+    },
+    {
+      "external_id": "ctl-013-m0275",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Consistency matters more than intensity when building a habit. It could be nice to share it with someone too.",
+      "timestamp": "2026-01-28 12:10"
+    },
+    {
+      "external_id": "ctl-013-m0276",
+      "role": "user",
+      "text": "Do people usually enjoy a stretching routine, or is it just me?",
+      "timestamp": "2026-01-28 12:11"
+    },
+    {
+      "external_id": "ctl-013-m0277",
+      "role": "user",
+      "text": "I spent the evening on a mystery novel, which felt surprisingly fun. Do people usually enjoy a mystery novel, or is it just me?",
+      "timestamp": "2026-02-01 17:01"
+    },
+    {
+      "external_id": "ctl-013-m0278",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Audiobooks can fill commutes and chores nicely. Let me know how it goes next time.",
+      "timestamp": "2026-02-01 17:02"
+    },
+    {
+      "external_id": "ctl-013-m0279",
+      "role": "user",
+      "text": "I tried a history book recently and it turned out surprisingly fun. Do people usually enjoy a biography, or is it just me?",
+      "timestamp": "2026-02-01 17:03"
+    },
+    {
+      "external_id": "ctl-013-m0280",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Keeping a small notebook for favorite lines can be rewarding. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-01 17:04"
+    },
+    {
+      "external_id": "ctl-013-m0281",
+      "role": "user",
+      "text": "Honestly, a biography was the highlight of my week.",
+      "timestamp": "2026-02-01 17:05"
+    },
+    {
+      "external_id": "ctl-013-m0282",
+      "role": "assistant",
+      "text": "That sounds fun. Audiobooks can fill commutes and chores nicely.",
+      "timestamp": "2026-02-01 17:06"
+    },
+    {
+      "external_id": "ctl-013-m0283",
+      "role": "user",
+      "text": "I've been thinking about a poetry collection quite a bit lately. Have you got any thoughts on a mystery novel?",
+      "timestamp": "2026-02-01 17:07"
+    },
+    {
+      "external_id": "ctl-013-m0284",
+      "role": "user",
+      "text": "My family doctor is Dr. Kowalski.",
+      "timestamp": "2026-02-01 17:08"
+    },
+    {
+      "external_id": "ctl-013-m0285",
+      "role": "assistant",
+      "text": "That sounds like a good plan. Keeping a small notebook for favorite lines can be rewarding. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-01 17:09"
+    },
+    {
+      "external_id": "ctl-013-m0286",
+      "role": "user",
+      "text": "Something about a mystery novel always makes me relax.",
+      "timestamp": "2026-02-01 17:10"
+    },
+    {
+      "external_id": "ctl-013-m0287",
+      "role": "user",
+      "text": "I spent the evening on a stretching routine, which felt really satisfying.",
+      "timestamp": "2026-02-02 11:01"
+    },
+    {
+      "external_id": "ctl-013-m0288",
+      "role": "assistant",
+      "text": "That sounds like a good plan. Warming up properly lowers the risk of small injuries. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-02 11:02"
+    },
+    {
+      "external_id": "ctl-013-m0289",
+      "role": "user",
+      "text": "I tried a long walk recently and it turned out better than expected.",
+      "timestamp": "2026-02-02 11:03"
+    },
+    {
+      "external_id": "ctl-013-m0290",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Tracking how you feel can be more useful than tracking numbers. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-02 11:04"
+    },
+    {
+      "external_id": "ctl-013-m0291",
+      "role": "user",
+      "text": "I tried a beginner yoga video recently and it turned out just okay.",
+      "timestamp": "2026-02-02 11:05"
+    },
+    {
+      "external_id": "ctl-013-m0292",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Warming up properly lowers the risk of small injuries.",
+      "timestamp": "2026-02-02 11:06"
+    },
+    {
+      "external_id": "ctl-013-m0293",
+      "role": "user",
+      "text": "I want to get better at a stretching routine this season.",
+      "timestamp": "2026-02-02 11:07"
+    },
+    {
+      "external_id": "ctl-013-m0294",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Consistency matters more than intensity when building a habit. Small steps tend to add up over time.",
+      "timestamp": "2026-02-02 11:08"
+    },
+    {
+      "external_id": "ctl-013-m0295",
+      "role": "user",
+      "text": "I want to get better at some stair climbing this season.",
+      "timestamp": "2026-02-02 11:09"
+    },
+    {
+      "external_id": "ctl-013-m0296",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Rest days are part of training, not a break from it. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-02 11:10"
+    },
+    {
+      "external_id": "ctl-013-m0297",
+      "role": "user",
+      "text": "I want to get better at a stretching routine this season.",
+      "timestamp": "2026-02-02 11:11"
+    },
+    {
+      "external_id": "ctl-013-m0298",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Consistency matters more than intensity when building a habit. Let me know how it goes next time.",
+      "timestamp": "2026-02-02 11:12"
+    },
+    {
+      "external_id": "ctl-013-m0299",
+      "role": "user",
+      "text": "I spent the evening on some stair climbing, which felt surprisingly fun.",
+      "timestamp": "2026-02-02 11:13"
+    },
+    {
+      "external_id": "ctl-013-m0300",
+      "role": "user",
+      "text": "Honestly, a lentil soup was the highlight of my week. I tried a tomato sauce recently and it turned out better than expected.",
+      "timestamp": "2026-02-03 16:01"
+    },
+    {
+      "external_id": "ctl-013-m0301",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. A squeeze of lemon at the end can brighten almost anything. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-03 16:02"
+    },
+    {
+      "external_id": "ctl-013-m0302",
+      "role": "user",
+      "text": "Have you got any thoughts on a mushroom risotto? I tried a lentil soup recently and it turned out just okay.",
+      "timestamp": "2026-02-03 16:03"
+    },
+    {
+      "external_id": "ctl-013-m0303",
+      "role": "assistant",
+      "text": "That sounds worth continuing. Prepping everything before you start makes the cooking calmer.",
+      "timestamp": "2026-02-03 16:04"
+    },
+    {
+      "external_id": "ctl-013-m0304",
+      "role": "user",
+      "text": "Something about pancakes always makes me relax.",
+      "timestamp": "2026-02-03 16:05"
+    },
+    {
+      "external_id": "ctl-013-m0305",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Prepping everything before you start makes the cooking calmer. Let me know how it goes next time.",
+      "timestamp": "2026-02-03 16:06"
+    },
+    {
+      "external_id": "ctl-013-m0306",
+      "role": "user",
+      "text": "I switched to a bigger storage unit, it's number 334.",
+      "timestamp": "2026-02-03 16:07"
+    },
+    {
+      "external_id": "ctl-013-m0307",
+      "role": "assistant",
+      "text": "Got it, I'll keep that in mind.",
+      "timestamp": "2026-02-03 16:08"
+    },
+    {
+      "external_id": "ctl-013-m0308",
+      "role": "user",
+      "text": "Something about a mild curry always makes me relax.",
+      "timestamp": "2026-02-03 16:09"
+    },
+    {
+      "external_id": "ctl-013-m0309",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Low heat and patience usually make the biggest difference. Small steps tend to add up over time.",
+      "timestamp": "2026-02-03 16:10"
+    },
+    {
+      "external_id": "ctl-013-m0310",
+      "role": "user",
+      "text": "I'm not sure whether a lentil soup is worth the effort.",
+      "timestamp": "2026-02-03 16:11"
+    },
+    {
+      "external_id": "ctl-013-m0311",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Tasting as you go is the easiest way to get the seasoning right.",
+      "timestamp": "2026-02-03 16:12"
+    },
+    {
+      "external_id": "ctl-013-m0312",
+      "role": "user",
+      "text": "Honestly, a mushroom risotto was the highlight of my week.",
+      "timestamp": "2026-02-03 16:13"
+    },
+    {
+      "external_id": "ctl-013-m0313",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Low heat and patience usually make the biggest difference. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-03 16:14"
+    },
+    {
+      "external_id": "ctl-013-m0314",
+      "role": "user",
+      "text": "I've been thinking about a muddy valley route quite a bit lately.",
+      "timestamp": "2026-02-04 10:01"
+    },
+    {
+      "external_id": "ctl-013-m0315",
+      "role": "assistant",
+      "text": "That sounds like a good plan. Starting early means quieter trails and cooler air. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-04 10:02"
+    },
+    {
+      "external_id": "ctl-013-m0316",
+      "role": "user",
+      "text": "I tried a forest trail recently and it turned out really satisfying. I want to get better at a muddy valley route this season.",
+      "timestamp": "2026-02-04 10:03"
+    },
+    {
+      "external_id": "ctl-013-m0317",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Starting early means quieter trails and cooler air.",
+      "timestamp": "2026-02-04 10:04"
+    },
+    {
+      "external_id": "ctl-013-m0318",
+      "role": "user",
+      "text": "I tried the ridge path recently and it turned out just okay.",
+      "timestamp": "2026-02-04 10:05"
+    },
+    {
+      "external_id": "ctl-013-m0319",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Bringing more water than you think you need is always wise. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-04 10:06"
+    },
+    {
+      "external_id": "ctl-013-m0320",
+      "role": "user",
+      "text": "I spent the evening on a hill near the river, which felt just okay.",
+      "timestamp": "2026-02-04 10:07"
+    },
+    {
+      "external_id": "ctl-013-m0321",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Starting early means quieter trails and cooler air. Let me know how it goes next time.",
+      "timestamp": "2026-02-04 10:08"
+    },
+    {
+      "external_id": "ctl-013-m0322",
+      "role": "user",
+      "text": "A friend keeps recommending a forest trail to me. Have you got any thoughts on a lakeside loop?",
+      "timestamp": "2026-02-04 10:09"
+    },
+    {
+      "external_id": "ctl-013-m0323",
+      "role": "assistant",
+      "text": "That sounds fun. Starting early means quieter trails and cooler air. Small steps tend to add up over time.",
+      "timestamp": "2026-02-04 10:10"
+    },
+    {
+      "external_id": "ctl-013-m0324",
+      "role": "user",
+      "text": "I spent the evening on a forest trail, which felt harder than I thought.",
+      "timestamp": "2026-02-04 10:11"
+    },
+    {
+      "external_id": "ctl-013-m0325",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Layers help a lot because the weather on a slope changes quickly.",
+      "timestamp": "2026-02-04 10:12"
+    },
+    {
+      "external_id": "ctl-013-m0326",
+      "role": "user",
+      "text": "A friend keeps recommending a muddy valley route to me.",
+      "timestamp": "2026-02-04 10:13"
+    },
+    {
+      "external_id": "ctl-013-m0327",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Good socks matter almost as much as good boots. Let me know how it goes next time.",
+      "timestamp": "2026-02-04 10:14"
+    },
+    {
+      "external_id": "ctl-013-m0328",
+      "role": "user",
+      "text": "I spent the evening on a word game, which felt better than expected.",
+      "timestamp": "2026-02-05 15:01"
+    },
+    {
+      "external_id": "ctl-013-m0329",
+      "role": "assistant",
+      "text": "That sounds wonderful. Shorter games work well when people are tired. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-05 15:02"
+    },
+    {
+      "external_id": "ctl-013-m0330",
+      "role": "user",
+      "text": "I'm not sure whether a trivia night is worth the effort. A friend keeps recommending a cooperative card game to me.",
+      "timestamp": "2026-02-05 15:03"
+    },
+    {
+      "external_id": "ctl-013-m0331",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Teaching the rules with a practice round keeps everyone engaged. Small steps tend to add up over time.",
+      "timestamp": "2026-02-05 15:04"
+    },
+    {
+      "external_id": "ctl-013-m0332",
+      "role": "user",
+      "text": "I spent the evening on a puzzle box, which felt better than expected.",
+      "timestamp": "2026-02-05 15:05"
+    },
+    {
+      "external_id": "ctl-013-m0333",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Teaching the rules with a practice round keeps everyone engaged. Let me know how it goes next time.",
+      "timestamp": "2026-02-05 15:06"
+    },
+    {
+      "external_id": "ctl-013-m0334",
+      "role": "user",
+      "text": "I'm not sure whether a quick dice game is worth the effort. I want to get better at a puzzle box this season.",
+      "timestamp": "2026-02-05 15:07"
+    },
+    {
+      "external_id": "ctl-013-m0335",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Cooperative games are great for mixed experience levels. Small steps tend to add up over time.",
+      "timestamp": "2026-02-05 15:08"
+    },
+    {
+      "external_id": "ctl-013-m0336",
+      "role": "user",
+      "text": "I tried a long strategy game recently and it turned out really satisfying.",
+      "timestamp": "2026-02-05 15:09"
+    },
+    {
+      "external_id": "ctl-013-m0337",
+      "role": "user",
+      "text": "Do people usually enjoy a foggy morning, or is it just me?",
+      "timestamp": "2026-02-06 09:01"
+    },
+    {
+      "external_id": "ctl-013-m0338",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. A small umbrella in your bag is rarely a bad idea. Small steps tend to add up over time.",
+      "timestamp": "2026-02-06 09:02"
+    },
+    {
+      "external_id": "ctl-013-m0339",
+      "role": "user",
+      "text": "I tried the drizzle recently and it turned out surprisingly fun.",
+      "timestamp": "2026-02-06 09:03"
+    },
+    {
+      "external_id": "ctl-013-m0340",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. A small umbrella in your bag is rarely a bad idea. Small steps tend to add up over time.",
+      "timestamp": "2026-02-06 09:04"
+    },
+    {
+      "external_id": "ctl-013-m0341",
+      "role": "user",
+      "text": "I've been thinking about a thunderstorm quite a bit lately.",
+      "timestamp": "2026-02-06 09:05"
+    },
+    {
+      "external_id": "ctl-013-m0342",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Checking the forecast the night before saves some surprises. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-06 09:06"
+    },
+    {
+      "external_id": "ctl-013-m0343",
+      "role": "user",
+      "text": "Honestly, a foggy morning was the highlight of my week. A friend keeps recommending a thunderstorm to me.",
+      "timestamp": "2026-02-06 09:07"
+    },
+    {
+      "external_id": "ctl-013-m0344",
+      "role": "assistant",
+      "text": "That sounds fun. Changing light through the seasons affects energy more than people expect. Let me know how it goes next time.",
+      "timestamp": "2026-02-06 09:08"
+    },
+    {
+      "external_id": "ctl-013-m0345",
+      "role": "user",
+      "text": "My dog is called Nimbus.",
+      "timestamp": "2026-02-07 14:01"
+    },
+    {
+      "external_id": "ctl-013-m0346",
+      "role": "assistant",
+      "text": "Got it, I'll keep that in mind.",
+      "timestamp": "2026-02-07 14:02"
+    },
+    {
+      "external_id": "ctl-013-m0347",
+      "role": "user",
+      "text": "Something about some stair climbing always makes me relax. I've been thinking about swimming laps quite a bit lately.",
+      "timestamp": "2026-02-07 14:03"
+    },
+    {
+      "external_id": "ctl-013-m0348",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Tracking how you feel can be more useful than tracking numbers. Small steps tend to add up over time.",
+      "timestamp": "2026-02-07 14:04"
+    },
+    {
+      "external_id": "ctl-013-m0349",
+      "role": "user",
+      "text": "I tried a long walk recently and it turned out really satisfying. I'm not sure whether a long walk is worth the effort.",
+      "timestamp": "2026-02-07 14:05"
+    },
+    {
+      "external_id": "ctl-013-m0350",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Warming up properly lowers the risk of small injuries.",
+      "timestamp": "2026-02-07 14:06"
+    },
+    {
+      "external_id": "ctl-013-m0351",
+      "role": "user",
+      "text": "Do people usually enjoy swimming laps, or is it just me? Honestly, rowing on the machine was the highlight of my week.",
+      "timestamp": "2026-02-07 14:07"
+    },
+    {
+      "external_id": "ctl-013-m0352",
+      "role": "assistant",
+      "text": "That sounds wonderful. Warming up properly lowers the risk of small injuries. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-07 14:08"
+    },
+    {
+      "external_id": "ctl-013-m0353",
+      "role": "user",
+      "text": "I tried swimming laps recently and it turned out surprisingly fun.",
+      "timestamp": "2026-02-07 14:09"
+    },
+    {
+      "external_id": "ctl-013-m0354",
+      "role": "assistant",
+      "text": "That sounds wonderful. Rest days are part of training, not a break from it.",
+      "timestamp": "2026-02-07 14:10"
+    },
+    {
+      "external_id": "ctl-013-m0355",
+      "role": "user",
+      "text": "I'm not sure whether swimming laps is worth the effort.",
+      "timestamp": "2026-02-07 14:11"
+    },
+    {
+      "external_id": "ctl-013-m0356",
+      "role": "user",
+      "text": "I've been thinking about a mushroom risotto quite a bit lately.",
+      "timestamp": "2026-02-08 19:01"
+    },
+    {
+      "external_id": "ctl-013-m0357",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Prepping everything before you start makes the cooking calmer. Let me know how it goes next time.",
+      "timestamp": "2026-02-08 19:02"
+    },
+    {
+      "external_id": "ctl-013-m0358",
+      "role": "user",
+      "text": "I've been thinking about roasted vegetables quite a bit lately. I tried sourdough bread recently and it turned out better than expected.",
+      "timestamp": "2026-02-08 19:03"
+    },
+    {
+      "external_id": "ctl-013-m0359",
+      "role": "assistant",
+      "text": "That sounds fun. Prepping everything before you start makes the cooking calmer.",
+      "timestamp": "2026-02-08 19:04"
+    },
+    {
+      "external_id": "ctl-013-m0360",
+      "role": "user",
+      "text": "Something about a mild curry always makes me relax. Do people usually enjoy roasted vegetables, or is it just me?",
+      "timestamp": "2026-02-08 19:05"
+    },
+    {
+      "external_id": "ctl-013-m0361",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Tasting as you go is the easiest way to get the seasoning right. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-08 19:06"
+    },
+    {
+      "external_id": "ctl-013-m0362",
+      "role": "user",
+      "text": "Something about a tomato sauce always makes me relax. I want to get better at roasted vegetables this season.",
+      "timestamp": "2026-02-08 19:07"
+    },
+    {
+      "external_id": "ctl-013-m0363",
+      "role": "assistant",
+      "text": "That sounds like a good plan. A squeeze of lemon at the end can brighten almost anything. Let me know how it goes next time.",
+      "timestamp": "2026-02-08 19:08"
+    },
+    {
+      "external_id": "ctl-013-m0364",
+      "role": "user",
+      "text": "I'm not sure whether sourdough bread is worth the effort.",
+      "timestamp": "2026-02-08 19:09"
+    },
+    {
+      "external_id": "ctl-013-m0365",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Tasting as you go is the easiest way to get the seasoning right. Small steps tend to add up over time.",
+      "timestamp": "2026-02-08 19:10"
+    },
+    {
+      "external_id": "ctl-013-m0366",
+      "role": "user",
+      "text": "I grew up in Adelaide.",
+      "timestamp": "2026-02-08 19:11"
+    },
+    {
+      "external_id": "ctl-013-m0367",
+      "role": "user",
+      "text": "I want to get better at roasted vegetables this season. I want to get better at a mushroom risotto this season.",
+      "timestamp": "2026-02-08 19:12"
+    },
+    {
+      "external_id": "ctl-013-m0368",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Prepping everything before you start makes the cooking calmer. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-08 19:13"
+    },
+    {
+      "external_id": "ctl-013-m0369",
+      "role": "user",
+      "text": "Do people usually enjoy a tomato sauce, or is it just me? Do people usually enjoy a mild curry, or is it just me?",
+      "timestamp": "2026-02-08 19:14"
+    },
+    {
+      "external_id": "ctl-013-m0370",
+      "role": "user",
+      "text": "Something about some film scores always makes me relax. I've been thinking about a live concert recording quite a bit lately.",
+      "timestamp": "2026-02-09 13:01"
+    },
+    {
+      "external_id": "ctl-013-m0371",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Going back to an artist's early work often explains their later style. Small steps tend to add up over time.",
+      "timestamp": "2026-02-09 13:02"
+    },
+    {
+      "external_id": "ctl-013-m0372",
+      "role": "user",
+      "text": "I tried a choir piece recently and it turned out better than expected.",
+      "timestamp": "2026-02-09 13:03"
+    },
+    {
+      "external_id": "ctl-013-m0373",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. A playlist for a specific mood can be surprisingly useful. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-09 13:04"
+    },
+    {
+      "external_id": "ctl-013-m0374",
+      "role": "user",
+      "text": "Something about a jazz record always makes me relax.",
+      "timestamp": "2026-02-09 13:05"
+    },
+    {
+      "external_id": "ctl-013-m0375",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Listening on decent headphones can change how a record feels. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-09 13:06"
+    },
+    {
+      "external_id": "ctl-013-m0376",
+      "role": "user",
+      "text": "Have you got any thoughts on sourdough bread? I spent the evening on a tomato sauce, which felt harder than I thought.",
+      "timestamp": "2026-02-10 18:01"
+    },
+    {
+      "external_id": "ctl-013-m0377",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Low heat and patience usually make the biggest difference. Let me know how it goes next time.",
+      "timestamp": "2026-02-10 18:02"
+    },
+    {
+      "external_id": "ctl-013-m0378",
+      "role": "user",
+      "text": "I've been thinking about a mushroom risotto quite a bit lately. I'm not sure whether sourdough bread is worth the effort.",
+      "timestamp": "2026-02-10 18:03"
+    },
+    {
+      "external_id": "ctl-013-m0379",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Prepping everything before you start makes the cooking calmer. Let me know how it goes next time.",
+      "timestamp": "2026-02-10 18:04"
+    },
+    {
+      "external_id": "ctl-013-m0380",
+      "role": "user",
+      "text": "I want to get better at roasted vegetables this season. Do people usually enjoy roasted vegetables, or is it just me?",
+      "timestamp": "2026-02-10 18:05"
+    },
+    {
+      "external_id": "ctl-013-m0381",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Tasting as you go is the easiest way to get the seasoning right. Let me know how it goes next time.",
+      "timestamp": "2026-02-10 18:06"
+    },
+    {
+      "external_id": "ctl-013-m0382",
+      "role": "user",
+      "text": "Something about street murals always makes me relax.",
+      "timestamp": "2026-02-11 12:01"
+    },
+    {
+      "external_id": "ctl-013-m0383",
+      "role": "assistant",
+      "text": "That sounds really pleasant. Small daily sketches build skill faster than rare long sessions. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-11 12:02"
+    },
+    {
+      "external_id": "ctl-013-m0384",
+      "role": "user",
+      "text": "I spent the evening on some charcoal drawings, which felt lovely. Something about some charcoal drawings always makes me relax.",
+      "timestamp": "2026-02-11 12:03"
+    },
+    {
+      "external_id": "ctl-013-m0385",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Small daily sketches build skill faster than rare long sessions. Small steps tend to add up over time.",
+      "timestamp": "2026-02-11 12:04"
+    },
+    {
+      "external_id": "ctl-013-m0386",
+      "role": "user",
+      "text": "I want to get better at a pottery class this season.",
+      "timestamp": "2026-02-11 12:05"
+    },
+    {
+      "external_id": "ctl-013-m0387",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Natural light is the kindest for judging colors.",
+      "timestamp": "2026-02-11 12:06"
+    },
+    {
+      "external_id": "ctl-013-m0388",
+      "role": "user",
+      "text": "Have you got any thoughts on a museum exhibit? Honestly, a museum exhibit was the highlight of my week.",
+      "timestamp": "2026-02-11 12:07"
+    },
+    {
+      "external_id": "ctl-013-m0389",
+      "role": "assistant",
+      "text": "That sounds wonderful. Visiting a gallery slowly, room by room, makes it less tiring. Small steps tend to add up over time.",
+      "timestamp": "2026-02-11 12:08"
+    },
+    {
+      "external_id": "ctl-013-m0390",
+      "role": "user",
+      "text": "I want to get better at a watercolor sketch this season.",
+      "timestamp": "2026-02-11 12:09"
+    },
+    {
+      "external_id": "ctl-013-m0391",
+      "role": "user",
+      "text": "Honestly, a mild curry was the highlight of my week.",
+      "timestamp": "2026-02-12 17:01"
+    },
+    {
+      "external_id": "ctl-013-m0392",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Low heat and patience usually make the biggest difference. Small steps tend to add up over time.",
+      "timestamp": "2026-02-12 17:02"
+    },
+    {
+      "external_id": "ctl-013-m0393",
+      "role": "user",
+      "text": "I tried pancakes recently and it turned out a bit disappointing. A friend keeps recommending a mild curry to me.",
+      "timestamp": "2026-02-12 17:03"
+    },
+    {
+      "external_id": "ctl-013-m0394",
+      "role": "assistant",
+      "text": "That sounds fun. Tasting as you go is the easiest way to get the seasoning right. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-12 17:04"
+    },
+    {
+      "external_id": "ctl-013-m0395",
+      "role": "user",
+      "text": "I'm not sure whether roasted vegetables is worth the effort.",
+      "timestamp": "2026-02-12 17:05"
+    },
+    {
+      "external_id": "ctl-013-m0396",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. A squeeze of lemon at the end can brighten almost anything. Small steps tend to add up over time.",
+      "timestamp": "2026-02-12 17:06"
+    },
+    {
+      "external_id": "ctl-013-m0397",
+      "role": "user",
+      "text": "A friend keeps recommending a hill near the river to me.",
+      "timestamp": "2026-02-13 11:01"
+    },
+    {
+      "external_id": "ctl-013-m0398",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Good socks matter almost as much as good boots. Small steps tend to add up over time.",
+      "timestamp": "2026-02-13 11:02"
+    },
+    {
+      "external_id": "ctl-013-m0399",
+      "role": "user",
+      "text": "I'm not sure whether a forest trail is worth the effort.",
+      "timestamp": "2026-02-13 11:03"
+    },
+    {
+      "external_id": "ctl-013-m0400",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Starting early means quieter trails and cooler air. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-13 11:04"
+    },
+    {
+      "external_id": "ctl-013-m0401",
+      "role": "user",
+      "text": "Honestly, the ridge path was the highlight of my week.",
+      "timestamp": "2026-02-13 11:05"
+    },
+    {
+      "external_id": "ctl-013-m0402",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Starting early means quieter trails and cooler air. Small steps tend to add up over time.",
+      "timestamp": "2026-02-13 11:06"
+    },
+    {
+      "external_id": "ctl-013-m0403",
+      "role": "user",
+      "text": "I want to get better at a herb box this season. I want to get better at climbing beans this season.",
+      "timestamp": "2026-02-14 16:01"
+    },
+    {
+      "external_id": "ctl-013-m0404",
+      "role": "assistant",
+      "text": "That sounds really pleasant. Checking the leaves underneath often catches pests early. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-14 16:02"
+    },
+    {
+      "external_id": "ctl-013-m0405",
+      "role": "user",
+      "text": "Honestly, climbing beans was the highlight of my week.",
+      "timestamp": "2026-02-14 16:03"
+    },
+    {
+      "external_id": "ctl-013-m0406",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Watering in the morning helps the soil stay moist through the day. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-14 16:04"
+    },
+    {
+      "external_id": "ctl-013-m0407",
+      "role": "user",
+      "text": "Do people usually enjoy climbing beans, or is it just me?",
+      "timestamp": "2026-02-14 16:05"
+    },
+    {
+      "external_id": "ctl-013-m0408",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Checking the leaves underneath often catches pests early. Small steps tend to add up over time.",
+      "timestamp": "2026-02-14 16:06"
+    },
+    {
+      "external_id": "ctl-013-m0409",
+      "role": "user",
+      "text": "I tried a herb box recently and it turned out really satisfying. I tried some sunflowers recently and it turned out really satisfying.",
+      "timestamp": "2026-02-14 16:07"
+    },
+    {
+      "external_id": "ctl-013-m0410",
+      "role": "assistant",
+      "text": "That sounds really pleasant. Rotating where you plant things keeps the soil healthier. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-14 16:08"
+    },
+    {
+      "external_id": "ctl-013-m0411",
+      "role": "user",
+      "text": "My sister is in hotel room 525 for the conference.",
+      "timestamp": "2026-02-14 16:09"
+    },
+    {
+      "external_id": "ctl-013-m0412",
+      "role": "assistant",
+      "text": "Okay, good to know!",
+      "timestamp": "2026-02-14 16:10"
+    },
+    {
+      "external_id": "ctl-013-m0413",
+      "role": "user",
+      "text": "I spent the evening on lettuce, which felt better than expected.",
+      "timestamp": "2026-02-14 16:11"
+    },
+    {
+      "external_id": "ctl-013-m0414",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Mulch keeps weeds down and holds moisture in. Let me know how it goes next time.",
+      "timestamp": "2026-02-14 16:12"
+    },
+    {
+      "external_id": "ctl-013-m0415",
+      "role": "user",
+      "text": "I've been thinking about a compost pile quite a bit lately.",
+      "timestamp": "2026-02-14 16:13"
+    },
+    {
+      "external_id": "ctl-013-m0416",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Rotating where you plant things keeps the soil healthier. Small steps tend to add up over time.",
+      "timestamp": "2026-02-14 16:14"
+    },
+    {
+      "external_id": "ctl-013-m0417",
+      "role": "user",
+      "text": "Have you got any thoughts on a travel memoir? I've been thinking about some short stories quite a bit lately.",
+      "timestamp": "2026-02-15 10:01"
+    },
+    {
+      "external_id": "ctl-013-m0418",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Keeping a small notebook for favorite lines can be rewarding. Small steps tend to add up over time.",
+      "timestamp": "2026-02-15 10:02"
+    },
+    {
+      "external_id": "ctl-013-m0419",
+      "role": "user",
+      "text": "I want to get better at a travel memoir this season.",
+      "timestamp": "2026-02-15 10:03"
+    },
+    {
+      "external_id": "ctl-013-m0420",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. It's fine to abandon a book that isn't working for you. Let me know how it goes next time.",
+      "timestamp": "2026-02-15 10:04"
+    },
+    {
+      "external_id": "ctl-013-m0421",
+      "role": "user",
+      "text": "Honestly, a mystery novel was the highlight of my week.",
+      "timestamp": "2026-02-15 10:05"
+    },
+    {
+      "external_id": "ctl-013-m0422",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Audiobooks can fill commutes and chores nicely. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-15 10:06"
+    },
+    {
+      "external_id": "ctl-013-m0423",
+      "role": "user",
+      "text": "I want to get better at a history book this season.",
+      "timestamp": "2026-02-15 10:07"
+    },
+    {
+      "external_id": "ctl-013-m0424",
+      "role": "user",
+      "text": "I've been thinking about a mystery novel quite a bit lately.",
+      "timestamp": "2026-02-16 15:01"
+    },
+    {
+      "external_id": "ctl-013-m0425",
+      "role": "assistant",
+      "text": "That sounds fun. Audiobooks can fill commutes and chores nicely. Let me know how it goes next time.",
+      "timestamp": "2026-02-16 15:02"
+    },
+    {
+      "external_id": "ctl-013-m0426",
+      "role": "user",
+      "text": "I want to get better at some short stories this season. Do people usually enjoy a mystery novel, or is it just me?",
+      "timestamp": "2026-02-16 15:03"
+    },
+    {
+      "external_id": "ctl-013-m0427",
+      "role": "assistant",
+      "text": "That sounds wonderful. Audiobooks can fill commutes and chores nicely. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-16 15:04"
+    },
+    {
+      "external_id": "ctl-013-m0428",
+      "role": "user",
+      "text": "I tried a history book recently and it turned out lovely. I want to get better at a history book this season.",
+      "timestamp": "2026-02-16 15:05"
+    },
+    {
+      "external_id": "ctl-013-m0429",
+      "role": "user",
+      "text": "My boss is on flight AA 466 to the wedding.",
+      "timestamp": "2026-02-16 15:06"
+    },
+    {
+      "external_id": "ctl-013-m0430",
+      "role": "assistant",
+      "text": "Okay, good to know!",
+      "timestamp": "2026-02-16 15:07"
+    },
+    {
+      "external_id": "ctl-013-m0431",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Reading a few pages before bed is an easy habit to keep. Small steps tend to add up over time.",
+      "timestamp": "2026-02-16 15:08"
+    },
+    {
+      "external_id": "ctl-013-m0432",
+      "role": "user",
+      "text": "Have you got any thoughts on some short stories? I've been thinking about a travel memoir quite a bit lately.",
+      "timestamp": "2026-02-16 15:09"
+    },
+    {
+      "external_id": "ctl-013-m0433",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Keeping a small notebook for favorite lines can be rewarding. Let me know how it goes next time.",
+      "timestamp": "2026-02-16 15:10"
+    },
+    {
+      "external_id": "ctl-013-m0434",
+      "role": "user",
+      "text": "I've been thinking about a mystery novel quite a bit lately.",
+      "timestamp": "2026-02-16 15:11"
+    },
+    {
+      "external_id": "ctl-013-m0435",
+      "role": "user",
+      "text": "I want to get better at some short stories this season. I've been thinking about a poetry collection quite a bit lately.",
+      "timestamp": "2026-02-17 09:01"
+    },
+    {
+      "external_id": "ctl-013-m0436",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Audiobooks can fill commutes and chores nicely. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-17 09:02"
+    },
+    {
+      "external_id": "ctl-013-m0437",
+      "role": "user",
+      "text": "I want to get better at some short stories this season.",
+      "timestamp": "2026-02-17 09:03"
+    },
+    {
+      "external_id": "ctl-013-m0438",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. It's fine to abandon a book that isn't working for you. Let me know how it goes next time.",
+      "timestamp": "2026-02-17 09:04"
+    },
+    {
+      "external_id": "ctl-013-m0439",
+      "role": "user",
+      "text": "I spent the evening on a history book, which felt harder than I thought.",
+      "timestamp": "2026-02-17 09:05"
+    },
+    {
+      "external_id": "ctl-013-m0440",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Keeping a small notebook for favorite lines can be rewarding. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-17 09:06"
+    },
+    {
+      "external_id": "ctl-013-m0441",
+      "role": "user",
+      "text": "I spent the evening on a travel memoir, which felt just okay. Have you got any thoughts on a mystery novel?",
+      "timestamp": "2026-02-17 09:07"
+    },
+    {
+      "external_id": "ctl-013-m0442",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. It's fine to abandon a book that isn't working for you. Let me know how it goes next time.",
+      "timestamp": "2026-02-17 09:08"
+    },
+    {
+      "external_id": "ctl-013-m0443",
+      "role": "user",
+      "text": "I spent the evening on an old western, which felt harder than I thought.",
+      "timestamp": "2026-02-18 14:01"
+    },
+    {
+      "external_id": "ctl-013-m0444",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Watching with subtitles can make the dialogue easier to follow.",
+      "timestamp": "2026-02-18 14:02"
+    },
+    {
+      "external_id": "ctl-013-m0445",
+      "role": "user",
+      "text": "I'm not sure whether a slow documentary is worth the effort.",
+      "timestamp": "2026-02-18 14:03"
+    },
+    {
+      "external_id": "ctl-013-m0446",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Sometimes a second viewing reveals details you missed the first time. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-18 14:04"
+    },
+    {
+      "external_id": "ctl-013-m0447",
+      "role": "user",
+      "text": "Honestly, a quiet drama was the highlight of my week.",
+      "timestamp": "2026-02-18 14:05"
+    },
+    {
+      "external_id": "ctl-013-m0448",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Watching with subtitles can make the dialogue easier to follow.",
+      "timestamp": "2026-02-18 14:06"
+    },
+    {
+      "external_id": "ctl-013-m0449",
+      "role": "user",
+      "text": "Something about an old western always makes me relax.",
+      "timestamp": "2026-02-18 14:07"
+    },
+    {
+      "external_id": "ctl-013-m0450",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Reading about how it was made can add a lot afterwards. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-18 14:08"
+    },
+    {
+      "external_id": "ctl-013-m0451",
+      "role": "user",
+      "text": "I want to get better at tomato seedlings this season. Honestly, a herb box was the highlight of my week.",
+      "timestamp": "2026-02-19 19:01"
+    },
+    {
+      "external_id": "ctl-013-m0452",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Rotating where you plant things keeps the soil healthier.",
+      "timestamp": "2026-02-19 19:02"
+    },
+    {
+      "external_id": "ctl-013-m0453",
+      "role": "user",
+      "text": "Honestly, climbing beans was the highlight of my week. Honestly, tomato seedlings was the highlight of my week.",
+      "timestamp": "2026-02-19 19:03"
+    },
+    {
+      "external_id": "ctl-013-m0454",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Rotating where you plant things keeps the soil healthier. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-19 19:04"
+    },
+    {
+      "external_id": "ctl-013-m0455",
+      "role": "user",
+      "text": "Do people usually enjoy a compost pile, or is it just me?",
+      "timestamp": "2026-02-19 19:05"
+    },
+    {
+      "external_id": "ctl-013-m0456",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Rotating where you plant things keeps the soil healthier. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-19 19:06"
+    },
+    {
+      "external_id": "ctl-013-m0457",
+      "role": "user",
+      "text": "Something about some sunflowers always makes me relax.",
+      "timestamp": "2026-02-19 19:07"
+    },
+    {
+      "external_id": "ctl-013-m0458",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Checking the leaves underneath often catches pests early. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-19 19:08"
+    },
+    {
+      "external_id": "ctl-013-m0459",
+      "role": "user",
+      "text": "I spent the evening on climbing beans, which felt lovely.",
+      "timestamp": "2026-02-19 19:09"
+    },
+    {
+      "external_id": "ctl-013-m0460",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Mulch keeps weeds down and holds moisture in. Small steps tend to add up over time.",
+      "timestamp": "2026-02-19 19:10"
+    },
+    {
+      "external_id": "ctl-013-m0461",
+      "role": "user",
+      "text": "Have you got any thoughts on tomato seedlings?",
+      "timestamp": "2026-02-19 19:11"
+    },
+    {
+      "external_id": "ctl-013-m0462",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Rotating where you plant things keeps the soil healthier. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-19 19:12"
+    },
+    {
+      "external_id": "ctl-013-m0463",
+      "role": "user",
+      "text": "I'm not sure whether some sunflowers is worth the effort. Do people usually enjoy lettuce, or is it just me?",
+      "timestamp": "2026-02-19 19:13"
+    },
+    {
+      "external_id": "ctl-013-m0464",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Rotating where you plant things keeps the soil healthier. Small steps tend to add up over time.",
+      "timestamp": "2026-02-19 19:14"
+    },
+    {
+      "external_id": "ctl-013-m0465",
+      "role": "user",
+      "text": "A friend keeps recommending a photography book to me. I spent the evening on street murals, which felt really satisfying.",
+      "timestamp": "2026-02-20 13:01"
+    },
+    {
+      "external_id": "ctl-013-m0466",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Small daily sketches build skill faster than rare long sessions. Let me know how it goes next time.",
+      "timestamp": "2026-02-20 13:02"
+    },
+    {
+      "external_id": "ctl-013-m0467",
+      "role": "user",
+      "text": "I'm not sure whether a watercolor sketch is worth the effort. Honestly, street murals was the highlight of my week.",
+      "timestamp": "2026-02-20 13:03"
+    },
+    {
+      "external_id": "ctl-013-m0468",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Small daily sketches build skill faster than rare long sessions. Small steps tend to add up over time.",
+      "timestamp": "2026-02-20 13:04"
+    },
+    {
+      "external_id": "ctl-013-m0469",
+      "role": "user",
+      "text": "Something about a pottery class always makes me relax.",
+      "timestamp": "2026-02-20 13:05"
+    },
+    {
+      "external_id": "ctl-013-m0470",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Copying a master's work is a classic way to learn technique.",
+      "timestamp": "2026-02-20 13:06"
+    },
+    {
+      "external_id": "ctl-013-m0471",
+      "role": "user",
+      "text": "I'm not sure whether some charcoal drawings is worth the effort. Do people usually enjoy a pottery class, or is it just me?",
+      "timestamp": "2026-02-20 13:07"
+    },
+    {
+      "external_id": "ctl-013-m0472",
+      "role": "assistant",
+      "text": "That sounds worth continuing. Visiting a gallery slowly, room by room, makes it less tiring.",
+      "timestamp": "2026-02-20 13:08"
+    },
+    {
+      "external_id": "ctl-013-m0473",
+      "role": "user",
+      "text": "A friend keeps recommending street murals to me.",
+      "timestamp": "2026-02-20 13:09"
+    },
+    {
+      "external_id": "ctl-013-m0474",
+      "role": "user",
+      "text": "I've been thinking about an animated film quite a bit lately.",
+      "timestamp": "2026-02-21 18:01"
+    },
+    {
+      "external_id": "ctl-013-m0475",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Sometimes a second viewing reveals details you missed the first time. Small steps tend to add up over time.",
+      "timestamp": "2026-02-21 18:02"
+    },
+    {
+      "external_id": "ctl-013-m0476",
+      "role": "user",
+      "text": "I want to get better at a quiet drama this season.",
+      "timestamp": "2026-02-21 18:03"
+    },
+    {
+      "external_id": "ctl-013-m0477",
+      "role": "assistant",
+      "text": "That sounds fun. Short films are a nice option when you only have a little time. Small steps tend to add up over time.",
+      "timestamp": "2026-02-21 18:04"
+    },
+    {
+      "external_id": "ctl-013-m0478",
+      "role": "user",
+      "text": "I tried an old western recently and it turned out better than expected. Honestly, an old western was the highlight of my week.",
+      "timestamp": "2026-02-21 18:05"
+    },
+    {
+      "external_id": "ctl-013-m0479",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Short films are a nice option when you only have a little time. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-21 18:06"
+    },
+    {
+      "external_id": "ctl-013-m0480",
+      "role": "user",
+      "text": "I'm not sure whether a quiet drama is worth the effort.",
+      "timestamp": "2026-02-21 18:07"
+    },
+    {
+      "external_id": "ctl-013-m0481",
+      "role": "assistant",
+      "text": "That sounds like a good plan. Reading about how it was made can add a lot afterwards. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-21 18:08"
+    },
+    {
+      "external_id": "ctl-013-m0482",
+      "role": "user",
+      "text": "A friend keeps recommending a science fiction epic to me.",
+      "timestamp": "2026-02-21 18:09"
+    },
+    {
+      "external_id": "ctl-013-m0483",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Reading about how it was made can add a lot afterwards. Small steps tend to add up over time.",
+      "timestamp": "2026-02-21 18:10"
+    },
+    {
+      "external_id": "ctl-013-m0484",
+      "role": "user",
+      "text": "Honestly, the ridge path was the highlight of my week.",
+      "timestamp": "2026-02-22 12:01"
+    },
+    {
+      "external_id": "ctl-013-m0485",
+      "role": "assistant",
+      "text": "That sounds like a good plan. Starting early means quieter trails and cooler air. Let me know how it goes next time.",
+      "timestamp": "2026-02-22 12:02"
+    },
+    {
+      "external_id": "ctl-013-m0486",
+      "role": "user",
+      "text": "I want to get better at a forest trail this season.",
+      "timestamp": "2026-02-22 12:03"
+    },
+    {
+      "external_id": "ctl-013-m0487",
+      "role": "assistant",
+      "text": "That sounds worth continuing. Bringing more water than you think you need is always wise. Small steps tend to add up over time.",
+      "timestamp": "2026-02-22 12:04"
+    },
+    {
+      "external_id": "ctl-013-m0488",
+      "role": "user",
+      "text": "I'm not sure whether a muddy valley route is worth the effort.",
+      "timestamp": "2026-02-22 12:05"
+    },
+    {
+      "external_id": "ctl-013-m0489",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Layers help a lot because the weather on a slope changes quickly. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-22 12:06"
+    },
+    {
+      "external_id": "ctl-013-m0490",
+      "role": "user",
+      "text": "A friend keeps recommending the ridge path to me.",
+      "timestamp": "2026-02-22 12:07"
+    },
+    {
+      "external_id": "ctl-013-m0491",
+      "role": "user",
+      "text": "A friend keeps recommending a compost pile to me.",
+      "timestamp": "2026-02-23 17:01"
+    },
+    {
+      "external_id": "ctl-013-m0492",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Watering in the morning helps the soil stay moist through the day. Let me know how it goes next time.",
+      "timestamp": "2026-02-23 17:02"
+    },
+    {
+      "external_id": "ctl-013-m0493",
+      "role": "user",
+      "text": "A friend keeps recommending tomato seedlings to me.",
+      "timestamp": "2026-02-23 17:03"
+    },
+    {
+      "external_id": "ctl-013-m0494",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Watering in the morning helps the soil stay moist through the day.",
+      "timestamp": "2026-02-23 17:04"
+    },
+    {
+      "external_id": "ctl-013-m0495",
+      "role": "user",
+      "text": "Do people usually enjoy lettuce, or is it just me?",
+      "timestamp": "2026-02-23 17:05"
+    },
+    {
+      "external_id": "ctl-013-m0496",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Checking the leaves underneath often catches pests early. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-23 17:06"
+    },
+    {
+      "external_id": "ctl-013-m0497",
+      "role": "user",
+      "text": "Something about a compost pile always makes me relax. I've been thinking about some sunflowers quite a bit lately.",
+      "timestamp": "2026-02-23 17:07"
+    },
+    {
+      "external_id": "ctl-013-m0498",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Rotating where you plant things keeps the soil healthier. Small steps tend to add up over time.",
+      "timestamp": "2026-02-23 17:08"
+    },
+    {
+      "external_id": "ctl-013-m0499",
+      "role": "user",
+      "text": "A friend keeps recommending a compost pile to me.",
+      "timestamp": "2026-02-23 17:09"
+    },
+    {
+      "external_id": "ctl-013-m0500",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Mulch keeps weeds down and holds moisture in. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-23 17:10"
+    },
+    {
+      "external_id": "ctl-013-m0501",
+      "role": "user",
+      "text": "Honestly, some sunflowers was the highlight of my week. A friend keeps recommending climbing beans to me.",
+      "timestamp": "2026-02-23 17:11"
+    },
+    {
+      "external_id": "ctl-013-m0502",
+      "role": "user",
+      "text": "I spent the evening on a mild curry, which felt pretty relaxing.",
+      "timestamp": "2026-02-24 11:01"
+    },
+    {
+      "external_id": "ctl-013-m0503",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Prepping everything before you start makes the cooking calmer. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-24 11:02"
+    },
+    {
+      "external_id": "ctl-013-m0504",
+      "role": "user",
+      "text": "Honestly, a mild curry was the highlight of my week.",
+      "timestamp": "2026-02-24 11:03"
+    },
+    {
+      "external_id": "ctl-013-m0505",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Prepping everything before you start makes the cooking calmer. Small steps tend to add up over time.",
+      "timestamp": "2026-02-24 11:04"
+    },
+    {
+      "external_id": "ctl-013-m0506",
+      "role": "user",
+      "text": "I spent the evening on roasted vegetables, which felt pretty relaxing. I tried roasted vegetables recently and it turned out surprisingly fun.",
+      "timestamp": "2026-02-24 11:05"
+    },
+    {
+      "external_id": "ctl-013-m0507",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. A squeeze of lemon at the end can brighten almost anything.",
+      "timestamp": "2026-02-24 11:06"
+    },
+    {
+      "external_id": "ctl-013-m0508",
+      "role": "user",
+      "text": "I spent the evening on a mild curry, which felt better than expected. Have you got any thoughts on a tomato sauce?",
+      "timestamp": "2026-02-24 11:07"
+    },
+    {
+      "external_id": "ctl-013-m0509",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Low heat and patience usually make the biggest difference. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-24 11:08"
+    },
+    {
+      "external_id": "ctl-013-m0510",
+      "role": "user",
+      "text": "I've been thinking about pancakes quite a bit lately.",
+      "timestamp": "2026-02-24 11:09"
+    },
+    {
+      "external_id": "ctl-013-m0511",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. A squeeze of lemon at the end can brighten almost anything. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-24 11:10"
+    },
+    {
+      "external_id": "ctl-013-m0512",
+      "role": "user",
+      "text": "Something about the heat this afternoon always makes me relax. Something about a foggy morning always makes me relax.",
+      "timestamp": "2026-02-25 16:01"
+    },
+    {
+      "external_id": "ctl-013-m0513",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Changing light through the seasons affects energy more than people expect. Let me know how it goes next time.",
+      "timestamp": "2026-02-25 16:02"
+    },
+    {
+      "external_id": "ctl-013-m0514",
+      "role": "user",
+      "text": "I've been thinking about the first frost quite a bit lately.",
+      "timestamp": "2026-02-25 16:03"
+    },
+    {
+      "external_id": "ctl-013-m0515",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Changing light through the seasons affects energy more than people expect. Small steps tend to add up over time.",
+      "timestamp": "2026-02-25 16:04"
+    },
+    {
+      "external_id": "ctl-013-m0516",
+      "role": "user",
+      "text": "I've been thinking about the drizzle quite a bit lately.",
+      "timestamp": "2026-02-25 16:05"
+    },
+    {
+      "external_id": "ctl-013-m0517",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. A small umbrella in your bag is rarely a bad idea.",
+      "timestamp": "2026-02-25 16:06"
+    },
+    {
+      "external_id": "ctl-013-m0518",
+      "role": "user",
+      "text": "I've been thinking about a thunderstorm quite a bit lately. A friend keeps recommending the heat this afternoon to me.",
+      "timestamp": "2026-02-25 16:07"
+    },
+    {
+      "external_id": "ctl-013-m0519",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. A warm drink and a blanket make grey days much nicer. Let me know how it goes next time.",
+      "timestamp": "2026-02-25 16:08"
+    },
+    {
+      "external_id": "ctl-013-m0520",
+      "role": "user",
+      "text": "I'm not sure whether the heat this afternoon is worth the effort.",
+      "timestamp": "2026-02-25 16:09"
+    },
+    {
+      "external_id": "ctl-013-m0521",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. A warm drink and a blanket make grey days much nicer. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-25 16:10"
+    },
+    {
+      "external_id": "ctl-013-m0522",
+      "role": "user",
+      "text": "Have you got any thoughts on the heat this afternoon?",
+      "timestamp": "2026-02-25 16:11"
+    },
+    {
+      "external_id": "ctl-013-m0523",
+      "role": "user",
+      "text": "Do people usually enjoy a slow documentary, or is it just me? Something about a slow documentary always makes me relax.",
+      "timestamp": "2026-02-26 10:01"
+    },
+    {
+      "external_id": "ctl-013-m0524",
+      "role": "assistant",
+      "text": "That sounds worth continuing. Watching with subtitles can make the dialogue easier to follow. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-26 10:02"
+    },
+    {
+      "external_id": "ctl-013-m0525",
+      "role": "user",
+      "text": "I spent the evening on a science fiction epic, which felt a bit disappointing.",
+      "timestamp": "2026-02-26 10:03"
+    },
+    {
+      "external_id": "ctl-013-m0526",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Short films are a nice option when you only have a little time. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-26 10:04"
+    },
+    {
+      "external_id": "ctl-013-m0527",
+      "role": "user",
+      "text": "Do people usually enjoy a heist comedy, or is it just me?",
+      "timestamp": "2026-02-26 10:05"
+    },
+    {
+      "external_id": "ctl-013-m0528",
+      "role": "assistant",
+      "text": "That sounds fun. Short films are a nice option when you only have a little time. Small steps tend to add up over time.",
+      "timestamp": "2026-02-26 10:06"
+    },
+    {
+      "external_id": "ctl-013-m0529",
+      "role": "user",
+      "text": "Honestly, a quiet drama was the highlight of my week.",
+      "timestamp": "2026-02-26 10:07"
+    },
+    {
+      "external_id": "ctl-013-m0530",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Watching with subtitles can make the dialogue easier to follow. Let me know how it goes next time.",
+      "timestamp": "2026-02-26 10:08"
+    },
+    {
+      "external_id": "ctl-013-m0531",
+      "role": "user",
+      "text": "A friend keeps recommending a science fiction epic to me.",
+      "timestamp": "2026-02-26 10:09"
+    },
+    {
+      "external_id": "ctl-013-m0532",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Watching with subtitles can make the dialogue easier to follow. Small steps tend to add up over time.",
+      "timestamp": "2026-02-26 10:10"
+    },
+    {
+      "external_id": "ctl-013-m0533",
+      "role": "user",
+      "text": "Do people usually enjoy a quiet drama, or is it just me?",
+      "timestamp": "2026-02-26 10:11"
+    },
+    {
+      "external_id": "ctl-013-m0534",
+      "role": "assistant",
+      "text": "That sounds worth continuing. Reading about how it was made can add a lot afterwards. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-26 10:12"
+    },
+    {
+      "external_id": "ctl-013-m0535",
+      "role": "user",
+      "text": "I'm not sure whether a quiet drama is worth the effort.",
+      "timestamp": "2026-02-26 10:13"
+    },
+    {
+      "external_id": "ctl-013-m0536",
+      "role": "user",
+      "text": "I spent the evening on a photography book, which felt a bit disappointing.",
+      "timestamp": "2026-02-27 15:01"
+    },
+    {
+      "external_id": "ctl-013-m0537",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Copying a master's work is a classic way to learn technique. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-27 15:02"
+    },
+    {
+      "external_id": "ctl-013-m0538",
+      "role": "user",
+      "text": "I'm not sure whether a museum exhibit is worth the effort.",
+      "timestamp": "2026-02-27 15:03"
+    },
+    {
+      "external_id": "ctl-013-m0539",
+      "role": "assistant",
+      "text": "It's great that you're exploring that. Copying a master's work is a classic way to learn technique. Small steps tend to add up over time.",
+      "timestamp": "2026-02-27 15:04"
+    },
+    {
+      "external_id": "ctl-013-m0540",
+      "role": "user",
+      "text": "My best 10k time is 54:30.",
+      "timestamp": "2026-02-27 15:05"
+    },
+    {
+      "external_id": "ctl-013-m0541",
+      "role": "assistant",
+      "text": "Understood.",
+      "timestamp": "2026-02-27 15:06"
+    },
+    {
+      "external_id": "ctl-013-m0542",
+      "role": "user",
+      "text": "I tried a museum exhibit recently and it turned out just okay.",
+      "timestamp": "2026-02-27 15:07"
+    },
+    {
+      "external_id": "ctl-013-m0543",
+      "role": "assistant",
+      "text": "That sounds fun. Natural light is the kindest for judging colors. Let me know how it goes next time.",
+      "timestamp": "2026-02-27 15:08"
+    },
+    {
+      "external_id": "ctl-013-m0544",
+      "role": "user",
+      "text": "Have you got any thoughts on a museum exhibit?",
+      "timestamp": "2026-02-27 15:09"
+    },
+    {
+      "external_id": "ctl-013-m0545",
+      "role": "assistant",
+      "text": "That sounds fun. Natural light is the kindest for judging colors.",
+      "timestamp": "2026-02-27 15:10"
+    },
+    {
+      "external_id": "ctl-013-m0546",
+      "role": "user",
+      "text": "Have you got any thoughts on lettuce?",
+      "timestamp": "2026-02-28 09:01"
+    },
+    {
+      "external_id": "ctl-013-m0547",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Checking the leaves underneath often catches pests early.",
+      "timestamp": "2026-02-28 09:02"
+    },
+    {
+      "external_id": "ctl-013-m0548",
+      "role": "user",
+      "text": "I spent the evening on some sunflowers, which felt lovely.",
+      "timestamp": "2026-02-28 09:03"
+    },
+    {
+      "external_id": "ctl-013-m0549",
+      "role": "assistant",
+      "text": "That sounds wonderful. Watering in the morning helps the soil stay moist through the day. Let me know how it goes next time.",
+      "timestamp": "2026-02-28 09:04"
+    },
+    {
+      "external_id": "ctl-013-m0550",
+      "role": "user",
+      "text": "I'm not sure whether some sunflowers is worth the effort. Do people usually enjoy tomato seedlings, or is it just me?",
+      "timestamp": "2026-02-28 09:05"
+    },
+    {
+      "external_id": "ctl-013-m0551",
+      "role": "assistant",
+      "text": "That sounds fun. Mulch keeps weeds down and holds moisture in. It could be nice to share it with someone too.",
+      "timestamp": "2026-02-28 09:06"
+    },
+    {
+      "external_id": "ctl-013-m0552",
+      "role": "user",
+      "text": "I've been thinking about a compost pile quite a bit lately.",
+      "timestamp": "2026-02-28 09:07"
+    },
+    {
+      "external_id": "ctl-013-m0553",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Watering in the morning helps the soil stay moist through the day. Let me know how it goes next time.",
+      "timestamp": "2026-02-28 09:08"
+    },
+    {
+      "external_id": "ctl-013-m0554",
+      "role": "user",
+      "text": "Do people usually enjoy some sunflowers, or is it just me?",
+      "timestamp": "2026-02-28 09:09"
+    },
+    {
+      "external_id": "ctl-013-m0555",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Checking the leaves underneath often catches pests early. Do you want a few more ideas about it?",
+      "timestamp": "2026-02-28 09:10"
+    },
+    {
+      "external_id": "ctl-013-m0556",
+      "role": "user",
+      "text": "My cousin's wifi password is saffron82.",
+      "timestamp": "2026-02-28 09:11"
+    },
+    {
+      "external_id": "ctl-013-m0557",
+      "role": "assistant",
+      "text": "Understood.",
+      "timestamp": "2026-02-28 09:12"
+    },
+    {
+      "external_id": "ctl-013-m0558",
+      "role": "user",
+      "text": "Have you got any thoughts on lettuce?",
+      "timestamp": "2026-02-28 09:13"
+    },
+    {
+      "external_id": "ctl-013-m0559",
+      "role": "user",
+      "text": "I tried a puzzle box recently and it turned out pretty relaxing.",
+      "timestamp": "2026-03-01 14:01"
+    },
+    {
+      "external_id": "ctl-013-m0560",
+      "role": "assistant",
+      "text": "That sounds fun. Shorter games work well when people are tired.",
+      "timestamp": "2026-03-01 14:02"
+    },
+    {
+      "external_id": "ctl-013-m0561",
+      "role": "user",
+      "text": "I've been thinking about a long strategy game quite a bit lately. I spent the evening on a puzzle box, which felt surprisingly fun.",
+      "timestamp": "2026-03-01 14:03"
+    },
+    {
+      "external_id": "ctl-013-m0562",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Teaching the rules with a practice round keeps everyone engaged.",
+      "timestamp": "2026-03-01 14:04"
+    },
+    {
+      "external_id": "ctl-013-m0563",
+      "role": "user",
+      "text": "Honestly, a cooperative card game was the highlight of my week. A friend keeps recommending a long strategy game to me.",
+      "timestamp": "2026-03-01 14:05"
+    },
+    {
+      "external_id": "ctl-013-m0564",
+      "role": "assistant",
+      "text": "Plenty of people feel the same way about it. Cooperative games are great for mixed experience levels.",
+      "timestamp": "2026-03-01 14:06"
+    },
+    {
+      "external_id": "ctl-013-m0565",
+      "role": "user",
+      "text": "I've been thinking about a long strategy game quite a bit lately. I've been thinking about a puzzle box quite a bit lately.",
+      "timestamp": "2026-03-01 14:07"
+    },
+    {
+      "external_id": "ctl-013-m0566",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. A snack break halfway can save a long game night. Do you want a few more ideas about it?",
+      "timestamp": "2026-03-01 14:08"
+    },
+    {
+      "external_id": "ctl-013-m0567",
+      "role": "user",
+      "text": "Something about a stretching routine always makes me relax. I've been thinking about swimming laps quite a bit lately.",
+      "timestamp": "2026-03-02 19:01"
+    },
+    {
+      "external_id": "ctl-013-m0568",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Rest days are part of training, not a break from it. It could be nice to share it with someone too.",
+      "timestamp": "2026-03-02 19:02"
+    },
+    {
+      "external_id": "ctl-013-m0569",
+      "role": "user",
+      "text": "Do people usually enjoy a beginner yoga video, or is it just me?",
+      "timestamp": "2026-03-02 19:03"
+    },
+    {
+      "external_id": "ctl-013-m0570",
+      "role": "assistant",
+      "text": "That sounds worth continuing. Tracking how you feel can be more useful than tracking numbers. Let me know how it goes next time.",
+      "timestamp": "2026-03-02 19:04"
+    },
+    {
+      "external_id": "ctl-013-m0571",
+      "role": "user",
+      "text": "I spent the evening on some stair climbing, which felt just okay.",
+      "timestamp": "2026-03-02 19:05"
+    },
+    {
+      "external_id": "ctl-013-m0572",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Warming up properly lowers the risk of small injuries. It could be nice to share it with someone too.",
+      "timestamp": "2026-03-02 19:06"
+    },
+    {
+      "external_id": "ctl-013-m0573",
+      "role": "user",
+      "text": "Honestly, a stretching routine was the highlight of my week.",
+      "timestamp": "2026-03-02 19:07"
+    },
+    {
+      "external_id": "ctl-013-m0574",
+      "role": "assistant",
+      "text": "What a nice way to spend some time. Warming up properly lowers the risk of small injuries. Let me know how it goes next time.",
+      "timestamp": "2026-03-02 19:08"
+    },
+    {
+      "external_id": "ctl-013-m0575",
+      "role": "user",
+      "text": "Honestly, swimming laps was the highlight of my week. I've been thinking about rowing on the machine quite a bit lately.",
+      "timestamp": "2026-03-02 19:09"
+    },
+    {
+      "external_id": "ctl-013-m0576",
+      "role": "assistant",
+      "text": "That sounds worth continuing. Rest days are part of training, not a break from it. Small steps tend to add up over time.",
+      "timestamp": "2026-03-02 19:10"
+    },
+    {
+      "external_id": "ctl-013-m0577",
+      "role": "user",
+      "text": "I want to get better at a stretching routine this season.",
+      "timestamp": "2026-03-02 19:11"
+    },
+    {
+      "external_id": "ctl-013-m0578",
+      "role": "assistant",
+      "text": "I can see why you'd feel that way. Tracking how you feel can be more useful than tracking numbers. Let me know how it goes next time.",
+      "timestamp": "2026-03-02 19:12"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-"""Dev-only threshold tuning (PRD FR6). Writes every grid result and a FROZEN config.
+"""Dev-only threshold tuning. Writes every grid result and a FROZEN config.
 
     source .env.local.sh
     python scripts/tune_threshold.py --config configs/benchmark.yaml --datasets locomo \

@@ -1,7 +1,7 @@
 """Plain data records shared by the backend, the retrieval code, and the UI.
 
-This file deliberately does NOT import torch, so teammates can import these
-classes on a laptop with no GPU (e.g. to build the Gradio UI against MockAdapter).
+This file deliberately does NOT import torch, so these classes import on a
+laptop with no GPU (e.g. to build the Gradio UI against MockAdapter).
 """
 from __future__ import annotations
 
@@ -27,7 +27,7 @@ class Message:
 class EvidenceRecord:
     """One retrieved piece of an old message, ready to be shown to the model.
 
-    Heyi's retriever / Caleb's packer produce a list of these; the backend only
+    The retriever and evidence selector produce a list of these; the backend only
     formats and inserts them.
     """
 

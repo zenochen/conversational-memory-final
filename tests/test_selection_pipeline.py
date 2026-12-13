@@ -132,6 +132,16 @@ class PipelineTests(unittest.TestCase):
 
 
 class AdapterFactoryTests(unittest.TestCase):
+    def test_empty_and_fully_resident_history_allow_live_chat(self):
+        backend = tiny_backend(capacity=384, max_new_tokens=2)
+        adapter = make_production_adapter(backend, encoder=HashingEncoder())
+        for question in ("Hello.", "What just happened?"):
+            final = list(adapter.send(question))[-1]
+            self.assertTrue(final.done)
+            self.assertEqual(final.evidence, [])
+            self.assertEqual(final.stats["evidence_tokens"], 0)
+            self.assertFalse(adapter.retriever.last_trace.gate_passed)
+
     def test_live_send_replay_reset_and_single_registration(self):
         b = tiny_backend(capacity=384, max_new_tokens=4, keep_replay=4)
         adapter = make_production_adapter(b, encoder=HashingEncoder(), evidence_budget=96)

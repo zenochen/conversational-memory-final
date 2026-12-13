@@ -2,15 +2,15 @@
 # MIT SuperCloud job for the benchmark. One job (or array task) = one V100 = one backend.
 # Submit from the repo root on a login node. Pick the stage with MODE (default: pilot):
 #
-#   sbatch --export=ALL,MODE=pilot       scripts/supercloud.sbatch   # Gate C: bounded conditions, 12 dev Qs
-#   sbatch --export=ALL,MODE=pilot_full  scripts/supercloud.sbatch   # Gate C: full-history reference, same Qs
-#   sbatch --export=ALL,MODE=demo        scripts/supercloud.sbatch   # Gate C: planted-fact demo on the synthetic fixture
-#   sbatch --export=ALL,MODE=tune        scripts/supercloud.sbatch   # Gate D: writes configs/benchmark_frozen.yaml
-#   sbatch --export=ALL,MODE=test --array=0-7 scripts/supercloud.sbatch   # Gate E: 8 LoCoMo test shards
+#   sbatch --export=ALL,MODE=pilot       scripts/supercloud.sbatch   # pilot: bounded conditions, 12 dev Qs
+#   sbatch --export=ALL,MODE=pilot_full  scripts/supercloud.sbatch   # pilot: full-history reference, same Qs
+#   sbatch --export=ALL,MODE=demo        scripts/supercloud.sbatch   # pilot: planted-fact demo on the synthetic fixture
+#   sbatch --export=ALL,MODE=tune        scripts/supercloud.sbatch   # dev tuning: writes configs/benchmark_frozen.yaml
+#   sbatch --export=ALL,MODE=test --array=0-7 scripts/supercloud.sbatch   # test: 8 LoCoMo test shards
 #   sbatch --export=ALL,MODE=controlled_dev scripts/supercloud.sbatch     # controlled set: dev check (50 Qs)
 #   sbatch --export=ALL,MODE=controlled_test --array=0-3 scripts/supercloud.sbatch   # controlled test, 4 shards
 #
-# Compute nodes have no internet: models must already be in $HF_HOME (see docs/CALEB_HANDOFF.md).
+# Compute nodes have no internet: models must already be in $HF_HOME (see docs/EVALUATION.md).
 #SBATCH --job-name=rcm
 #SBATCH --gres=gpu:volta:1
 #SBATCH -c 20                        # SuperCloud gives 20 cores (and their RAM share) per V100
@@ -55,7 +55,7 @@ case "$MODE" in
     python scripts/audit_pilot.py --input-dir "$OUT/pilot/locomo_full" --output "$OUT/pilot/audit_full.json"
     ;;
   demo)
-    # Gate C planted-fact demonstration on the SYNTHETIC fixture (old/paraphrase/correction/recent/unanswerable).
+    # Planted-fact demonstration on the SYNTHETIC fixture (old/paraphrase/correction/recent/unanswerable).
     # Never report these numbers as benchmark results; output files are tagged _FIXTURE.
     python -u scripts/run_benchmark.py --config configs/benchmark_frozen.yaml \
       --dataset "$RCM_DATA_DIR/controlled_fixture_pilot.json" --split dev \

@@ -1,4 +1,4 @@
-"""Controlled planted-fact benchmark generator (PRD "Controlled" dataset). Deterministic, torch-free.
+"""Controlled planted-fact benchmark generator. Deterministic, torch-free.
 
 Each conversation is template filler chat with personal facts planted at known token positions,
 so whether a fact has been evicted from the C=2048 streaming cache is known by construction (and

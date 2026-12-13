@@ -1,6 +1,6 @@
 """Streaming chat backend: model + StreamingLLM cache + evidence insertion + timing.
 
-This is the "backend" box of the proposal (Zeno's part):
+It does three things:
 
   Step 1  StreamingLLM cache with the system prompt pinned in the protected prefix
   Step 2  evidence insertion: snapshot -> append evidence + question -> greedy answer
@@ -8,7 +8,7 @@ This is the "backend" box of the proposal (Zeno's part):
   Step 3  per-answer measurements: displaced tokens, history tokens left at the first
           answer token, time to first token split into retrieval and prefill, peak memory
 
-Retrieval (Heyi) and evidence selection/packing (Caleb) plug in from outside:
+Retrieval and evidence selection connect from outside:
   * archive:   backend.on_message_added / on_message_evicted callbacks receive `Message`s
   * retriever: any function  retriever(RetrievalRequest) -> List[EvidenceRecord]
 """
@@ -85,7 +85,7 @@ class StreamingChatBackend:
             room for itself first, as in the authors' repo).
         max_new_tokens: answer length limit (greedy decoding).
         evidence_order: "time" (sort evidence by message id, oldest first) or "given"
-            (keep the retriever's rank order) - the proposal's time-vs-rank ablation.
+            (keep the retriever's rank order), used for the time-vs-rank ablation.
         keep_replay: how many pre-question cache snapshots to keep (in CPU RAM) for replay.
         chat_template_kwargs: extra variables for the chat template. For experiments pass
             {"date_string": "20 Nov 2026"} so Llama-3.2's system prompt does not change daily.
