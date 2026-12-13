@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+build/
+.env.local.sh
+data/
+results/pilot*/
+results/tiny*/
+.pytest_cache/

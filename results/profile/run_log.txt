@@ -1,0 +1,20 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 40.93it/s]
+== mode: stream
+   {'conv_tokens': 1111, 'cache_len': 1111, 'kv_cache_mb': 123.9, 'peak_gpu_mb': 6593.4, 'prefill_ms': 73.87, 'tokens_per_s': 20.67}
+   {'conv_tokens': 2135, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 6827.9, 'prefill_ms': 92.15, 'tokens_per_s': 15.56}
+   {'conv_tokens': 4184, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 6826.5, 'prefill_ms': 91.98, 'tokens_per_s': 15.53}
+   {'conv_tokens': 8284, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 6829.1, 'prefill_ms': 92.03, 'tokens_per_s': 15.52}
+   {'conv_tokens': 16488, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 6827.1, 'prefill_ms': 92.27, 'tokens_per_s': 15.52}
+   {'conv_tokens': 32880, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 6827.8, 'prefill_ms': 92.3, 'tokens_per_s': 15.54}
+   E=128: evidence_tokens=117 prefill=214.88ms displaced=139
+   E=256: evidence_tokens=248 prefill=392.26ms displaced=270
+   E=512: evidence_tokens=479 prefill=623.01ms displaced=501
+== mode: full
+   {'conv_tokens': 1111, 'cache_len': 1111, 'kv_cache_mb': 123.9, 'peak_gpu_mb': 7217.3, 'prefill_ms': 74.27, 'tokens_per_s': 20.85}
+   {'conv_tokens': 2135, 'cache_len': 2135, 'kv_cache_mb': 235.9, 'peak_gpu_mb': 7363.4, 'prefill_ms': 91.32, 'tokens_per_s': 15.57}
+   {'conv_tokens': 4184, 'cache_len': 4184, 'kv_cache_mb': 460.0, 'peak_gpu_mb': 8147.3, 'prefill_ms': 122.65, 'tokens_per_s': 10.79}
+   {'conv_tokens': 8284, 'cache_len': 8284, 'kv_cache_mb': 908.5, 'peak_gpu_mb': 9317.9, 'prefill_ms': 187.23, 'tokens_per_s': 6.62}
+   {'conv_tokens': 16488, 'cache_len': 16488, 'kv_cache_mb': 1805.8, 'peak_gpu_mb': 10287.6, 'prefill_ms': 320.62, 'tokens_per_s': 3.61}
+   {'conv_tokens': 32880, 'cache_len': 32880, 'kv_cache_mb': 3598.7, 'peak_gpu_mb': 13758.8, 'prefill_ms': 581.96, 'tokens_per_s': 1.95}
+saved results/profile/profile.csv
+saved results/profile/profile.png

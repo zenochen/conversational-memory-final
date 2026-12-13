@@ -1,0 +1,9 @@
+torch>=2.4             # on a Mac this includes Apple-GPU (MPS) support. NVIDIA: install the CUDA build first,
+                       #   e.g. pip install torch --index-url https://download.pytorch.org/whl/cu128
+transformers==4.52.4   # pinned: the Cache API this code plugs into changed after 4.52
+datasets               # PG-19 test books for scripts/validate_sinks.py and profile_memory.py
+matplotlib
+numpy
+pytest
+sentence-transformers==4.1.0
+pyyaml                 # configs/benchmark.yaml (evaluation)

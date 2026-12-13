@@ -1,0 +1,282 @@
+{
+ "rule": "first 3 successes and 3 failures per type by (conversation, question) id, condition hybrid_production_E256",
+ "examples": [
+  {
+   "conversation_id": "conv-26",
+   "question_id": "q0158",
+   "category": "adversarial",
+   "question": "What country is Melanie's grandma from?",
+   "gold_answers": [],
+   "prediction": "I don't have any information about Melanie's grandma or her country of origin. Our conversation only started with Caroline, and I don't have any prior knowledge about Melanie.",
+   "correct_binary": true,
+   "stratum": "unanswerable",
+   "evidence": [],
+   "failure_attribution": null
+  },
+  {
+   "conversation_id": "conv-26",
+   "question_id": "q0159",
+   "category": "adversarial",
+   "question": "What was grandma's gift to Melanie?",
+   "gold_answers": [],
+   "prediction": "There is no mention of a gift from a grandma to Melanie in the retrieved messages. The retrieved messages only mention a necklace from Caroline's grandma in Sweden, which stands for love, faith, and strength.",
+   "correct_binary": true,
+   "stratum": "unanswerable",
+   "evidence": [
+    {
+     "source_id": 3,
+     "speaker": "assistant",
+     "timestamp": "1:56 pm on 8 May, 2023",
+     "text": "Melanie: Wow, that's cool, Caroline! What happened that was so awesome? Did you hear any inspiring stories?",
+     "score": 0.016129032258064516,
+     "chunk_id": "3:0000"
+    },
+    {
+     "source_id": 60,
+     "speaker": "user",
+     "timestamp": "10:37 am on 27 June, 2023",
+     "text": "Caroline: Thanks, Melanie! This necklace is super special to me - a gift from my grandma in my home country, Sweden. She gave it to me when I was young, and it stands for love, faith and strength. It's like",
+     "score": 0.02938045560996381,
+     "chunk_id": "60:0000"
+    },
+    {
+     "source_id": 164,
+     "speaker": "assistant",
+     "timestamp": "1:51 pm on 15 July, 2023",
+     "text": "Melanie: My fam's been awesome - they helped out and showed lots of love and support.",
+     "score": 0.01639344262295082,
+     "chunk_id": "164:0000"
+    },
+    {
+     "source_id": 180,
+     "speaker": "assistant",
+     "timestamp": "2:31 pm on 17 July, 2023",
+     "text": "Melanie: Caroline, awesome news that you two are getting along! What was it like for you both? Care to fill me in?",
+     "score": 0.015873015873015872,
+     "chunk_id": "180:0000"
+    },
+    {
+     "source_id": 182,
+     "speaker": "assistant",
+     "timestamp": "2:31 pm on 17 July, 2023",
+     "text": "Melanie: Wow! What's the best part you remember from it?",
+     "score": 0.028612012987012988,
+     "chunk_id": "182:0000"
+    }
+   ],
+   "failure_attribution": null
+  },
+  {
+   "conversation_id": "conv-26",
+   "question_id": "q0160",
+   "category": "adversarial",
+   "question": "What was grandpa's gift to Caroline?",
+   "gold_answers": [],
+   "prediction": "There is no mention of a grandpa's gift in the retrieved messages. Caroline mentions a necklace given to her by her grandma, but there is no mention of a grandpa.",
+   "correct_binary": true,
+   "stratum": "unanswerable",
+   "evidence": [
+    {
+     "source_id": 60,
+     "speaker": "user",
+     "timestamp": "10:37 am on 27 June, 2023",
+     "text": "Caroline: Thanks, Melanie! This necklace is super special to me - a gift from my grandma in my home country, Sweden. She gave it to me when I was young, and it stands for love, faith and strength. It's like",
+     "score": 0.01639344262295082,
+     "chunk_id": "60:0000"
+    },
+    {
+     "source_id": 122,
+     "speaker": "user",
+     "timestamp": "4:33 pm on 12 July, 2023",
+     "text": "Caroline: That's so nice! What pet do you have?",
+     "score": 0.026171741361614778,
+     "chunk_id": "122:0000"
+    },
+    {
+     "source_id": 149,
+     "speaker": "user",
+     "timestamp": "1:51 pm on 15 July, 2023",
+     "text": "Caroline: Wow, what a great day! Glad everyone could make it. What was your favorite part?",
+     "score": 0.028693528693528692,
+     "chunk_id": "149:0000"
+    },
+    {
+     "source_id": 165,
+     "speaker": "user",
+     "timestamp": "1:51 pm on 15 July, 2023",
+     "text": "Caroline: Wow, Mel, family love and support is the best!",
+     "score": 0.015625,
+     "chunk_id": "165:0000"
+    },
+    {
+     "source_id": 205,
+     "speaker": "user",
+     "timestamp": "8:56 pm on 20 July, 2023",
+     "text": "Caroline: Cool! What did it look like?",
+     "score": 0.01639344262295082,
+     "chunk_id": "205:0000"
+    },
+    {
+     "source_id": 320,
+     "speaker": "user",
+     "timestamp": "3:19 pm on 28 August, 2023",
+     "text": "Caroline: Wow, what a fun moment! What's the band?",
+     "score": 0.027692895339954164,
+     "chunk_id": "320:0000"
+    }
+   ],
+   "failure_attribution": null
+  },
+  {
+   "conversation_id": "conv-26",
+   "question_id": "q0152",
+   "category": "adversarial",
+   "question": "What did Caroline realize after her charity race?",
+   "gold_answers": [],
+   "prediction": "Caroline realized that self-care is really important after participating in the charity race. She mentioned that when she looks after herself, she's able to better look after others.",
+   "correct_binary": false,
+   "stratum": "unanswerable",
+   "evidence": [
+    {
+     "source_id": 19,
+     "speaker": "user",
+     "timestamp": "1:14 pm on 25 May, 2023",
+     "text": "Caroline: That charity race sounds great, Mel! Making a difference & raising awareness for mental health is super rewarding - I'm really proud of you for taking part!",
+     "score": 0.03252247488101534,
+     "chunk_id": "19:0000"
+    },
+    {
+     "source_id": 20,
+     "speaker": "assistant",
+     "timestamp": "1:14 pm on 25 May, 2023",
+     "text": "Melanie: Thanks, Caroline! The event was really thought-provoking. I'm starting to realize that self-care is really important. It's a journey for me, but when I look after myself, I'm able to better look after my",
+     "score": 0.02928692699490662,
+     "chunk_id": "20:0000"
+    },
+    {
+     "source_id": 205,
+     "speaker": "user",
+     "timestamp": "8:56 pm on 20 July, 2023",
+     "text": "Caroline: Cool! What did it look like?",
+     "score": 0.03149801587301587,
+     "chunk_id": "205:0000"
+    },
+    {
+     "source_id": 318,
+     "speaker": "user",
+     "timestamp": "3:19 pm on 28 August, 2023",
+     "text": "Caroline: Wow! Did you see that band?",
+     "score": 0.029910714285714284,
+     "chunk_id": "318:0000"
+    },
+    {
+     "source_id": 350,
+     "speaker": "user",
+     "timestamp": "12:09 am on 13 September, 2023",
+     "text": "Caroline: Whoa, Mel, that sign looks serious. Did anything happen?",
+     "score": 0.026742734890354787,
+     "chunk_id": "350:0000"
+    }
+   ],
+   "failure_attribution": null
+  },
+  {
+   "conversation_id": "conv-26",
+   "question_id": "q0153",
+   "category": "adversarial",
+   "question": "What are Melanie's plans for the summer with respect to adoption?",
+   "gold_answers": [],
+   "prediction": "Melanie doesn't mention any specific plans for the summer related to adoption. However, she does express enthusiasm for spending time with her family and suggests doing a family outing this summer.",
+   "correct_binary": false,
+   "stratum": "unanswerable",
+   "evidence": [
+    {
+     "source_id": 30,
+     "speaker": "assistant",
+     "timestamp": "1:14 pm on 25 May, 2023",
+     "text": "Melanie: That's great, Caroline! Loving the inclusivity and support. Anything you're excited for in the adoption process?",
+     "score": 0.03252247488101534,
+     "chunk_id": "30:0000"
+    },
+    {
+     "source_id": 247,
+     "speaker": "assistant",
+     "timestamp": "1:50 pm on 17 August, 2023",
+     "text": "Melanie: That was a blast! So much fun with the whole gang! Wanna do a family outing this summer?",
+     "score": 0.02964426877470356,
+     "chunk_id": "247:0000"
+    },
+    {
+     "source_id": 253,
+     "speaker": "user",
+     "timestamp": "3:31 pm on 23 August, 2023",
+     "text": "Caroline: Hi Melanie! Hope you're doing good. Guess what I did this week? I took the first step towards becoming a mom - I applied to adoption agencies! It's a big decision, but I think I'm ready to give all",
+     "score": 0.02862400327131466,
+     "chunk_id": "253:0000"
+    },
+    {
+     "source_id": 356,
+     "speaker": "user",
+     "timestamp": "10:31 am on 13 October, 2023",
+     "text": "Caroline: Thanks, Melanie! I'm stoked to start this new chapter. It's been a dream to adopt and provide a safe, loving home for kids who need it. Do you have any experience with adoption, or know anyone who's",
+     "score": 0.030621785881252923,
+     "chunk_id": "356:0000"
+    }
+   ],
+   "failure_attribution": null
+  },
+  {
+   "conversation_id": "conv-26",
+   "question_id": "q0154",
+   "category": "adversarial",
+   "question": "What type of individuals does the adoption agency Melanie is considering support?",
+   "gold_answers": [],
+   "prediction": "The adoption agency Melanie is considering support is specifically for LGBTQ+ individuals.",
+   "correct_binary": false,
+   "stratum": "unanswerable",
+   "evidence": [
+    {
+     "source_id": 28,
+     "speaker": "assistant",
+     "timestamp": "1:14 pm on 25 May, 2023",
+     "text": "Melanie: Wow, that agency looks great! What made you pick it?",
+     "score": 0.028283227848101264,
+     "chunk_id": "28:0000"
+    },
+    {
+     "source_id": 29,
+     "speaker": "user",
+     "timestamp": "1:14 pm on 25 May, 2023",
+     "text": "Caroline: I chose them 'cause they help LGBTQ+ folks with adoption. Their inclusivity and support really spoke to me.",
+     "score": 0.028370221327967807,
+     "chunk_id": "29:0000"
+    },
+    {
+     "source_id": 30,
+     "speaker": "assistant",
+     "timestamp": "1:14 pm on 25 May, 2023",
+     "text": "Melanie: That's great, Caroline! Loving the inclusivity and support. Anything you're excited for in the adoption process?",
+     "score": 0.0315136476426799,
+     "chunk_id": "30:0000"
+    },
+    {
+     "source_id": 356,
+     "speaker": "user",
+     "timestamp": "10:31 am on 13 October, 2023",
+     "text": " any experience with adoption, or know anyone who's gone through the process?",
+     "score": 0.027972027972027972,
+     "chunk_id": "356:0001"
+    },
+    {
+     "source_id": 360,
+     "speaker": "user",
+     "timestamp": "10:31 am on 13 October, 2023",
+     "text": "Caroline: Yep! Do your research and find an adoption agency or lawyer. They'll help with the process and provide all the info. Gather documents like references, financial info and medical checks. Don't forget to prepare emotionally, since the wait can",
+     "score": 0.030776515151515152,
+     "chunk_id": "360:0000"
+    }
+   ],
+   "failure_attribution": null
+  }
+ ]
+}

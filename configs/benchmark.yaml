@@ -1,0 +1,52 @@
+# Benchmark settings (PRD §5). PROVISIONAL: the selection thresholds below are untuned defaults.
+# Run scripts/tune_threshold.py on the dev split, which writes configs/benchmark_frozen.yaml; only
+# that frozen file may be used for test-split runs (run_benchmark.py refuses provisional configs on test).
+model:
+  name: unsloth/Llama-3.2-3B-Instruct      # byte-identical weights to meta-llama/Llama-3.2-3B-Instruct
+  dtype: auto                              # auto = bf16 on GPU (cuda/mps), fp32 on cpu; or bfloat16/float16/float32 (V100: float16). Env RCM_DTYPE overrides
+  device: null                             # null = cuda > mps > cpu
+  transformers_version: "4.52.4"
+backend:
+  capacity: 2048                           # C, held constant
+  max_new_tokens: 128                      # answer cap (greedy decoding)
+  prefill_chunk: 256
+  pin_system_prompt: true
+  chat_template_kwargs: {date_string: "20 Nov 2026"}
+  system_prompt: null                      # null = backend DEFAULT_SYSTEM_PROMPT (already asks to say "I do not know")
+retrieval:
+  encoder: sentence-transformers/all-MiniLM-L6-v2
+  encoder_device: cpu                      # as in Heyi's module
+  chunk_tokens: 50
+  chunk_overlap: 10
+  k: 20
+  per_ranker_k: 20
+  rrf_constant: 60
+selection:                                 # production selector (hybrid + production conditions)
+  name: production
+  gate_tau: 0.3                            # PROVISIONAL, not tuned
+  gate_mode: query
+  exact_dedup: true
+  semantic_dedup: true
+  semantic_threshold: 0.92                 # PROVISIONAL
+  containment_dedup: true
+  provisional: true
+conditions:
+  groups: [main, reference, ablation]
+  budgets: [128, 256, 512]
+datasets:
+  locomo:
+    path: $RCM_DATA_DIR/locomo/3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376/locomo_normalized.json
+    manifest: configs/locomo_manifest.json
+    split_manifest: configs/locomo_split.json
+  controlled_fixture:                      # SYNTHETIC plumbing fixture - never report as results
+    path: tests/fixtures/controlled_fixture.json
+  controlled:                              # generated: scripts/generate_controlled.py, sha256 in configs/controlled_manifest.json
+    path: $RCM_DATA_DIR/controlled/controlled_v1.json
+warmup_questions: 1
+seed: 0
+bootstrap: {replicates: 2000, seed: 0}
+tuning:                                    # predeclared dev-only grid and decision rule (PRD FR6)
+  budget: 256
+  gate_tau_grid: [null, 0.2, 0.3, 0.4, 0.5]
+  semantic_threshold_grid: [0.92]
+  rule: "maximize mean(old score, recent score) at E=256 per dataset, then average datasets with equal weight; ties (within 0.005) -> higher unanswerable abstention -> lower mean actual evidence tokens -> smaller tau"

@@ -1,0 +1,108 @@
+{
+ "dataset": "controlled",
+ "generator_version": "controlled-v1",
+ "seed": 0,
+ "file": "controlled_v1.json",
+ "sha256": "86910b72cd7513122a7802312ff87d7945a197c289332f16417dfc2500f6ba3d",
+ "conversations": {
+  "dev": [
+   "ctl-000",
+   "ctl-001",
+   "ctl-002",
+   "ctl-003",
+   "ctl-004",
+   "ctl-005",
+   "ctl-006",
+   "ctl-007",
+   "ctl-008",
+   "ctl-009"
+  ],
+  "test": [
+   "ctl-010",
+   "ctl-011",
+   "ctl-012",
+   "ctl-013",
+   "ctl-014",
+   "ctl-015",
+   "ctl-016",
+   "ctl-017",
+   "ctl-018",
+   "ctl-019",
+   "ctl-020",
+   "ctl-021",
+   "ctl-022",
+   "ctl-023",
+   "ctl-024",
+   "ctl-025",
+   "ctl-026",
+   "ctl-027",
+   "ctl-028",
+   "ctl-029",
+   "ctl-030",
+   "ctl-031",
+   "ctl-032",
+   "ctl-033",
+   "ctl-034",
+   "ctl-035",
+   "ctl-036",
+   "ctl-037",
+   "ctl-038",
+   "ctl-039",
+   "ctl-040",
+   "ctl-041",
+   "ctl-042",
+   "ctl-043",
+   "ctl-044",
+   "ctl-045",
+   "ctl-046",
+   "ctl-047",
+   "ctl-048",
+   "ctl-049"
+  ]
+ },
+ "questions": {
+  "dev": 50,
+  "test": 200
+ },
+ "categories": {
+  "dev": {
+   "old": 6,
+   "paraphrase": 6,
+   "distractor": 6,
+   "recent": 10,
+   "unanswerable": 10,
+   "repeated": 6,
+   "correction": 6
+  },
+  "test": {
+   "old": 24,
+   "paraphrase": 24,
+   "distractor": 24,
+   "recent": 40,
+   "unanswerable": 40,
+   "repeated": 24,
+   "correction": 24
+  }
+ },
+ "token_stats": {
+  "min": 9586,
+  "median": 12060,
+  "max": 15572
+ },
+ "tokenizer": "unsloth/Llama-3.2-3B-Instruct (transformers ChatFormat.message_ids)",
+ "rejected_draws": {},
+ "config": {
+  "n_conversations": 50,
+  "n_dev_conversations": 10,
+  "min_tokens": 9000,
+  "max_tokens": 15000,
+  "n_irrelevant": 8,
+  "ack_prob": 0.5,
+  "recent_tail_min": 250,
+  "recent_tail_max": 1100,
+  "recent_tail_limit": 1500,
+  "old_tail_min": 3000,
+  "seed": 0,
+  "max_attempts": 25
+ }
+}

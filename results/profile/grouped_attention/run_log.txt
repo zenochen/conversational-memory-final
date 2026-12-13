@@ -1,0 +1,50 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 39.69it/s]
+== mode: stream
+   {'config': 'sdpa', 'conv_tokens': 1111, 'cache_len': 1111, 'kv_cache_mb': 123.9, 'peak_gpu_mb': 6599.3, 'prefill_ms': 73.37, 'tokens_per_s': 20.82}
+   {'config': 'matmul', 'conv_tokens': 1111, 'cache_len': 1111, 'kv_cache_mb': 123.9, 'peak_gpu_mb': 6571.6, 'prefill_ms': 66.49, 'tokens_per_s': 26.47}
+   {'config': 'matmul+prealloc', 'conv_tokens': 1111, 'cache_len': 1111, 'kv_cache_mb': 123.9, 'peak_gpu_mb': 6561.1, 'prefill_ms': 64.53, 'tokens_per_s': 27.34}
+   {'config': 'sdpa', 'conv_tokens': 2135, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 7229.8, 'prefill_ms': 91.91, 'tokens_per_s': 15.47}
+   {'config': 'matmul', 'conv_tokens': 2135, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 7224.9, 'prefill_ms': 69.33, 'tokens_per_s': 25.73}
+   {'config': 'matmul+prealloc', 'conv_tokens': 2135, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 7222.2, 'prefill_ms': 74.25, 'tokens_per_s': 23.18}
+   {'config': 'sdpa', 'conv_tokens': 4184, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 7162.6, 'prefill_ms': 92.12, 'tokens_per_s': 15.52}
+   {'config': 'matmul', 'conv_tokens': 4184, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 7164.3, 'prefill_ms': 69.21, 'tokens_per_s': 25.89}
+   {'config': 'matmul+prealloc', 'conv_tokens': 4184, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 7161.8, 'prefill_ms': 74.29, 'tokens_per_s': 23.1}
+   {'config': 'sdpa', 'conv_tokens': 8284, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 7162.0, 'prefill_ms': 93.44, 'tokens_per_s': 15.34}
+   {'config': 'matmul', 'conv_tokens': 8284, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 7165.3, 'prefill_ms': 69.28, 'tokens_per_s': 25.66}
+   {'config': 'matmul+prealloc', 'conv_tokens': 8284, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 7161.6, 'prefill_ms': 74.69, 'tokens_per_s': 23.14}
+   {'config': 'sdpa', 'conv_tokens': 16488, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 7162.6, 'prefill_ms': 92.82, 'tokens_per_s': 15.11}
+   {'config': 'matmul', 'conv_tokens': 16488, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 7164.3, 'prefill_ms': 69.88, 'tokens_per_s': 25.17}
+   {'config': 'matmul+prealloc', 'conv_tokens': 16488, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 7161.8, 'prefill_ms': 74.81, 'tokens_per_s': 22.89}
+   {'config': 'sdpa', 'conv_tokens': 32880, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 7161.6, 'prefill_ms': 93.07, 'tokens_per_s': 14.95}
+   {'config': 'matmul', 'conv_tokens': 32880, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 7164.3, 'prefill_ms': 69.44, 'tokens_per_s': 25.66}
+   {'config': 'matmul+prealloc', 'conv_tokens': 32880, 'cache_len': 2048, 'kv_cache_mb': 224.0, 'peak_gpu_mb': 7165.0, 'prefill_ms': 74.54, 'tokens_per_s': 22.87}
+   sdpa E=128: evidence_tokens=117 prefill=214.51ms displaced=139
+   matmul E=128: evidence_tokens=117 prefill=217.64ms displaced=139
+   matmul+prealloc E=128: evidence_tokens=117 prefill=222.21ms displaced=139
+   sdpa E=256: evidence_tokens=248 prefill=391.77ms displaced=270
+   matmul E=256: evidence_tokens=248 prefill=416.04ms displaced=270
+   matmul+prealloc E=256: evidence_tokens=248 prefill=424.95ms displaced=270
+   sdpa E=512: evidence_tokens=479 prefill=621.84ms displaced=501
+   matmul E=512: evidence_tokens=479 prefill=702.0ms displaced=501
+   matmul+prealloc E=512: evidence_tokens=479 prefill=712.3ms displaced=501
+== mode: full
+   {'config': 'sdpa', 'conv_tokens': 1111, 'cache_len': 1111, 'kv_cache_mb': 123.9, 'peak_gpu_mb': 6778.3, 'prefill_ms': 73.87, 'tokens_per_s': 20.47}
+   {'config': 'matmul', 'conv_tokens': 1111, 'cache_len': 1111, 'kv_cache_mb': 123.9, 'peak_gpu_mb': 6777.5, 'prefill_ms': 66.55, 'tokens_per_s': 26.39}
+   {'config': 'matmul+prealloc', 'conv_tokens': 1111, 'cache_len': 1111, 'kv_cache_mb': 123.9, 'peak_gpu_mb': 6779.0, 'prefill_ms': 65.27, 'tokens_per_s': 27.07}
+   {'config': 'sdpa', 'conv_tokens': 2135, 'cache_len': 2135, 'kv_cache_mb': 235.9, 'peak_gpu_mb': 7602.8, 'prefill_ms': 90.75, 'tokens_per_s': 15.65}
+   {'config': 'matmul', 'conv_tokens': 2135, 'cache_len': 2135, 'kv_cache_mb': 235.9, 'peak_gpu_mb': 7490.1, 'prefill_ms': 81.77, 'tokens_per_s': 23.37}
+   {'config': 'matmul+prealloc', 'conv_tokens': 2135, 'cache_len': 2135, 'kv_cache_mb': 235.9, 'peak_gpu_mb': 7502.6, 'prefill_ms': 70.43, 'tokens_per_s': 25.93}
+   {'config': 'sdpa', 'conv_tokens': 4184, 'cache_len': 4184, 'kv_cache_mb': 460.0, 'peak_gpu_mb': 8094.9, 'prefill_ms': 124.3, 'tokens_per_s': 10.44}
+   {'config': 'matmul', 'conv_tokens': 4184, 'cache_len': 4184, 'kv_cache_mb': 460.0, 'peak_gpu_mb': 8038.2, 'prefill_ms': 82.65, 'tokens_per_s': 21.85}
+   {'config': 'matmul+prealloc', 'conv_tokens': 4184, 'cache_len': 4184, 'kv_cache_mb': 460.0, 'peak_gpu_mb': 8067.3, 'prefill_ms': 79.71, 'tokens_per_s': 23.17}
+   {'config': 'sdpa', 'conv_tokens': 8284, 'cache_len': 8284, 'kv_cache_mb': 908.5, 'peak_gpu_mb': 8733.6, 'prefill_ms': 13579.26, 'tokens_per_s': 1.33}
+   {'config': 'matmul', 'conv_tokens': 8284, 'cache_len': 8284, 'kv_cache_mb': 908.5, 'peak_gpu_mb': 8663.7, 'prefill_ms': 1982.32, 'tokens_per_s': 3.44}
+   {'config': 'matmul+prealloc', 'conv_tokens': 8284, 'cache_len': 8284, 'kv_cache_mb': 908.5, 'peak_gpu_mb': 9407.5, 'prefill_ms': 100.73, 'tokens_per_s': 21.37}
+   {'config': 'sdpa', 'conv_tokens': 16488, 'cache_len': 16488, 'kv_cache_mb': 1805.8, 'peak_gpu_mb': 10788.2, 'prefill_ms': 321.22, 'tokens_per_s': 3.66}
+   {'config': 'matmul', 'conv_tokens': 16488, 'cache_len': 16488, 'kv_cache_mb': 1805.8, 'peak_gpu_mb': 10677.2, 'prefill_ms': 156.34, 'tokens_per_s': 14.15}
+   {'config': 'matmul+prealloc', 'conv_tokens': 16488, 'cache_len': 16488, 'kv_cache_mb': 1805.8, 'peak_gpu_mb': 10754.4, 'prefill_ms': 136.91, 'tokens_per_s': 18.62}
+   {'config': 'sdpa', 'conv_tokens': 32880, 'cache_len': 32880, 'kv_cache_mb': 3598.7, 'peak_gpu_mb': 13818.9, 'prefill_ms': 1557.45, 'tokens_per_s': 1.92}
+   {'config': 'matmul', 'conv_tokens': 32880, 'cache_len': 32880, 'kv_cache_mb': 3598.7, 'peak_gpu_mb': 13769.8, 'prefill_ms': 250.37, 'tokens_per_s': 8.99}
+   {'config': 'matmul+prealloc', 'conv_tokens': 32880, 'cache_len': 32880, 'kv_cache_mb': 3598.7, 'peak_gpu_mb': 14125.3, 'prefill_ms': 237.3, 'tokens_per_s': 13.49}
+saved results/profile_attn/profile.csv
+saved results/profile_attn/profile.png

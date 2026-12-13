@@ -1,0 +1,7 @@
+mode,config,sweep,conv_tokens,E,status,cache_len,kv_cache_mb,peak_gpu_mb,prefill_ms,tokens_per_s,displaced_tokens,evidence_tokens,answer_tokens
+full,sdpa,length,8284,0,ok,8284,908.5,8307.4,192.87,6.15,0,0,32
+full,matmul,length,8284,0,ok,8284,908.5,8256.7,103.72,18.61,0,0,32
+full,matmul+prealloc,length,8284,0,ok,8284,908.5,9103.3,100.89,20.47,0,0,32
+full,sdpa,length,32880,0,ok,32880,3598.7,13742.6,2136.89,1.91,0,0,32
+full,matmul,length,32880,0,ok,32880,3598.7,13507.2,252.44,9.02,0,0,32
+full,matmul+prealloc,length,32880,0,ok,32880,3598.7,13796.5,216.82,13.65,0,0,32

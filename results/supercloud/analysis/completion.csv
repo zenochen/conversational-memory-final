@@ -1,0 +1,23 @@
+dataset,condition,ok,failed,skipped,failure_codes,is_fixture
+locomo,ablate_candidate_gate_E256,1551,0,0,{},False
+locomo,ablate_dedup_off_E256,1551,0,0,{},False
+locomo,ablate_exact_only_E256,1551,0,0,{},False
+locomo,ablate_gate_off_E256,1551,0,0,{},False
+locomo,bm25_baseline_E128,1551,0,0,{},False
+locomo,bm25_baseline_E256,1551,0,0,{},False
+locomo,bm25_baseline_E512,1551,0,0,{},False
+locomo,embedding_baseline_E128,1551,0,0,{},False
+locomo,embedding_baseline_E256,1551,0,0,{},False
+locomo,embedding_baseline_E512,1551,0,0,{},False
+locomo,full_history,1551,0,0,{},False
+locomo,hybrid_baseline_E128,1551,0,0,{},False
+locomo,hybrid_baseline_E256,1551,0,0,{},False
+locomo,hybrid_baseline_E512,1551,0,0,{},False
+locomo,hybrid_production_E128,1551,0,0,{},False
+locomo,hybrid_production_E256,1551,0,0,{},False
+locomo,hybrid_production_E512,1551,0,0,{},False
+locomo,oracle_source_E128,1188,0,363,"{""no_gold_sources"": 363}",False
+locomo,oracle_source_E256,1188,0,363,"{""no_gold_sources"": 363}",False
+locomo,oracle_source_E512,1188,0,363,"{""no_gold_sources"": 363}",False
+locomo,order_given_E256,1452,0,99,"{""order_base_empty"": 99}",False
+locomo,streaming_only_E0,1551,0,0,{},False

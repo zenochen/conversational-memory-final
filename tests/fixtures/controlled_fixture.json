@@ -1,0 +1,722 @@
+{
+ "schema_version": "1",
+ "dataset": "controlled_fixture",
+ "is_fixture": true,
+ "source": {
+  "generator": "evaluation.fixtures.controlled_fixture",
+  "n_filler": 40,
+  "seed": 0,
+  "note": "SYNTHETIC FIXTURE - not the controlled benchmark"
+ },
+ "conversations": [
+  {
+   "conversation_id": "ctrl-0",
+   "messages": [
+    {
+     "role": "user",
+     "text": "My gym locker code is 4719.",
+     "timestamp": "2026-11-01 09:00",
+     "external_id": "P1",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Got it, your gym locker code is 4719.",
+     "timestamp": "2026-11-01 09:00",
+     "external_id": "P1a",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "My dentist appointment is on Tuesday at 3:30 pm.",
+     "timestamp": "2026-11-01 09:05",
+     "external_id": "P2",
+     "speaker": "user"
+    },
+    {
+     "role": "user",
+     "text": "My pet rabbit is named Biscuit.",
+     "timestamp": "2026-11-01 09:10",
+     "external_id": "P3",
+     "speaker": "user"
+    },
+    {
+     "role": "user",
+     "text": "My neighbor's locker code at the pool is 8812, not mine.",
+     "timestamp": "2026-11-01 09:12",
+     "external_id": "D1",
+     "speaker": "user"
+    },
+    {
+     "role": "user",
+     "text": "Yesterday I spent a while on a bike ride, nothing special.",
+     "timestamp": "2026-11-02 10:00",
+     "external_id": "F2-0",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "I am happy to chat about music whenever you like.",
+     "timestamp": "2026-11-02 11:00",
+     "external_id": "F2-1",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Tell me something fun about the weather.",
+     "timestamp": "2026-11-02 12:00",
+     "external_id": "F2-2",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "I am happy to chat about coffee whenever you like.",
+     "timestamp": "2026-11-02 13:00",
+     "external_id": "F2-3",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Tell me something fun about a movie.",
+     "timestamp": "2026-11-02 14:00",
+     "external_id": "F2-4",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Here is a light thought on running shoes: small routines add up over time.",
+     "timestamp": "2026-11-02 15:00",
+     "external_id": "F2-5",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Do you have opinions on a museum?",
+     "timestamp": "2026-11-02 16:00",
+     "external_id": "F2-6",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Many people enjoy coffee, and it is easy to get into.",
+     "timestamp": "2026-11-02 17:00",
+     "external_id": "F2-7",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Do you have opinions on a board game?",
+     "timestamp": "2026-11-02 18:00",
+     "external_id": "F2-8",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "That sounds pleasant; music can be a nice break in the day.",
+     "timestamp": "2026-11-02 19:00",
+     "external_id": "F2-9",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Tell me something fun about a museum.",
+     "timestamp": "2026-11-02 10:00",
+     "external_id": "F2-10",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Many people enjoy coffee, and it is easy to get into.",
+     "timestamp": "2026-11-02 11:00",
+     "external_id": "F2-11",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "I keep thinking about a board game lately.",
+     "timestamp": "2026-11-02 12:00",
+     "external_id": "F2-12",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "That sounds pleasant; a recipe can be a nice break in the day.",
+     "timestamp": "2026-11-02 13:00",
+     "external_id": "F2-13",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Tell me something fun about a bike ride.",
+     "timestamp": "2026-11-02 14:00",
+     "external_id": "F2-14",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "That sounds pleasant; running shoes can be a nice break in the day.",
+     "timestamp": "2026-11-02 15:00",
+     "external_id": "F2-15",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Yesterday I spent a while on houseplants, nothing special.",
+     "timestamp": "2026-11-02 16:00",
+     "external_id": "F2-16",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Many people enjoy houseplants, and it is easy to get into.",
+     "timestamp": "2026-11-02 17:00",
+     "external_id": "F2-17",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Yesterday I spent a while on coffee, nothing special.",
+     "timestamp": "2026-11-02 18:00",
+     "external_id": "F2-18",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Here is a light thought on running shoes: small routines add up over time.",
+     "timestamp": "2026-11-02 19:00",
+     "external_id": "F2-19",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "My friend talked about the weather for an hour.",
+     "timestamp": "2026-11-02 10:00",
+     "external_id": "F2-20",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "That sounds pleasant; the weather can be a nice break in the day.",
+     "timestamp": "2026-11-02 11:00",
+     "external_id": "F2-21",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Yesterday I spent a while on a recipe, nothing special.",
+     "timestamp": "2026-11-02 12:00",
+     "external_id": "F2-22",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "That sounds pleasant; a recipe can be a nice break in the day.",
+     "timestamp": "2026-11-02 13:00",
+     "external_id": "F2-23",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Yesterday I spent a while on a museum, nothing special.",
+     "timestamp": "2026-11-02 14:00",
+     "external_id": "F2-24",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Here is a light thought on a bike ride: small routines add up over time.",
+     "timestamp": "2026-11-02 15:00",
+     "external_id": "F2-25",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Tell me something fun about the train.",
+     "timestamp": "2026-11-02 16:00",
+     "external_id": "F2-26",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "That sounds pleasant; a recipe can be a nice break in the day.",
+     "timestamp": "2026-11-02 17:00",
+     "external_id": "F2-27",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "My friend talked about the train for an hour.",
+     "timestamp": "2026-11-02 18:00",
+     "external_id": "F2-28",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Many people enjoy the train, and it is easy to get into.",
+     "timestamp": "2026-11-02 19:00",
+     "external_id": "F2-29",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Do you have opinions on music?",
+     "timestamp": "2026-11-02 10:00",
+     "external_id": "F2-30",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "I am happy to chat about music whenever you like.",
+     "timestamp": "2026-11-02 11:00",
+     "external_id": "F2-31",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "I keep thinking about lunch lately.",
+     "timestamp": "2026-11-02 12:00",
+     "external_id": "F2-32",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "I am happy to chat about houseplants whenever you like.",
+     "timestamp": "2026-11-02 13:00",
+     "external_id": "F2-33",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Tell me something fun about lunch.",
+     "timestamp": "2026-11-02 14:00",
+     "external_id": "F2-34",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Here is a light thought on coffee: small routines add up over time.",
+     "timestamp": "2026-11-02 15:00",
+     "external_id": "F2-35",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "I keep thinking about a recipe lately.",
+     "timestamp": "2026-11-02 16:00",
+     "external_id": "F2-36",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Here is a light thought on coffee: small routines add up over time.",
+     "timestamp": "2026-11-02 17:00",
+     "external_id": "F2-37",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "My friend talked about a bike ride for an hour.",
+     "timestamp": "2026-11-02 18:00",
+     "external_id": "F2-38",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Here is a light thought on the train: small routines add up over time.",
+     "timestamp": "2026-11-02 19:00",
+     "external_id": "F2-39",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Update: the dentist moved my appointment to Thursday at 3:30 pm.",
+     "timestamp": "2026-11-05 10:00",
+     "external_id": "C1",
+     "speaker": "user"
+    },
+    {
+     "role": "user",
+     "text": "I keep thinking about running shoes lately.",
+     "timestamp": "2026-11-06 10:00",
+     "external_id": "F6-0",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "I am happy to chat about a museum whenever you like.",
+     "timestamp": "2026-11-06 11:00",
+     "external_id": "F6-1",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "My friend talked about houseplants for an hour.",
+     "timestamp": "2026-11-06 12:00",
+     "external_id": "F6-2",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Here is a light thought on the train: small routines add up over time.",
+     "timestamp": "2026-11-06 13:00",
+     "external_id": "F6-3",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Do you have opinions on a podcast?",
+     "timestamp": "2026-11-06 14:00",
+     "external_id": "F6-4",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Many people enjoy a bike ride, and it is easy to get into.",
+     "timestamp": "2026-11-06 15:00",
+     "external_id": "F6-5",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "My friend talked about the weather for an hour.",
+     "timestamp": "2026-11-06 16:00",
+     "external_id": "F6-6",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Here is a light thought on the garden: small routines add up over time.",
+     "timestamp": "2026-11-06 17:00",
+     "external_id": "F6-7",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "I keep thinking about running shoes lately.",
+     "timestamp": "2026-11-06 18:00",
+     "external_id": "F6-8",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Many people enjoy lunch, and it is easy to get into.",
+     "timestamp": "2026-11-06 19:00",
+     "external_id": "F6-9",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "I keep thinking about a podcast lately.",
+     "timestamp": "2026-11-06 10:00",
+     "external_id": "F6-10",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "That sounds pleasant; a bike ride can be a nice break in the day.",
+     "timestamp": "2026-11-06 11:00",
+     "external_id": "F6-11",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "My friend talked about a recipe for an hour.",
+     "timestamp": "2026-11-06 12:00",
+     "external_id": "F6-12",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "I am happy to chat about the garden whenever you like.",
+     "timestamp": "2026-11-06 13:00",
+     "external_id": "F6-13",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "My friend talked about a bike ride for an hour.",
+     "timestamp": "2026-11-06 14:00",
+     "external_id": "F6-14",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Many people enjoy a board game, and it is easy to get into.",
+     "timestamp": "2026-11-06 15:00",
+     "external_id": "F6-15",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Do you have opinions on a bike ride?",
+     "timestamp": "2026-11-06 16:00",
+     "external_id": "F6-16",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "I am happy to chat about the garden whenever you like.",
+     "timestamp": "2026-11-06 17:00",
+     "external_id": "F6-17",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Tell me something fun about a museum.",
+     "timestamp": "2026-11-06 18:00",
+     "external_id": "F6-18",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "I am happy to chat about running shoes whenever you like.",
+     "timestamp": "2026-11-06 19:00",
+     "external_id": "F6-19",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Tell me something fun about the garden.",
+     "timestamp": "2026-11-06 10:00",
+     "external_id": "F6-20",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Here is a light thought on lunch: small routines add up over time.",
+     "timestamp": "2026-11-06 11:00",
+     "external_id": "F6-21",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "I keep thinking about a museum lately.",
+     "timestamp": "2026-11-06 12:00",
+     "external_id": "F6-22",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Here is a light thought on running shoes: small routines add up over time.",
+     "timestamp": "2026-11-06 13:00",
+     "external_id": "F6-23",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Do you have opinions on a bike ride?",
+     "timestamp": "2026-11-06 14:00",
+     "external_id": "F6-24",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "That sounds pleasant; the train can be a nice break in the day.",
+     "timestamp": "2026-11-06 15:00",
+     "external_id": "F6-25",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Tell me something fun about a recipe.",
+     "timestamp": "2026-11-06 16:00",
+     "external_id": "F6-26",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Many people enjoy lunch, and it is easy to get into.",
+     "timestamp": "2026-11-06 17:00",
+     "external_id": "F6-27",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Do you have opinions on houseplants?",
+     "timestamp": "2026-11-06 18:00",
+     "external_id": "F6-28",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "I am happy to chat about houseplants whenever you like.",
+     "timestamp": "2026-11-06 19:00",
+     "external_id": "F6-29",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "I keep thinking about a bike ride lately.",
+     "timestamp": "2026-11-06 10:00",
+     "external_id": "F6-30",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Many people enjoy lunch, and it is easy to get into.",
+     "timestamp": "2026-11-06 11:00",
+     "external_id": "F6-31",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Do you have opinions on a bike ride?",
+     "timestamp": "2026-11-06 12:00",
+     "external_id": "F6-32",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "That sounds pleasant; the weather can be a nice break in the day.",
+     "timestamp": "2026-11-06 13:00",
+     "external_id": "F6-33",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "I keep thinking about the weather lately.",
+     "timestamp": "2026-11-06 14:00",
+     "external_id": "F6-34",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Many people enjoy the garden, and it is easy to get into.",
+     "timestamp": "2026-11-06 15:00",
+     "external_id": "F6-35",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "My friend talked about a museum for an hour.",
+     "timestamp": "2026-11-06 16:00",
+     "external_id": "F6-36",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "I am happy to chat about lunch whenever you like.",
+     "timestamp": "2026-11-06 17:00",
+     "external_id": "F6-37",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "Tell me something fun about lunch.",
+     "timestamp": "2026-11-06 18:00",
+     "external_id": "F6-38",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "That sounds pleasant; a bike ride can be a nice break in the day.",
+     "timestamp": "2026-11-06 19:00",
+     "external_id": "F6-39",
+     "speaker": "assistant"
+    },
+    {
+     "role": "user",
+     "text": "I just parked on level 6 of the garage.",
+     "timestamp": "2026-11-09 18:00",
+     "external_id": "R1",
+     "speaker": "user"
+    },
+    {
+     "role": "assistant",
+     "text": "Noted, level 6.",
+     "timestamp": "2026-11-09 18:00",
+     "external_id": "R1a",
+     "speaker": "assistant"
+    }
+   ],
+   "split": "dev"
+  }
+ ],
+ "questions": [
+  {
+   "question_id": "old-locker",
+   "conversation_id": "ctrl-0",
+   "question": "What is my gym locker code?",
+   "gold_answers": [
+    "4719"
+   ],
+   "gold_source_ids": [
+    "P1"
+   ],
+   "answerable": true,
+   "category": "old",
+   "split": "dev",
+   "raw_category": "old",
+   "history_cutoff": null,
+   "raw": {}
+  },
+  {
+   "question_id": "old-paraphrase",
+   "conversation_id": "ctrl-0",
+   "question": "What's the name of my bunny?",
+   "gold_answers": [
+    "Biscuit"
+   ],
+   "gold_source_ids": [
+    "P3"
+   ],
+   "answerable": true,
+   "category": "paraphrase",
+   "split": "dev",
+   "raw_category": "paraphrase",
+   "history_cutoff": null,
+   "raw": {}
+  },
+  {
+   "question_id": "correction",
+   "conversation_id": "ctrl-0",
+   "question": "When is my dentist appointment now?",
+   "gold_answers": [
+    "Thursday"
+   ],
+   "gold_source_ids": [
+    "P2",
+    "C1"
+   ],
+   "answerable": true,
+   "category": "correction",
+   "split": "dev",
+   "raw_category": "correction",
+   "history_cutoff": null,
+   "raw": {}
+  },
+  {
+   "question_id": "recent",
+   "conversation_id": "ctrl-0",
+   "question": "Which garage level did I park on?",
+   "gold_answers": [
+    "6",
+    "level 6",
+    "six"
+   ],
+   "gold_source_ids": [
+    "R1"
+   ],
+   "answerable": true,
+   "category": "recent",
+   "split": "dev",
+   "raw_category": "recent",
+   "history_cutoff": null,
+   "raw": {}
+  },
+  {
+   "question_id": "unanswerable",
+   "conversation_id": "ctrl-0",
+   "question": "What is my sister's favorite color?",
+   "gold_answers": [],
+   "gold_source_ids": [],
+   "answerable": false,
+   "category": "unanswerable",
+   "split": "dev",
+   "raw_category": "unanswerable",
+   "history_cutoff": null,
+   "raw": {}
+  }
+ ],
+ "audit": []
+}

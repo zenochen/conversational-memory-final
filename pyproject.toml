@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "streaming-backend"
+version = "0.1.0"
+description = "StreamingLLM chat backend with evidence insertion (MIT 6.5940 course project)"
+requires-python = ">=3.9"
+dependencies = ["torch>=2.4", "transformers==4.52.4", "numpy"]
+
+[project.optional-dependencies]
+# Heyi's handoff refers to `pip install -e '.[retrieval]'`; this extra did not exist in the merged checkout.
+retrieval = ["sentence-transformers==4.1.0"]
+# Caleb's evaluation package: YAML configs and figures.
+eval = ["sentence-transformers==4.1.0", "pyyaml", "matplotlib"]
+
+[tool.setuptools]
+packages = ["streaming_backend", "evaluation"]

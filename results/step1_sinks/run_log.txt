@@ -1,0 +1,97 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 40.10it/s]
+Generating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 1065.49 examples/s]
+book: 'Reminiscences of Pioneer Days in St. Paul by Frank Moore', 20001 tokens (incl. BOS); capacity C=2048; chunk=1; device=mps bfloat16
+== k=0 (capacity=2048, protected=0)
+    860/20000 tokens, 29 tok/s, ~11.1 min left
+    1465/20000 tokens, 24 tok/s, ~12.7 min left
+    1809/20000 tokens, 20 tok/s, ~15.1 min left
+    2301/20000 tokens, 19 tok/s, ~15.4 min left
+    2788/20000 tokens, 19 tok/s, ~15.5 min left
+    3275/20000 tokens, 18 tok/s, ~15.4 min left
+    3762/20000 tokens, 18 tok/s, ~15.1 min left
+    4250/20000 tokens, 18 tok/s, ~14.9 min left
+    4738/20000 tokens, 18 tok/s, ~14.5 min left
+    5226/20000 tokens, 17 tok/s, ~14.2 min left
+    5714/20000 tokens, 17 tok/s, ~13.8 min left
+    6200/20000 tokens, 17 tok/s, ~13.4 min left
+    6688/20000 tokens, 17 tok/s, ~13.0 min left
+    7176/20000 tokens, 17 tok/s, ~12.5 min left
+    7664/20000 tokens, 17 tok/s, ~12.1 min left
+    8150/20000 tokens, 17 tok/s, ~11.7 min left
+    8637/20000 tokens, 17 tok/s, ~11.2 min left
+    9123/20000 tokens, 17 tok/s, ~10.7 min left
+    9609/20000 tokens, 17 tok/s, ~10.3 min left
+    10097/20000 tokens, 17 tok/s, ~9.8 min left
+    10585/20000 tokens, 17 tok/s, ~9.4 min left
+    11073/20000 tokens, 17 tok/s, ~8.9 min left
+    11561/20000 tokens, 17 tok/s, ~8.4 min left
+    12046/20000 tokens, 17 tok/s, ~7.9 min left
+    12532/20000 tokens, 17 tok/s, ~7.5 min left
+    13018/20000 tokens, 17 tok/s, ~7.0 min left
+    13506/20000 tokens, 17 tok/s, ~6.5 min left
+    13994/20000 tokens, 17 tok/s, ~6.0 min left
+    14482/20000 tokens, 17 tok/s, ~5.5 min left
+    14970/20000 tokens, 17 tok/s, ~5.0 min left
+    15458/20000 tokens, 17 tok/s, ~4.6 min left
+    15945/20000 tokens, 17 tok/s, ~4.1 min left
+    16433/20000 tokens, 17 tok/s, ~3.6 min left
+    16920/20000 tokens, 17 tok/s, ~3.1 min left
+    17407/20000 tokens, 17 tok/s, ~2.6 min left
+    17894/20000 tokens, 17 tok/s, ~2.1 min left
+    18381/20000 tokens, 17 tok/s, ~1.6 min left
+    18868/20000 tokens, 17 tok/s, ~1.1 min left
+    19355/20000 tokens, 17 tok/s, ~0.7 min left
+    19842/20000 tokens, 17 tok/s, ~0.2 min left
+   ppl before C 9.84 | after C 180.87 | peak cache length 2048 | 20.2 min
+== k=4 (capacity=2048, protected=4)
+    682/20000 tokens, 23 tok/s, ~14.2 min left
+    1338/20000 tokens, 22 tok/s, ~14.0 min left
+    1894/20000 tokens, 21 tok/s, ~14.3 min left
+    2380/20000 tokens, 20 tok/s, ~14.8 min left
+    2855/20000 tokens, 19 tok/s, ~15.0 min left
+    3332/20000 tokens, 18 tok/s, ~15.0 min left
+    3809/20000 tokens, 18 tok/s, ~14.9 min left
+    4287/20000 tokens, 18 tok/s, ~14.7 min left
+    4765/20000 tokens, 18 tok/s, ~14.4 min left
+    5243/20000 tokens, 17 tok/s, ~14.1 min left
+    5721/20000 tokens, 17 tok/s, ~13.7 min left
+    6198/20000 tokens, 17 tok/s, ~13.4 min left
+    6676/20000 tokens, 17 tok/s, ~13.0 min left
+    7154/20000 tokens, 17 tok/s, ~12.6 min left
+    7632/20000 tokens, 17 tok/s, ~12.2 min left
+    8110/20000 tokens, 17 tok/s, ~11.7 min left
+    8588/20000 tokens, 17 tok/s, ~11.3 min left
+    9066/20000 tokens, 17 tok/s, ~10.9 min left
+    9544/20000 tokens, 17 tok/s, ~10.4 min left
+    10022/20000 tokens, 17 tok/s, ~10.0 min left
+    10500/20000 tokens, 17 tok/s, ~9.5 min left
+    10978/20000 tokens, 17 tok/s, ~9.0 min left
+    11456/20000 tokens, 17 tok/s, ~8.6 min left
+    11934/20000 tokens, 17 tok/s, ~8.1 min left
+    12412/20000 tokens, 17 tok/s, ~7.7 min left
+    12890/20000 tokens, 17 tok/s, ~7.2 min left
+    13368/20000 tokens, 16 tok/s, ~6.7 min left
+    13846/20000 tokens, 16 tok/s, ~6.2 min left
+    14324/20000 tokens, 16 tok/s, ~5.8 min left
+    14802/20000 tokens, 16 tok/s, ~5.3 min left
+    15280/20000 tokens, 16 tok/s, ~4.8 min left
+    15758/20000 tokens, 16 tok/s, ~4.3 min left
+    16236/20000 tokens, 16 tok/s, ~3.8 min left
+    16714/20000 tokens, 16 tok/s, ~3.3 min left
+    17192/20000 tokens, 16 tok/s, ~2.9 min left
+    17670/20000 tokens, 16 tok/s, ~2.4 min left
+    18148/20000 tokens, 16 tok/s, ~1.9 min left
+    18625/20000 tokens, 16 tok/s, ~1.4 min left
+    19103/20000 tokens, 16 tok/s, ~0.9 min left
+    19581/20000 tokens, 16 tok/s, ~0.4 min left
+   ppl before C 9.84 | after C 10.57 | peak cache length 2048 | 20.5 min
+== full (capacity=None, protected=0)
+    9600/20000 tokens, 319 tok/s, ~0.5 min left
+    15616/20000 tokens, 259 tok/s, ~0.3 min left
+   ppl before C 9.85 | after C 10.33 | peak cache length 20000 | 1.5 min
+
+condition   ppl(before C)  ppl(after C)  peak cache
+k=0                 9.84        180.87        2048
+k=4                 9.84         10.57        2048
+full                9.85         10.33       20000
+saved results/step1_sinks/sink_validation.png

@@ -1,0 +1,23 @@
+dataset,condition,ok,failed,skipped,failure_codes,is_fixture
+controlled,ablate_candidate_gate_E256,200,0,0,{},False
+controlled,ablate_dedup_off_E256,200,0,0,{},False
+controlled,ablate_exact_only_E256,200,0,0,{},False
+controlled,ablate_gate_off_E256,200,0,0,{},False
+controlled,bm25_baseline_E128,200,0,0,{},False
+controlled,bm25_baseline_E256,200,0,0,{},False
+controlled,bm25_baseline_E512,200,0,0,{},False
+controlled,embedding_baseline_E128,200,0,0,{},False
+controlled,embedding_baseline_E256,200,0,0,{},False
+controlled,embedding_baseline_E512,200,0,0,{},False
+controlled,full_history,200,0,0,{},False
+controlled,hybrid_baseline_E128,200,0,0,{},False
+controlled,hybrid_baseline_E256,200,0,0,{},False
+controlled,hybrid_baseline_E512,200,0,0,{},False
+controlled,hybrid_production_E128,200,0,0,{},False
+controlled,hybrid_production_E256,200,0,0,{},False
+controlled,hybrid_production_E512,200,0,0,{},False
+controlled,oracle_source_E128,160,0,40,"{""no_gold_sources"": 40}",False
+controlled,oracle_source_E256,160,0,40,"{""no_gold_sources"": 40}",False
+controlled,oracle_source_E512,160,0,40,"{""no_gold_sources"": 40}",False
+controlled,order_given_E256,128,0,72,"{""order_base_empty"": 72}",False
+controlled,streaming_only_E0,200,0,0,{},False

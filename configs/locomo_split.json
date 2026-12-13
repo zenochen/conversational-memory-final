@@ -1,0 +1,23 @@
+{
+ "dataset": "locomo",
+ "revision": "3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376",
+ "rule": "sorted sample_ids shuffled with random.Random(0); first 2 = dev, rest = test",
+ "seed": 0,
+ "frozen": "2026-11-29, before any tuning or inference",
+ "splits": {
+  "dev": [
+   "conv-48",
+   "conv-49"
+  ],
+  "test": [
+   "conv-26",
+   "conv-30",
+   "conv-41",
+   "conv-42",
+   "conv-43",
+   "conv-44",
+   "conv-47",
+   "conv-50"
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "merge_report": {
+  "manifest": {
+   "run_id": "locomo-dev-fad31691",
+   "dataset": "locomo",
+   "data_hash": "6eb7cf5493c22f745a63938e57c54a1bea492cabc29e514afcb55277c906bcfb",
+   "config_hash": "fad3169160a70a4c",
+   "model_id": "unsloth/Llama-3.2-3B-Instruct@006f5dcd1393c3add266de40994ba96225e9689d",
+   "split": "dev",
+   "limit": null,
+   "shard_count": 1,
+   "conditions": [
+    "full_history"
+   ],
+   "questions_hash": "36f352fb7900b177"
+  },
+  "shards_present": [
+   0
+  ],
+  "shards_missing": [],
+  "expected_rows": 12,
+  "rows": 12,
+  "duplicates_resolved": 0,
+  "complete": true
+ },
+ "checks": {
+  "ok_rows": 12,
+  "no_leakage": 12
+ },
+ "problems": [],
+ "per_condition": {
+  "full_history": {
+   "attempted": 12,
+   "ok": 12,
+   "failed": 0,
+   "skipped": 0,
+   "failure_codes": [],
+   "answerable_f1": 0.175,
+   "answerable_contains": 0.2,
+   "old_f1": 0.1136,
+   "recent_f1": 0.4205,
+   "n_old": 8,
+   "n_recent": 2,
+   "n_other_strata": 0,
+   "unanswerable_abstention": 0.5,
+   "recall_top20_all": 0.0,
+   "recall_inserted_all": 0.0,
+   "evidence_tokens_median": 0.0,
+   "displaced_tokens_median": 0.0,
+   "retrieval_ms_median": 0.0,
+   "prefill_ms_median": 128.05,
+   "ttft_ms_median": 128.06,
+   "decode_ms_median": 2310.05,
+   "answer_tokens_median": 21.0,
+   "tokens_per_s_median": 8.64,
+   "peak_gpu_mem_mb_max": 12176.40966796875,
+   "cache_mb_median": 2755.87,
+   "answer_wall_s_mean": 2.8154
+  }
+ },
+ "estimate": null
+}

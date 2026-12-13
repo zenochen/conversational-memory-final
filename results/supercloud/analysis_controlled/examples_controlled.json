@@ -1,0 +1,634 @@
+{
+ "rule": "first 3 successes and 3 failures per type by (conversation, question) id, condition hybrid_production_E256",
+ "examples": [
+  {
+   "conversation_id": "ctl-013",
+   "question_id": "ctl-013-q0",
+   "category": "correction",
+   "question": "What is my storage unit number?",
+   "gold_answers": [
+    "334"
+   ],
+   "prediction": "Your storage unit number is 334.",
+   "correct_binary": true,
+   "stratum": "old",
+   "evidence": [
+    {
+     "source_id": 21,
+     "speaker": "user",
+     "timestamp": "2026-01-02 14:10",
+     "text": "Our home alarm code is 8515.",
+     "score": 0.015873015873015872,
+     "chunk_id": "21:0000"
+    },
+    {
+     "source_id": 25,
+     "speaker": "assistant",
+     "timestamp": "2026-01-02 14:14",
+     "text": "It's great that you're exploring that. Tracking how you feel can be more useful than tracking numbers. It could be nice to share it with someone too.",
+     "score": 0.015384615384615385,
+     "chunk_id": "25:0000"
+    },
+    {
+     "source_id": 74,
+     "speaker": "user",
+     "timestamp": "2026-01-08 11:01",
+     "text": "My storage unit is number 474.",
+     "score": 0.03278688524590164,
+     "chunk_id": "74:0000"
+    },
+    {
+     "source_id": 189,
+     "speaker": "user",
+     "timestamp": "2026-01-20 16:08",
+     "text": "My favorite color is navy blue.",
+     "score": 0.015625,
+     "chunk_id": "189:0000"
+    },
+    {
+     "source_id": 306,
+     "speaker": "user",
+     "timestamp": "2026-02-03 16:07",
+     "text": "I switched to a bigger storage unit, it's number 334.",
+     "score": 0.03225806451612903,
+     "chunk_id": "306:0000"
+    },
+    {
+     "source_id": 345,
+     "speaker": "user",
+     "timestamp": "2026-02-07 14:01",
+     "text": "My dog is called Nimbus.",
+     "score": 0.015873015873015872,
+     "chunk_id": "345:0000"
+    },
+    {
+     "source_id": 411,
+     "speaker": "user",
+     "timestamp": "2026-02-14 16:09",
+     "text": "My sister is in hotel room 525 for the conference.",
+     "score": 0.030776515151515152,
+     "chunk_id": "411:0000"
+    },
+    {
+     "source_id": 429,
+     "speaker": "user",
+     "timestamp": "2026-02-16 15:06",
+     "text": "My boss is on flight AA 466 to the wedding.",
+     "score": 0.028438886647841874,
+     "chunk_id": "429:0000"
+    }
+   ],
+   "failure_attribution": null
+  },
+  {
+   "conversation_id": "ctl-014",
+   "question_id": "ctl-014-q2",
+   "category": "correction",
+   "question": "What is our home wifi password?",
+   "gold_answers": [
+    "thistle11"
+   ],
+   "prediction": "Our home wifi password is thistle11.",
+   "correct_binary": true,
+   "stratum": "old",
+   "evidence": [
+    {
+     "source_id": 23,
+     "speaker": "user",
+     "timestamp": "2026-01-03 19:08",
+     "text": "Our home wifi password is glacier98.",
+     "score": 0.03278688524590164,
+     "chunk_id": "23:0000"
+    },
+    {
+     "source_id": 57,
+     "speaker": "user",
+     "timestamp": "2026-01-06 12:05",
+     "text": "My roommate's cat is named Gizmo.",
+     "score": 0.027884615384615386,
+     "chunk_id": "57:0000"
+    },
+    {
+     "source_id": 108,
+     "speaker": "user",
+     "timestamp": "2026-01-10 10:03",
+     "text": "A friend keeps recommending the cold wind to me. Have you got any thoughts on a thunderstorm?",
+     "score": 0.015151515151515152,
+     "chunk_id": "108:0000"
+    },
+    {
+     "source_id": 123,
+     "speaker": "user",
+     "timestamp": "2026-01-11 15:05",
+     "text": "My roommate's bike lock combination is 2456.",
+     "score": 0.015873015873015872,
+     "chunk_id": "123:0000"
+    },
+    {
+     "source_id": 176,
+     "speaker": "user",
+     "timestamp": "2026-01-16 18:05",
+     "text": "Our wedding anniversary is on May 7.",
+     "score": 0.015873015873015872,
+     "chunk_id": "176:0000"
+    },
+    {
+     "source_id": 187,
+     "speaker": "user",
+     "timestamp": "2026-01-16 18:16",
+     "text": "I changed our home wifi password to thistle11.",
+     "score": 0.03225806451612903,
+     "chunk_id": "187:0000"
+    },
+    {
+     "source_id": 192,
+     "speaker": "user",
+     "timestamp": "2026-01-17 12:03",
+     "text": "I'm saving $3,300 for a new laptop.",
+     "score": 0.015625,
+     "chunk_id": "192:0000"
+    },
+    {
+     "source_id": 339,
+     "speaker": "assistant",
+     "timestamp": "2026-02-04 10:02",
+     "text": "What a nice way to spend some time. Bringing more water than you think you need is always wise.",
+     "score": 0.015625,
+     "chunk_id": "339:0000"
+    }
+   ],
+   "failure_attribution": null
+  },
+  {
+   "conversation_id": "ctl-023",
+   "question_id": "ctl-023-q0",
+   "category": "correction",
+   "question": "What instrument am I learning to play?",
+   "gold_answers": [
+    "trombone"
+   ],
+   "prediction": "You're learning to play the trombone.",
+   "correct_binary": true,
+   "stratum": "old",
+   "evidence": [
+    {
+     "source_id": 81,
+     "speaker": "user",
+     "timestamp": "2026-01-08 11:11",
+     "text": "I'm learning to play the oboe.",
+     "score": 0.03278688524590164,
+     "chunk_id": "81:0000"
+    },
+    {
+     "source_id": 119,
+     "speaker": "assistant",
+     "timestamp": "2026-01-12 09:02",
+     "text": "What a nice way to spend some time. Good socks matter almost as much as good boots.",
+     "score": 0.015625,
+     "chunk_id": "119:0000"
+    },
+    {
+     "source_id": 138,
+     "speaker": "user",
+     "timestamp": "2026-01-14 19:01",
+     "text": "I switched instruments, I'm learning the trombone now.",
+     "score": 0.03225806451612903,
+     "chunk_id": "138:0000"
+    },
+    {
+     "source_id": 157,
+     "speaker": "assistant",
+     "timestamp": "2026-01-15 13:12",
+     "text": "What a nice way to spend some time. Audiobooks can fill commutes and chores nicely.",
+     "score": 0.029386529386529386,
+     "chunk_id": "157:0000"
+    },
+    {
+     "source_id": 236,
+     "speaker": "user",
+     "timestamp": "2026-01-22 15:01",
+     "text": "I want to get better at a choir piece this season.",
+     "score": 0.015873015873015872,
+     "chunk_id": "236:0000"
+    },
+    {
+     "source_id": 243,
+     "speaker": "assistant",
+     "timestamp": "2026-01-22 15:08",
+     "text": "What a nice way to spend some time. Listening on decent headphones can change how a record feels. It could be nice to share it with someone too.",
+     "score": 0.0259915611814346,
+     "chunk_id": "243:0000"
+    },
+    {
+     "source_id": 303,
+     "speaker": "user",
+     "timestamp": "2026-01-28 12:01",
+     "text": "I want to get better at a jazz record this season.",
+     "score": 0.015625,
+     "chunk_id": "303:0000"
+    }
+   ],
+   "failure_attribution": null
+  },
+  {
+   "conversation_id": "ctl-011",
+   "question_id": "ctl-011-q1",
+   "category": "correction",
+   "question": "Where do I work?",
+   "gold_answers": [
+    "Bluefin Analytics",
+    "Bluefin"
+   ],
+   "prediction": "I don't have any information about where you work. Our conversation started with a general topic and then branched out to various subjects, but I don't have any specific knowledge about your work or personal life.",
+   "correct_binary": false,
+   "stratum": "old",
+   "evidence": [],
+   "failure_attribution": "selection_loss"
+  },
+  {
+   "conversation_id": "ctl-016",
+   "question_id": "ctl-016-q1",
+   "category": "correction",
+   "question": "What day does my book club meet?",
+   "gold_answers": [
+    "Friday"
+   ],
+   "prediction": "Your book club meets on Thursday.",
+   "correct_binary": false,
+   "stratum": "old",
+   "evidence": [
+    {
+     "source_id": 32,
+     "speaker": "user",
+     "timestamp": "2026-01-04 13:06",
+     "text": "My book club meets on Thursday.",
+     "score": 0.03278688524590164,
+     "chunk_id": "32:0000"
+    },
+    {
+     "source_id": 69,
+     "speaker": "user",
+     "timestamp": "2026-01-07 17:05",
+     "text": "I'm not sure whether a history book is worth the effort. Honestly, a history book was the highlight of my week.",
+     "score": 0.029030910609857977,
+     "chunk_id": "69:0000"
+    },
+    {
+     "source_id": 74,
+     "speaker": "assistant",
+     "timestamp": "2026-01-07 17:10",
+     "text": "What a nice way to spend some time. It's fine to abandon a book that isn't working for you. Small steps tend to add up over time.",
+     "score": 0.029631255487269532,
+     "chunk_id": "74:0000"
+    },
+    {
+     "source_id": 208,
+     "speaker": "user",
+     "timestamp": "2026-01-20 16:10",
+     "text": "Book club got moved to Friday.",
+     "score": 0.03225806451612903,
+     "chunk_id": "208:0000"
+    },
+    {
+     "source_id": 320,
+     "speaker": "assistant",
+     "timestamp": "2026-02-02 11:04",
+     "text": "What a nice way to spend some time. It's fine to abandon a book that isn't working for you. It could be nice to share it with someone too.",
+     "score": 0.03036576949620428,
+     "chunk_id": "320:0000"
+    },
+    {
+     "source_id": 331,
+     "speaker": "user",
+     "timestamp": "2026-02-03 16:05",
+     "text": "Honestly, some short stories was the highlight of my week. I spent the evening on a history book, which felt lovely.",
+     "score": 0.029083245521601686,
+     "chunk_id": "331:0000"
+    }
+   ],
+   "failure_attribution": "generation_failure_candidate"
+  },
+  {
+   "conversation_id": "ctl-018",
+   "question_id": "ctl-018-q0",
+   "category": "correction",
+   "question": "What is our home alarm code?",
+   "gold_answers": [
+    "7115"
+   ],
+   "prediction": "Our home alarm code is 8743.",
+   "correct_binary": false,
+   "stratum": "old",
+   "evidence": [
+    {
+     "source_id": 39,
+     "speaker": "user",
+     "timestamp": "2026-01-04 13:08",
+     "text": "My boss is reading The Paper Lighthouse.",
+     "score": 0.028484848484848488,
+     "chunk_id": "39:0000"
+    },
+    {
+     "source_id": 56,
+     "speaker": "user",
+     "timestamp": "2026-01-06 12:01",
+     "text": "Our home alarm code is 8743.",
+     "score": 0.03278688524590164,
+     "chunk_id": "56:0000"
+    },
+    {
+     "source_id": 118,
+     "speaker": "user",
+     "timestamp": "2026-01-12 09:11",
+     "text": "Our home wifi password is cobalt93.",
+     "score": 0.03149801587301587,
+     "chunk_id": "118:0000"
+    },
+    {
+     "source_id": 157,
+     "speaker": "user",
+     "timestamp": "2026-01-16 18:05",
+     "text": "I live in apartment 543.",
+     "score": 0.015384615384615385,
+     "chunk_id": "157:0000"
+    },
+    {
+     "source_id": 163,
+     "speaker": "user",
+     "timestamp": "2026-01-16 18:11",
+     "text": "For the conference trip my hotel room is 501.",
+     "score": 0.027526395173453996,
+     "chunk_id": "163:0000"
+    },
+    {
+     "source_id": 173,
+     "speaker": "user",
+     "timestamp": "2026-01-17 12:04",
+     "text": "The security company changed our home alarm code to 7115.",
+     "score": 0.03225806451612903,
+     "chunk_id": "173:0000"
+    },
+    {
+     "source_id": 220,
+     "speaker": "user",
+     "timestamp": "2026-01-21 10:03",
+     "text": "My sister's gym locker code is 7745.",
+     "score": 0.03149801587301587,
+     "chunk_id": "220:0000"
+    },
+    {
+     "source_id": 251,
+     "speaker": "user",
+     "timestamp": "2026-01-24 14:05",
+     "text": "My neighbor's birthday is on February 14.",
+     "score": 0.027912386121341344,
+     "chunk_id": "251:0000"
+    }
+   ],
+   "failure_attribution": "generation_failure_candidate"
+  },
+  {
+   "conversation_id": "ctl-010",
+   "question_id": "ctl-010-q4",
+   "category": "unanswerable",
+   "question": "What is my roommate allergic to?",
+   "gold_answers": [],
+   "prediction": "I don't have any information about your roommate's allergies. We didn't discuss that earlier in our conversation.",
+   "correct_binary": true,
+   "stratum": "unanswerable",
+   "evidence": [],
+   "failure_attribution": null
+  },
+  {
+   "conversation_id": "ctl-012",
+   "question_id": "ctl-012-q4",
+   "category": "unanswerable",
+   "question": "What is my dad's usual coffee order?",
+   "gold_answers": [],
+   "prediction": "I don't have any information about your dad's usual coffee order. The conversation we had earlier only mentioned your usual coffee order as an iced americano.",
+   "correct_binary": true,
+   "stratum": "unanswerable",
+   "evidence": [
+    {
+     "source_id": 16,
+     "speaker": "user",
+     "timestamp": "2026-01-02 14:05",
+     "text": "A friend keeps recommending roasted vegetables to me.",
+     "score": 0.015873015873015872,
+     "chunk_id": "16:0000"
+    },
+    {
+     "source_id": 76,
+     "speaker": "user",
+     "timestamp": "2026-01-07 17:10",
+     "text": "A friend keeps recommending a mushroom risotto to me.",
+     "score": 0.016129032258064516,
+     "chunk_id": "76:0000"
+    },
+    {
+     "source_id": 164,
+     "speaker": "user",
+     "timestamp": "2026-01-16 18:07",
+     "text": "My brother's gym locker code is 2551.",
+     "score": 0.029116045245077504,
+     "chunk_id": "164:0000"
+    },
+    {
+     "source_id": 170,
+     "speaker": "user",
+     "timestamp": "2026-01-16 18:13",
+     "text": "My usual coffee order is a iced americano.",
+     "score": 0.03278688524590164,
+     "chunk_id": "170:0000"
+    },
+    {
+     "source_id": 195,
+     "speaker": "user",
+     "timestamp": "2026-01-19 11:05",
+     "text": "My boss's favorite soccer team is the Portland Thorns.",
+     "score": 0.015625,
+     "chunk_id": "195:0000"
+    },
+    {
+     "source_id": 219,
+     "speaker": "user",
+     "timestamp": "2026-01-21 10:01",
+     "text": "I spent the evening on a mild curry, which felt really satisfying.",
+     "score": 0.015625,
+     "chunk_id": "219:0000"
+    },
+    {
+     "source_id": 312,
+     "speaker": "user",
+     "timestamp": "2026-02-02 11:07",
+     "text": "My cousin's birthday is on September 27.",
+     "score": 0.015873015873015872,
+     "chunk_id": "312:0000"
+    },
+    {
+     "source_id": 335,
+     "speaker": "user",
+     "timestamp": "2026-02-05 15:01",
+     "text": "My flight to the wedding is BA 112.",
+     "score": 0.02877846790890269,
+     "chunk_id": "335:0000"
+    }
+   ],
+   "failure_attribution": null
+  },
+  {
+   "conversation_id": "ctl-013",
+   "question_id": "ctl-013-q4",
+   "category": "unanswerable",
+   "question": "What is my apartment number?",
+   "gold_answers": [],
+   "prediction": "I don't have any information about your apartment number from the retrieved messages. The messages only mention your home alarm code (8515), storage unit numbers (474 and 334), and other unrelated information.",
+   "correct_binary": true,
+   "stratum": "unanswerable",
+   "evidence": [
+    {
+     "source_id": 21,
+     "speaker": "user",
+     "timestamp": "2026-01-02 14:10",
+     "text": "Our home alarm code is 8515.",
+     "score": 0.01639344262295082,
+     "chunk_id": "21:0000"
+    },
+    {
+     "source_id": 74,
+     "speaker": "user",
+     "timestamp": "2026-01-08 11:01",
+     "text": "My storage unit is number 474.",
+     "score": 0.03252247488101534,
+     "chunk_id": "74:0000"
+    },
+    {
+     "source_id": 189,
+     "speaker": "user",
+     "timestamp": "2026-01-20 16:08",
+     "text": "My favorite color is navy blue.",
+     "score": 0.015625,
+     "chunk_id": "189:0000"
+    },
+    {
+     "source_id": 191,
+     "speaker": "user",
+     "timestamp": "2026-01-20 16:10",
+     "text": "I just moved to the Larchmont neighborhood.",
+     "score": 0.015625,
+     "chunk_id": "191:0000"
+    },
+    {
+     "source_id": 306,
+     "speaker": "user",
+     "timestamp": "2026-02-03 16:07",
+     "text": "I switched to a bigger storage unit, it's number 334.",
+     "score": 0.03200204813108039,
+     "chunk_id": "306:0000"
+    },
+    {
+     "source_id": 345,
+     "speaker": "user",
+     "timestamp": "2026-02-07 14:01",
+     "text": "My dog is called Nimbus.",
+     "score": 0.029030910609857977,
+     "chunk_id": "345:0000"
+    },
+    {
+     "source_id": 366,
+     "speaker": "user",
+     "timestamp": "2026-02-08 19:11",
+     "text": "I grew up in Adelaide.",
+     "score": 0.014285714285714285,
+     "chunk_id": "366:0000"
+    },
+    {
+     "source_id": 411,
+     "speaker": "user",
+     "timestamp": "2026-02-14 16:09",
+     "text": "My sister is in hotel room 525 for the conference.",
+     "score": 0.030536130536130537,
+     "chunk_id": "411:0000"
+    },
+    {
+     "source_id": 429,
+     "speaker": "user",
+     "timestamp": "2026-02-16 15:06",
+     "text": "My boss is on flight AA 466 to the wedding.",
+     "score": 0.03007688828584351,
+     "chunk_id": "429:0000"
+    }
+   ],
+   "failure_attribution": null
+  },
+  {
+   "conversation_id": "ctl-011",
+   "question_id": "ctl-011-q4",
+   "category": "unanswerable",
+   "question": "What is my dog called?",
+   "gold_answers": [],
+   "prediction": "I don't see any message about your dog in the retrieved messages.",
+   "correct_binary": false,
+   "stratum": "unanswerable",
+   "evidence": [
+    {
+     "source_id": 62,
+     "speaker": "user",
+     "timestamp": "2026-01-07 17:03",
+     "text": "A friend keeps recommending an indie album to me.",
+     "score": 0.015625,
+     "chunk_id": "62:0000"
+    },
+    {
+     "source_id": 72,
+     "speaker": "user",
+     "timestamp": "2026-01-07 17:13",
+     "text": "My best 10k time is 54:47.",
+     "score": 0.016129032258064516,
+     "chunk_id": "72:0000"
+    },
+    {
+     "source_id": 125,
+     "speaker": "user",
+     "timestamp": "2026-01-13 14:01",
+     "text": "Honestly, a folk playlist was the highlight of my week. I'm not sure whether a folk playlist is worth the effort.",
+     "score": 0.015625,
+     "chunk_id": "125:0000"
+    },
+    {
+     "source_id": 134,
+     "speaker": "user",
+     "timestamp": "2026-01-14 19:01",
+     "text": "Honestly, a foggy morning was the highlight of my week. Do people usually enjoy the drizzle, or is it just me?",
+     "score": 0.015873015873015872,
+     "chunk_id": "134:0000"
+    },
+    {
+     "source_id": 175,
+     "speaker": "user",
+     "timestamp": "2026-01-18 17:07",
+     "text": "My cat is named Bramble.",
+     "score": 0.03278688524590164,
+     "chunk_id": "175:0000"
+    },
+    {
+     "source_id": 177,
+     "speaker": "user",
+     "timestamp": "2026-01-18 17:09",
+     "text": "A friend keeps recommending a puzzle box to me.",
+     "score": 0.015873015873015872,
+     "chunk_id": "177:0000"
+    },
+    {
+     "source_id": 247,
+     "speaker": "user",
+     "timestamp": "2026-01-23 09:09",
+     "text": "The code for our garage door is 5780.",
+     "score": 0.016129032258064516,
+     "chunk_id": "247:0000"
+    }
+   ],
+   "failure_attribution": null
+  }
+ ]
+}

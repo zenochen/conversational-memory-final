@@ -1,0 +1,11 @@
+{
+ "dataset": "locomo",
+ "upstream": "https://github.com/snap-research/locomo",
+ "revision": "3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376",
+ "path": "data/locomo10.json",
+ "sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+ "license": "CC BY-NC 4.0 (upstream LICENSE.txt)",
+ "license_sha256": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0",
+ "local_dir": "$RCM_DATA_DIR/locomo/<revision>/ (not committed)",
+ "retrieved": "2026-11-29"
+}

@@ -1,0 +1,13 @@
+dataset,method,budget,n,n_with_eligible_gold,recall_at_20_eligible,recall_inserted_eligible,recall_at_20_all,recall_inserted_all,any_hit_inserted,all_hit_inserted,gold_chunk_losses
+controlled,bm25_baseline,128,160,120,0.8638888888888888,0.7805555555555554,0.6479166666666667,0.5854166666666667,0.59375,0.56875,"{""over_budget"": 10}"
+controlled,bm25_baseline,256,160,120,0.8638888888888888,0.8388888888888888,0.6479166666666667,0.6291666666666667,0.6375,0.6125,"{""over_budget"": 3}"
+controlled,bm25_baseline,512,160,120,0.8638888888888888,0.8555555555555555,0.6479166666666667,0.6416666666666667,0.65,0.625,"{""over_budget"": 1}"
+controlled,embedding_baseline,128,160,120,0.9916666666666667,0.9555555555555556,0.74375,0.7166666666666666,0.71875,0.7125,"{""over_budget"": 5}"
+controlled,embedding_baseline,256,160,120,0.9916666666666667,0.9833333333333333,0.74375,0.7375,0.7375,0.7375,"{""over_budget"": 1}"
+controlled,embedding_baseline,512,160,120,0.9916666666666667,0.9916666666666667,0.74375,0.74375,0.74375,0.74375,{}
+controlled,hybrid_baseline,128,160,120,0.9916666666666667,0.9,0.74375,0.675,0.68125,0.6625,"{""over_budget"": 13}"
+controlled,hybrid_baseline,256,160,120,0.9916666666666667,0.9583333333333334,0.74375,0.71875,0.71875,0.71875,"{""over_budget"": 4}"
+controlled,hybrid_baseline,512,160,120,0.9916666666666667,0.9833333333333333,0.74375,0.7375,0.7375,0.7375,"{""over_budget"": 1}"
+controlled,hybrid_production,128,160,120,0.9916666666666667,0.7638888888888888,0.74375,0.5729166666666666,0.63125,0.49375,"{""exact_duplicate"": 22, ""gate_query_below_tau"": 17, ""semantic_duplicate"": 3, ""over_budget"": 8}"
+controlled,hybrid_production,256,160,120,0.9916666666666667,0.7972222222222222,0.74375,0.5979166666666667,0.65,0.5125,"{""exact_duplicate"": 22, ""gate_query_below_tau"": 17, ""semantic_duplicate"": 3, ""over_budget"": 2}"
+controlled,hybrid_production,512,160,120,0.9916666666666667,0.8138888888888888,0.74375,0.6104166666666666,0.6625,0.525,"{""exact_duplicate"": 22, ""gate_query_below_tau"": 17, ""semantic_duplicate"": 3}"

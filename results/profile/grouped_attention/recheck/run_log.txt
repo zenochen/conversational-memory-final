@@ -1,0 +1,10 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 38.94it/s]
+== mode: full
+   {'config': 'sdpa', 'conv_tokens': 8284, 'cache_len': 8284, 'kv_cache_mb': 908.5, 'peak_gpu_mb': 8307.4, 'prefill_ms': 192.87, 'tokens_per_s': 6.15}
+   {'config': 'matmul', 'conv_tokens': 8284, 'cache_len': 8284, 'kv_cache_mb': 908.5, 'peak_gpu_mb': 8256.7, 'prefill_ms': 103.72, 'tokens_per_s': 18.61}
+   {'config': 'matmul+prealloc', 'conv_tokens': 8284, 'cache_len': 8284, 'kv_cache_mb': 908.5, 'peak_gpu_mb': 9103.3, 'prefill_ms': 100.89, 'tokens_per_s': 20.47}
+   {'config': 'sdpa', 'conv_tokens': 32880, 'cache_len': 32880, 'kv_cache_mb': 3598.7, 'peak_gpu_mb': 13742.6, 'prefill_ms': 2136.89, 'tokens_per_s': 1.91}
+   {'config': 'matmul', 'conv_tokens': 32880, 'cache_len': 32880, 'kv_cache_mb': 3598.7, 'peak_gpu_mb': 13507.2, 'prefill_ms': 252.44, 'tokens_per_s': 9.02}
+   {'config': 'matmul+prealloc', 'conv_tokens': 32880, 'cache_len': 32880, 'kv_cache_mb': 3598.7, 'peak_gpu_mb': 13796.5, 'prefill_ms': 216.82, 'tokens_per_s': 13.65}
+saved results/profile_attn/recheck/profile.csv
+saved results/profile_attn/recheck/profile.png
