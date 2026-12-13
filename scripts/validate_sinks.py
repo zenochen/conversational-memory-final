@@ -1,4 +1,4 @@
-"""Step 1 of the proposal: validate the StreamingLLM cache on Llama-3.2-3B-Instruct.
+"""Validate the StreamingLLM cache on Llama-3.2-3B-Instruct.
 
 Port of examples/eval_long_ppl.py from https://github.com/mit-han-lab/streaming-llm.
 Streams one long PG-19 book through the cache and records the teacher-forced

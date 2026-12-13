@@ -1,8 +1,8 @@
-"""Query-aware retrieval wrapper and the production factory for the UI (Caleb's part).
+"""Query-aware retrieval wrapper and the production factory for the UI.
 
 ``RetrievalPipeline`` calls ``select(candidates, budget, cost)`` without the question, so it cannot
 compute question-to-chunk cosine. ``QueryAwareRetriever`` is a drop-in ``retriever(req)`` callable
-that reuses ``archive.search`` (Heyi's BM25 / embeddings / RRF and request filters, unchanged), runs
+that reuses ``archive.search`` (BM25 / embeddings / RRF and request filters, unchanged), runs
 the configured selector, and records a ``SelectionTrace`` for every call. All work happens inside
 the call, so the backend's ``retrieval_ms`` covers search + encoding + selection.
 
@@ -164,7 +164,7 @@ def make_production_retriever(backend, *, encoder=None, config: SelectionConfig 
 
 def make_production_adapter(backend, *, encoder=None, config: SelectionConfig = PRODUCTION,
                             evidence_budget: int = 256, mode: str = "hybrid"):
-    """What Felix's UI needs: ``ChatAdapter`` with the production retriever (E=256 by default).
+    """``ChatAdapter`` with the production retriever (E=256 by default), as used by the demo UI.
 
         adapter = make_production_adapter(StreamingChatBackend.from_pretrained(capacity=2048))
         for update in adapter.send("When is my dentist appointment?", use_retrieval=True): ...

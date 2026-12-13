@@ -1,7 +1,7 @@
-"""A deliberately simple stand-in retriever so the backend can be tested end to end today.
+"""A deliberately simple keyword retriever for testing the backend end to end.
 
-NOT the project's retriever: Heyi's archive (BM25 + embeddings + RRF) and Caleb's
-evidence selection replace this. It shows the contract they need to meet:
+NOT the project's retriever: the archive (BM25 + embeddings + RRF) and evidence
+selection in selection_pipeline.py replace it. It shows the retriever contract:
 
     archive = KeywordRetriever(); archive.attach(backend)   # listens to backend.on_message_added
     backend.answer(question, retriever=archive, evidence_budget=256)
@@ -51,5 +51,5 @@ class KeywordRetriever:
         for score, mid, m in scored[: self.top_k]:
             cand = chosen + [EvidenceRecord(mid, m.role, m.timestamp, m.text, float(score))]
             if req.budget_tokens is None or req.evidence_cost(cand) <= req.budget_tokens:
-                chosen = cand  # skip anything that would overflow E (proposal's packing rule)
+                chosen = cand  # skip anything that would overflow E (greedy packing)
         return chosen

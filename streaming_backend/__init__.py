@@ -1,4 +1,4 @@
-"""Streaming backend for the 6.5940 conversational-memory project (Zeno's part).
+"""StreamingLLM chat backend, message archive, retrieval and evidence selection.
 
 Torch-free imports (safe on any laptop):
     from streaming_backend.records import EvidenceRecord, Message, RetrievalRequest

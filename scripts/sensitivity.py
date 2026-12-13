@@ -6,7 +6,7 @@
 1. Question-level vs conversation-clustered paired bootstrap for the headline deltas (both datasets).
 2. Controlled-set strict score: the primary contains-answer metric, except an answerable row is NOT credited if
    the model also abstained or also states the superseded (correction) / relative's (distractor) value.
-   This is a sensitivity analysis only; the primary metric is unchanged (PRD section 6).
+   This is a sensitivity analysis only; the primary metric is unchanged.
 """
 from __future__ import annotations
 

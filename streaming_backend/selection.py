@@ -1,4 +1,4 @@
-"""Budgeted evidence selection (Caleb's part): baseline packer, production selector, trace.
+"""Budgeted evidence selection: baseline packer, production selector, trace.
 
 Torch-free (NumPy only), so it imports on any laptop.
 
@@ -43,7 +43,7 @@ def validate_budget(budget_tokens: Optional[int]) -> None:
         raise ValueError(f"budget_tokens must be non-negative, got {budget_tokens}")
 
 
-# ====================================================================== FR1: baseline packer
+# ====================================================================== baseline packer
 def pack_greedy(
     candidates: Sequence[EvidenceRecord],
     budget_tokens: Optional[int],
@@ -126,13 +126,13 @@ class SelectionConfig:
 
 
 BASELINE = SelectionConfig(name="baseline")
-# tau = 0.3 is a PROVISIONAL default for the UI only. It was not tuned; freeze a dev-tuned value
-# (scripts/tune_threshold.py) before reporting any final result.
+# tau = 0.3 is the untuned starting point used before dev tuning (configs/benchmark.yaml).
+# Results use PRODUCTION below, frozen by scripts/tune_threshold.py.
 PRODUCTION_PROVISIONAL = SelectionConfig(
     name="production", gate_tau=0.3, exact_dedup=True, semantic_dedup=True,
     containment_dedup=True, provisional=True,
 )
-# Frozen from LoCoMo-dev tuning (Gate D, 2026-11-30); must equal `selection` in configs/benchmark_frozen.yaml
+# Frozen from LoCoMo-dev tuning (2026-11-30); must equal `selection` in configs/benchmark_frozen.yaml
 # (checked by tests/test_selection.py). This is the selector that was evaluated; the UI default.
 PRODUCTION = SelectionConfig(
     name="production", gate_tau=0.5, gate_mode="query", exact_dedup=True, semantic_dedup=True,

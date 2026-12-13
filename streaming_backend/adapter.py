@@ -1,4 +1,4 @@
-"""The adapter between the browser interface (Felix) and the runtime (this backend).
+"""The adapter between the browser interface and the runtime (this backend).
 
 The UI only calls the methods below and only receives plain Python data
 (str / dict / list), so it never imports torch or touches the KV cache.

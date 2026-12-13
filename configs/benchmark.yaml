@@ -1,4 +1,4 @@
-# Benchmark settings (PRD §5). PROVISIONAL: the selection thresholds below are untuned defaults.
+# Benchmark settings. PROVISIONAL: the selection thresholds below are untuned defaults.
 # Run scripts/tune_threshold.py on the dev split, which writes configs/benchmark_frozen.yaml; only
 # that frozen file may be used for test-split runs (run_benchmark.py refuses provisional configs on test).
 model:
@@ -15,7 +15,7 @@ backend:
   system_prompt: null                      # null = backend DEFAULT_SYSTEM_PROMPT (already asks to say "I do not know")
 retrieval:
   encoder: sentence-transformers/all-MiniLM-L6-v2
-  encoder_device: cpu                      # as in Heyi's module
+  encoder_device: cpu                      # the retrieval encoder runs on CPU
   chunk_tokens: 50
   chunk_overlap: 10
   k: 20
@@ -45,7 +45,7 @@ datasets:
 warmup_questions: 1
 seed: 0
 bootstrap: {replicates: 2000, seed: 0}
-tuning:                                    # predeclared dev-only grid and decision rule (PRD FR6)
+tuning:                                    # predeclared dev-only grid and decision rule
   budget: 256
   gate_tau_grid: [null, 0.2, 0.3, 0.4, 0.5]
   semantic_threshold_grid: [0.92]

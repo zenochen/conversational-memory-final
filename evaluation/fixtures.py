@@ -1,6 +1,6 @@
 """A tiny, clearly labeled SYNTHETIC controlled-question fixture (``is_fixture: true``).
 
-This is NOT Heyi's controlled benchmark. It exists to exercise the loader, validator, runner and
+This is NOT the controlled benchmark (evaluation/controlled.py). It exists to exercise the loader, validator, runner and
 metrics, and to give the real-model pilot a planted-fact demonstration. Never report its numbers
 as benchmark results. Structure: planted facts early (old), a later correction, a paraphrased
 question, a distractor with a similar surface form, a recent fact near the end, and an

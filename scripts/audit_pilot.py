@@ -1,4 +1,4 @@
-"""Audit a pilot run (Gate C) and estimate the full benchmark's inference count and time.
+"""Audit a pilot run and estimate the full benchmark's inference count and time.
 
     python scripts/audit_pilot.py --input-dir $RCM_RESULTS_DIR/pilot/locomo --output $RCM_RESULTS_DIR/pilot/audit_locomo.json
 
