@@ -277,7 +277,7 @@ def select_evidence(
 ) -> Tuple[List[EvidenceRecord], SelectionTrace]:
     """Gate -> dedup -> ``pack_greedy``. Returns (selected records in rank order, trace)."""
     validate_budget(budget_tokens)
-    if config.needs_vectors and (query_vector is None or vector_of is None):
+    if len(candidates) > 0 and config.needs_vectors and (query_vector is None or vector_of is None):
         raise ValueError(f"config {config.name!r} needs a query vector and chunk vectors")
     cands = [replace(c) for c in candidates]
     trace = SelectionTrace(question=question, mode=mode, config=config.to_dict(), budget_tokens=budget_tokens)
