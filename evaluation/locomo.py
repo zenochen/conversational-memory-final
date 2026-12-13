@@ -11,7 +11,7 @@ Upstream structure (inspected at revision 3eb6f2c, 10 conversations, 1,986 QA):
       category 1..5, adversarial_answer (category 5 only)}
   sample["event_summary" | "observation" | "session_summary"]: generated summaries - NEVER indexed.
 
-Conversion choices (documented in docs/CALEB_HANDOFF.md):
+Conversion choices (documented in docs/EVALUATION.md):
   * Messages are the dialogue turns only, in session order. Text is ``"<speaker>: <text>"`` so speaker
     names survive the user/assistant role mapping (speaker_a -> user, speaker_b -> assistant).
     Shared photos append ``" [shares a photo: <blip_caption>]"`` - the caption is the observed image
@@ -20,7 +20,7 @@ Conversion choices (documented in docs/CALEB_HANDOFF.md):
   * external_id = dia_id. History cutoff = the full observed conversation (upstream defines no
     question-specific cutoff), identical for every condition.
   * Category names follow the upstream evaluation code: 1 multi-hop, 2 temporal, 3 open-domain,
-    4 single-hop, 5 adversarial. Category 5 is scored as UNANSWERABLE (proposal): answerable=False,
+    4 single-hop, 5 adversarial. Category 5 is scored as UNANSWERABLE: answerable=False,
     gold_answers=[], its evidence and adversarial_answer kept in ``raw`` only.
   * Category 3 answers containing ';' get each part as an extra alias (upstream uses only the first
     part); category 1 keeps comma parts in raw["answer_parts"] for upstream-style secondary F1.
