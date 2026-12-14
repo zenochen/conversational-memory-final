@@ -1,4 +1,4 @@
-# A Local Web Interface for Retrieval-Augmented Conversation History
+# Budgeted Retrieval for Long-Term Conversational Memory
 
 MIT 6.5940 final project, Fall 2026. Felix Zhan, Zeno Chen, Heyi Li, Caleb Song.
 
@@ -6,6 +6,8 @@ A chat model with a fixed-size cache forgets old messages. We keep the cache sma
 2,048 tokens), store every message in a searchable archive, and insert retrieved messages as temporary
 evidence for one answer at a time. Every evidence token pushes a token of recent conversation out of
 the cache, so we measure what retrieval gains on old facts and what it costs on recent ones.
+
+**Final report:** [`report.pdf`](report.pdf)
 
 **Demo video (47 s):** [`demo_video.mp4`](demo_video.mp4) shows the browser interface answering a question about an
 evicted message with retrieval off and on.
