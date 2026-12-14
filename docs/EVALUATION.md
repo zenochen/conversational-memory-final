@@ -133,6 +133,9 @@ Conversion choices:
 
 ## Commands
 
+`python reproduce.py --full` (repository root) runs the real-model steps below in order on one GPU,
+and `python reproduce.py` runs the offline tiny-model check. These are the individual commands.
+
 ```bash
 python -m pytest tests -q                                   # offline, about 20 s
 # Offline check with the tiny random model and hashing encoder (plumbing only)

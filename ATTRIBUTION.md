@@ -20,8 +20,8 @@ Repository: https://github.com/zenochen/conversational-memory-final
 | `scripts/generate_controlled.py`, `prepare_locomo.py`, `run_benchmark.py`, `analyze_results.py`, `tune_threshold.py`, `sensitivity.py`, `audit_pilot.py`, `supercloud.sbatch`, `env_setup.example.sh` | Caleb Song. Data preparation, threshold tuning, benchmark and cluster scripts |
 | `tests/test_selection.py`, `test_selection_pipeline.py`, `test_statistics.py`, `test_controlled.py`, `test_datasets.py`, `test_locomo.py`, `test_metrics.py`, `test_runner.py`, `tests/fixtures/` | Caleb Song. Selector, pipeline and evaluation tests |
 | `docs/EVALUATION.md`, `docs/RESULTS.md` | Caleb Song. Evaluation guide and results summary |
-| `local_demo.py`, `demo/session.py`, `demo/ui.py`, `RUN_DEMO.md` | Felix Zhan. Gradio interface, streamed answers, evidence inspection, session reset, side-by-side replay and the setup and rehearsal guide |
-| `README.md` | Zeno Chen; the demo section and guide links added by Felix Zhan |
+| `local_demo.py`, `demo/session.py`, `demo/ui.py`, `RUN_DEMO.md`, `reproduce.py` | Felix Zhan. Gradio interface, streamed answers, evidence inspection, session reset, side-by-side replay, the setup and rehearsal guide and the one-command reproduction script |
+| `README.md` | Zeno Chen; the demo and reproduction sections and guide links added by Felix Zhan |
 | `demo/storage_unit.json` | Conversation `ctl-013` from Caleb's controlled dataset, packaged as the demo's bundled history |
 | `demo_video.mp4` | Recording of the browser demo, first added by Caleb Song |
 

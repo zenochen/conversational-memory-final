@@ -7,4 +7,5 @@ build/
 data/
 results/pilot*/
 results/tiny*/
+runs/
 .pytest_cache/

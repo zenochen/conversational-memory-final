@@ -57,6 +57,25 @@ python local_demo.py              # then open http://127.0.0.1:7860
 [`RUN_DEMO.md`](RUN_DEMO.md) covers GPU memory, running on a remote GPU through SSH port forwarding,
 and a walkthrough of the storage-unit example.
 
+## Reproduce the results
+
+One script runs the experiments and regenerates the results (after `pip install -r requirements.txt`):
+
+```bash
+python reproduce.py              # quick check, about a minute on a CPU, offline: the tests, then the whole
+                                 # benchmark pipeline and the demo check on a tiny random model (not results)
+python reproduce.py --full       # the real experiments on a GPU; rerun the same command to resume
+python reproduce.py --dry-run    # list the commands without running them
+```
+
+`--full` fetches LoCoMo and the model, regenerates the controlled set, runs both test sets with the frozen
+configuration, analyzes them, and repeats the attention-sink check and both memory/latency profiles. We
+estimate about 15 hours on one V100, mostly the LoCoMo test set (from the pilot's 1.2 s per answer).
+Outputs go to `runs/full/`. The script never overwrites `results/` or `configs/`, and it ends by listing
+which new file to compare with which committed one. Add `--retune` to repeat the threshold tuning on LoCoMo
+dev, for comparison only. The reported runs used parallel shards on MIT SuperCloud instead
+(`scripts/supercloud.sbatch`, see [`docs/EVALUATION.md`](docs/EVALUATION.md)).
+
 ## Where the report's numbers come from
 
 | Numbers | Files | Made by |
